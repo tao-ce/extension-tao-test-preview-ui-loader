@@ -1,0 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+ *
+ * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+ */
+
+.previewer-test-ui-component{background:inherit}.previewer-test-ui-component .actions{width:100%}.previewer-test-ui-component .qti-choiceInteraction .selectable-choice-container{display:table;width:100%}.previewer-test-ui-component .qti-orderInteraction .lists-container:not(.order-single) .height-keeper,.previewer-test-ui-component .qti-orderInteraction .lists-container:not(.order-single) .sortable-list:not(.orientation-horizontal){display:table}.previewer-test-ui-component .qti-gapMatchInteraction .qti-flow-container .answer-area{display:table}.previewer-test-ui-component .player.mode-video{display:table}.previewer-test-ui-component .qti-item.interacting:not(.writing-mode-vertical-rl){height:fit-content}.previewer-test-ui-component .qti-item.interacting:not(.writing-mode-vertical-rl)[data-layouts=dualColumnLayout]{height:auto}.previewer-test-ui-component[dir=ltr] .qti-item h1.txt-lft{font-weight:700}
+
+/*# sourceMappingURL=qtiTestNUI.css.map */

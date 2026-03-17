@@ -1,0 +1,46 @@
+/*
+ * SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+ *
+ * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+ */
+
+@import "inc/bootstrap";
+$navHeight: 64;
+$footerHeight: 34;
+
+.previewer-item-ui-component {
+    flex: 1 1 auto;
+    max-width: 100%;
+    padding: 6rem;
+    height: 100vh;
+
+    &.no-menu-space {
+        padding: 0;
+    }
+
+    .item-preview-container {
+        justify-content: center;
+    }
+
+    .qti-item {
+        --previewer-item-max-width: 170.75rem;
+        --previewer-item-offset-top: 7rem;
+        --previewer-item-height: calc(100vh - 10rem); /* a bit more than offset-top because of scrollbars */
+        --previewer-item-width: min(var(--previewer-item-max-width), 100vw);
+        --previewer-item-offset-right: calc((100vw - var(--previewer-item-width)) / 2); /* centered horizontally */
+
+        max-width: var(--previewer-item-max-width);
+        flex-grow: 1;
+
+        &.writing-mode-vertical-rl {
+            --previewer-item-max-width: calc(100vw - 18rem);
+        }
+
+        .tao-centered {
+            margin: 20px auto;
+            display: block;
+        }
+    }
+
+    @import "common.scss";
+}

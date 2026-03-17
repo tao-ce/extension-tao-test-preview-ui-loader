@@ -1,0 +1,56 @@
+{
+  "name": "oat-sa/extension-tao-test-preview-ui-loader",
+  "description": "Extension that provides test previewer",
+  "type": "tao-extension",
+  "authors": [
+    {
+      "name": "Open Assessment Technologies S.A.",
+      "homepage": "https://www.taotesting.com"
+    }
+  ],
+  "keywords": [
+    "tao",
+    "computer-based-assessment",
+    "oat",
+    "previewer"
+  ],
+  "homepage": "https://www.taotesting.com",
+  "license": "AGPL-3.0-only OR LicenseRef-TAO-Commercial-License",
+  "extra": {
+    "npm-bridge": {
+      "arguments": [
+        "--prefix",
+        "views"
+      ]
+    },
+    "tao-extension-name": "taoTestPreviewUILoader"
+  },
+  "minimum-stability": "dev",
+  "require": {
+    "ext-json": "*",
+    "oat-sa/oatbox-extension-installer": "~1.1||dev-master",
+    "oat-sa/tao-core": ">=54.0.0",
+    "oat-sa/extension-tao-testqti-previewer": ">=3.2.0",
+    "oat-sa/extension-tao-mediamanager": ">=12.16.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "oat\\taoTestPreviewUILoader\\": ""
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "oat\\taoTestPreviewUILoader\\Tests\\": "tests"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "9.6.x-dev"
+  },
+  "config": {
+    "allow-plugins": {
+      "oat-sa/oatbox-extension-installer": true,
+      "php-http/discovery": true,
+      "oat-sa/composer-npm-bridge": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+/*
+ * SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+ *
+ * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+ */
+
+@import "inc/bootstrap";
+
+.previewer-test-ui-component {
+    background: inherit;
+
+    .actions {
+        width: 100%;
+    }
+
+    @import "common.scss";
+
+    &[dir="ltr"] {
+        .qti-item {
+            h1.txt-lft {
+                font-weight: 700;
+            }
+        }
+    }
+}

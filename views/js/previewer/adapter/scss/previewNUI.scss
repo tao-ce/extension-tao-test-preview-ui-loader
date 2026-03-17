@@ -1,0 +1,26 @@
+/*
+ * SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+ *
+ * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+ */
+
+@import "./scaleToolNUI.scss";
+
+iframe.nui {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9999;
+    height: 100%;
+    width: 100%;
+    background: white;
+
+    &.visually-hidden {
+        z-index: -100;
+        pointer-events: none;
+        opacity: 0;
+        overflow: hidden;
+    }
+}

@@ -1,0 +1,41 @@
+/*
+ * SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+ *
+ * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+ */
+
+// -- issue with iframe in Safari --
+.qti-choiceInteraction {
+    .selectable-choice-container {
+        display: table;
+        width: 100%;
+    }
+}
+.qti-orderInteraction {
+    .lists-container:not(.order-single) {
+        .height-keeper, .sortable-list:not(.orientation-horizontal) {
+            display: table;
+        }
+    }
+}
+.qti-gapMatchInteraction {
+    .qti-flow-container {
+        .answer-area {
+            display: table;
+        }
+    }
+}
+// -- end issue with iframe in Safari --
+
+.player.mode-video {
+    display: table;
+}
+
+// issue with item height in iframe
+.qti-item.interacting:not(.writing-mode-vertical-rl) {
+    height: fit-content;
+
+    &[data-layouts="dualColumnLayout"] {
+        height: auto;
+    }
+}

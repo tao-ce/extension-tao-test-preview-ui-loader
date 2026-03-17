@@ -1,0 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+ *
+ * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+ */
+
+.previewer-item-ui-component{flex:1 1 auto;max-width:100%;padding:6rem;height:100vh}.previewer-item-ui-component.no-menu-space{padding:0}.previewer-item-ui-component .item-preview-container{justify-content:center}.previewer-item-ui-component .qti-item{--previewer-item-max-width: 170.75rem;--previewer-item-offset-top: 7rem;--previewer-item-height: calc(100vh - 10rem);--previewer-item-width: min(var(--previewer-item-max-width), 100vw);--previewer-item-offset-right: calc((100vw - var(--previewer-item-width)) / 2);max-width:var(--previewer-item-max-width);flex-grow:1}.previewer-item-ui-component .qti-item.writing-mode-vertical-rl{--previewer-item-max-width: calc(100vw - 18rem)}.previewer-item-ui-component .qti-item .tao-centered{margin:20px auto;display:block}.previewer-item-ui-component .qti-choiceInteraction .selectable-choice-container{display:table;width:100%}.previewer-item-ui-component .qti-orderInteraction .lists-container:not(.order-single) .height-keeper,.previewer-item-ui-component .qti-orderInteraction .lists-container:not(.order-single) .sortable-list:not(.orientation-horizontal){display:table}.previewer-item-ui-component .qti-gapMatchInteraction .qti-flow-container .answer-area{display:table}.previewer-item-ui-component .player.mode-video{display:table}.previewer-item-ui-component .qti-item.interacting:not(.writing-mode-vertical-rl){height:fit-content}.previewer-item-ui-component .qti-item.interacting:not(.writing-mode-vertical-rl)[data-layouts=dualColumnLayout]{height:auto}
+
+/*# sourceMappingURL=qtiItemNUI.css.map */

@@ -1,0 +1,6 @@
+{
+    "taoTestPreviewUILoader/taoQtiNui": "../../../taoTestPreviewUILoader/views/node_modules/@oat-sa-private/tao-test-runner-qtinui/dist/index.amd",
+    "taoTestPreviewUILoader/taoQtiNuiLocales": "../../../taoTestPreviewUILoader/views/node_modules/@oat-sa-private/tao-test-runner-qtinui/locale",
+    "taoItems/assets": "../../../taoItems/views/node_modules/@oat-sa/tao-item-runner/dist/assets",
+    "taoTests/runner": "../../../taoTests/views/node_modules/@oat-sa/tao-test-runner/dist"
+}
