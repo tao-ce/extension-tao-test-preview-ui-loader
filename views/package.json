@@ -12,8 +12,8 @@
   },
   "homepage": "https://github.com/oat-sa/extension-tao-test-preview-ui-loader.git#readme",
   "dependencies": {
-    "@oat-sa-private/tao-test-runner-qtinui": "0.0.3-next-87-20251124-905d2d659dc480b61ae644521fd9b118e15d7107",
-    "@oat-sa-private/ui-identity": "^6.9.2"
+    "@oat-sa-private/tao-test-runner-qtinui": "npm:@tao-ce/tao-test-runner-qtinui@^7.51.0",
+    "@oat-sa-private/ui-identity": "npm:@tao-ce/ui-identity@^6.9.1"
   },
   "author": {
     "name": "Open Assessment Technologies S.A.",
