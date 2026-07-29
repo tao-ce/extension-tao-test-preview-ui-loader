@@ -32,7 +32,8 @@
 }
 
 // issue with item height in iframe
-.qti-item.interacting:not(.writing-mode-vertical-rl) {
+.qti-item.interacting:not(.writing-mode-vertical-rl),
+.qti-item.modalFeedback:not(.writing-mode-vertical-rl) {
     height: fit-content;
 
     &[data-layouts="dualColumnLayout"] {

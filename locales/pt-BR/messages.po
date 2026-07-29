@@ -4,34 +4,28 @@
 
 msgid ""
 msgstr ""
-"Project-Id-Version: tao-3x\n"
-"PO-Revision-Date: 2023-04-21 15:46\n"
+"Project-Id-Version: tao-open-source\n"
+"PO-Revision-Date: 2026-02-04 15:55\n"
 "Last-Translator: TAO Translation Team <translation@tao.lu>\n"
 "MIME-Version: 1.0\n"
 "Language: pt\n"
 "sourceLanguage: en-US\n"
-"targetLanguage: pt-BR\n"
+"targetLanguage: en-US\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Poedit-Basepath: ../../\n"
 "X-Poedit-KeywordsList: __\n"
 "X-Poedit-SearchPath-0: .\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Crowdin-Project: tao-3x\n"
-"X-Crowdin-Project-ID: 582145\n"
+"X-Crowdin-Project: tao-open-source\n"
+"X-Crowdin-Project-ID: 590867\n"
 "X-Crowdin-Language: pt-BR\n"
-"X-Crowdin-File: /taoTestPreviewUILoader/locales/pt-BR/messages.po\n"
-"X-Crowdin-File-ID: 1809\n"
+"X-Crowdin-File: /[oat-sa.extension-tao-test-preview-ui-loader] develop/locales/en-US/messages.po\n"
+"X-Crowdin-File-ID: 1263\n"
 "Language-Team: Portuguese, Brazilian\n"
 
-msgid " AND "
-msgstr " OU "
-
-msgid " is "
-msgstr " está "
-
-msgid " Remove criteria"
-msgstr " Remover critérios"
+msgid "%d days"
+msgstr "%d dias"
 
 msgid "%d hours"
 msgstr "%d horas"
@@ -39,14 +33,14 @@ msgstr "%d horas"
 msgid "%d minutes"
 msgstr "%d minutos"
 
-msgid "%d of %d"
-msgstr "%d de %d"
-
 msgid "%d second"
 msgstr "%d segundo"
 
 msgid "%d seconds"
 msgstr "%d segundos"
+
+msgid "%dd"
+msgstr ""
 
 msgid "%dh"
 msgstr "%dh"
@@ -56,27 +50,6 @@ msgstr "%dmin."
 
 msgid "%ds"
 msgstr "%dsegundos"
-
-msgid "%lb and %lb have been returned to unassociated options."
-msgstr "%lb e %lb retornaram para opções não associadas."
-
-msgid "%lb has been placed down"
-msgstr "%lb foi colocado para baixo"
-
-msgid "%lb has been placed down and replaced %lb"
-msgstr "%lb foi colocado para baixo e substituído %lb"
-
-msgid "%lb has been placed down."
-msgstr "%lb foi derrubado."
-
-msgid "%lb has been returned to unassociated options."
-msgstr "%lb foi retornado para opções não associadas."
-
-msgid "%lb moved to position %d"
-msgstr "%lb movido para a posição %d"
-
-msgid "%s Confirmation"
-msgstr "%s Confirmação"
 
 msgid "%s gap %d, filled with %s"
 msgstr "%s lacuna %d, preenchida com %s"
@@ -90,20 +63,11 @@ msgstr "%s lacuna %d. Parcialmente preenchida"
 msgid "%s has been placed in %s (group %d)."
 msgstr "%s foi colocado em %s (grupo %d)."
 
-msgid "%s has been placed in %s gap %d"
-msgstr "%s foi colocado em %s lacuna %d"
-
-msgid "%s has been placed in Gap %d."
-msgstr "%s foi colocado em Gap %d."
-
 msgid "%s has been removed from %s."
 msgstr "%s foi removido de %s."
 
 msgid "%s has been returned to available options"
 msgstr "%s foi devolvido para as opções disponíveis"
-
-msgid "%s has been returned to available options."
-msgstr "%s foi retornado para as opções disponíveis."
 
 msgid "%s has been returned to the available options."
 msgstr "%s foi devolvido para as opções disponíveis."
@@ -111,35 +75,20 @@ msgstr "%s foi devolvido para as opções disponíveis."
 msgid "%s has not been placed."
 msgstr "%s não foi colocado."
 
-msgid "%s left"
-msgstr "%s restante(s)"
-
-msgid "%s matches %s"
-msgstr "%s coincide com %s"
-
-msgid "%s of %s"
-msgstr "%s de %s"
+msgid "%s of extra time granted"
+msgstr "%s de tempo extra concedido"
 
 msgid "%s option %d"
 msgstr "Opção %s %d"
 
-msgid "%s option %d has been placed in %s gap %d"
-msgstr "%s opção %d foi colocada em %s lacuna %d"
-
 msgid "%s option %d has not been placed."
 msgstr "A opção %s %d não foi colocada."
-
-msgid "%s, %d items"
-msgstr "%s, %d itens"
-
-msgid "%s, min %d max %d"
-msgstr "%s, min %d max %d"
 
 msgid "%s. Max associations reached. %s"
 msgstr "%s. Associações máximas alcançadas. %s"
 
-msgid "..or drop your file here"
-msgstr "... ou solte seu arquivo aqui"
+msgid "1 day"
+msgstr "1 dia"
 
 msgid "1 hour"
 msgstr "number@@0 horas"
@@ -148,100 +97,28 @@ msgid "1 minute"
 msgstr "format@@0number@@1format@@2 minutos"
 
 msgid "7-zip archive"
-msgstr "Arquivo 7-zip"
-
-msgid "<strong> %s </strong> has been moved to the background."
-msgstr "<strong> %s </strong> foi movido para o plano de fundo."
-
-msgid "<strong>%d</strong> character(s) typed"
-msgstr "<strong>%d</strong> caractere(s) digitado(s)"
-
-msgid "<strong>%d</strong> characters left."
-msgstr "<strong>%d</strong> caracteres restantes."
-
-msgid "<strong>%d</strong> word(s) typed"
-msgstr "<strong>%d</strong> palavras digitadas"
-
-msgid "A plagiarism check is in progress, awaiting the results."
-msgstr "Está em curso um controlo do plágio, à espera dos resultados."
+msgstr "arquivo 7-zip"
 
 msgid "AAC audio"
 msgstr "Áudio AAC"
 
-msgid "About"
-msgstr "SOBRE"
-
-msgid "abs"
-msgstr "abdominais"
-
-msgid "Absolute value"
-msgstr "Valor absoluto"
-
-msgid "AC"
-msgstr "AC"
-
-msgid "Action"
-msgstr "Acão"
-
-msgid "Actions"
-msgstr "Ações."
-
-msgid "active"
-msgstr "Ativo"
-
 msgid "ACUTE ACCENT"
 msgstr "ACESSO DE CONTA"
-
-msgid "add criteria"
-msgstr "adicionar critérios"
-
-msgid "Add file(s)"
-msgstr "Adicionar arquivo(s)"
 
 msgid "Adobe Flash file"
 msgstr "Arquivo Adobe Flash"
 
-msgid "Advanced search, add filters"
-msgstr "Pesquisa avançada, adicionar filtros"
+msgid "Afrikaans"
+msgstr "africâner"
 
-msgid "Align cell text to the bottom"
-msgstr "Alinhar o texto da célula para baixo"
+msgid "Afrikaans (Suid-Afrika)"
+msgstr "Afrikaans (Suid-Afrika)"
 
-msgid "Align cell text to the center"
-msgstr "Alinhar o texto da célula ao centro"
+msgid "Albanian"
+msgstr "albanês"
 
-msgid "Align cell text to the left"
-msgstr "Alinhar o texto da célula à esquerda"
-
-msgid "Align cell text to the middle"
-msgstr "Alinhar o texto da célula ao meio"
-
-msgid "Align cell text to the right"
-msgstr "Alinhar o texto da célula à direita"
-
-msgid "Align cell text to the top"
-msgstr "Alinhar o texto da célula ao topo"
-
-msgid "Align center"
-msgstr "Align center"
-
-msgid "Align left"
-msgstr "Align left"
-
-msgid "Align right"
-msgstr "Alinhar à direita"
-
-msgid "Align table to the left"
-msgstr "Alinhar a tabela à esquerda"
-
-msgid "Align table to the right"
-msgstr "Alinhar a tabela à direita"
-
-msgid "Alignment"
-msgstr "Alinhamento"
-
-msgid "all"
-msgstr "Todos"
+msgid "Albanian (Albania)"
+msgstr "Albanês (Albania)"
 
 msgid "All attempts have been used for this question"
 msgstr "Todas as tentativas foram utilizadas para esta questão"
@@ -249,17 +126,8 @@ msgstr "Todas as tentativas foram utilizadas para esta questão"
 msgid "all audios"
 msgstr "todos os áudios"
 
-msgid "All fields are required"
-msgstr "Todos os campos são obrigatórios"
-
 msgid "all images"
 msgstr "todas as imagens"
-
-msgid "all questions"
-msgstr "todas as perguntas"
-
-msgid "All rights reserved"
-msgstr "Todos os direitos reservados"
 
 msgid "all videos"
 msgstr "todos os vídeos"
@@ -267,8 +135,11 @@ msgstr "todos os vídeos"
 msgid "ALMOST EQUAL TO"
 msgstr "ALMOST EQUAL A"
 
-msgid "Almost equal to"
-msgstr "Quase igual a"
+msgid "Amharic"
+msgstr "Amharic"
+
+msgid "Amharic (Ethiopia)"
+msgstr "Amharic (Ethiopia)"
 
 msgid "AMPERSAND"
 msgstr "MARTELO"
@@ -279,20 +150,8 @@ msgstr "Uma resposta é necessária"
 msgid "An answer is required before leaving this question."
 msgstr "É necessária uma resposta antes de deixar esta pergunta."
 
-msgid "An error occurred while loading the PDF."
-msgstr "Ocorreu um erro ao carregar o PDF."
-
 msgid "An error occurred!"
 msgstr "Ocorreu um erro!"
-
-msgid "Angle"
-msgstr "Ângulo"
-
-msgid "Ans"
-msgstr "Ans"
-
-msgid "Answer area"
-msgstr "Área de resposta"
 
 msgid "Answer area is full. To move to the answer area press Tab"
 msgstr "A área da resposta está cheia. Para mover para a área da resposta, pressione Tab"
@@ -300,35 +159,8 @@ msgstr "A área da resposta está cheia. Para mover para a área da resposta, pr
 msgid "Answer area is full. To move to the answer area press tab."
 msgstr "A área de resposta está cheia. Para ir para a área de resposta, pressione a tecla de resposta."
 
-msgid "Answer area is full. To move to the answer area press Tab."
-msgstr "A área de resposta está cheia. Para mover para a área de resposta, pressione Aba."
-
-msgid "Answer area is full. To move to the answer area, press Tab."
-msgstr "A área da resposta está cheia. Para mover para a área da resposta, pressione Aba."
-
 msgid "Answer area is full. To return an answer use the arrow keys."
 msgstr "A área de resposta está cheia. Para retornar uma resposta, use as setas do teclado."
-
-msgid "answer area, %d items"
-msgstr "área de resposta, %d itens"
-
-msgid "Answer elimination"
-msgstr "Eliminação de respostas"
-
-msgid "Answer elimination lets you exclude answer options that you are sure are incorrect."
-msgstr "A eliminação de respostas permite que você exclua as opções de resposta que você está incorreto."
-
-msgid "Answer file selected:"
-msgstr "Arquivo de resposta selecionado:"
-
-msgid "answer list"
-msgstr "lista de respostas"
-
-msgid "Answer required"
-msgstr "Resposta necessária"
-
-msgid "Answer required."
-msgstr "Resposta obrigatória."
 
 msgid "answered"
 msgstr "respondido"
@@ -336,44 +168,26 @@ msgstr "respondido"
 msgid "APOSTROPHE"
 msgstr "APOSTROPHE"
 
-msgid "Apply"
-msgstr "Aplicar"
+msgid "Arabic"
+msgstr "Arábico"
 
-msgid "Apply date range"
-msgstr "Aplicar intervalo de datas"
+msgid "Arabic (Saudi Arabia)"
+msgstr "Árabe (Arábia Saudita)"
 
-msgid "Approximately equal to"
-msgstr "Aproximadamente igual a"
-
-msgid "Aquamarine"
-msgstr "Aquamarine"
-
-msgid "Arc cosine"
-msgstr "Cosseno de arco"
-
-msgid "Arc sine"
-msgstr "Seno de arco"
-
-msgid "Arc tangent"
-msgstr "Arco tangente"
-
-msgid "Are you sure you want to delete it?"
-msgstr "Você tem certeza que deseja apagá-lo?"
+msgid "Arabic (UAE)"
+msgstr "Árabe (UAE)"
 
 msgid "Are you sure you want to skip this question?"
 msgstr "Tem certeza de que deseja pular esta pergunta?"
 
-msgid "Arguments separator"
-msgstr "Separador de argumentos"
+msgid "Are you sure you want to submit this part and proceed to the next one?"
+msgstr "Você tem certeza que deseja enviar esta parte e prosseguir para a próxima?"
+
+msgid "Armenian"
+msgstr "Armênio"
 
 msgid "Arrows"
 msgstr "Setas"
-
-msgid "Assign"
-msgstr "Atribuir"
-
-msgid "Associated with"
-msgstr "Associado com"
 
 msgid "Associated with %s."
 msgstr "Associado com %s."
@@ -384,143 +198,92 @@ msgstr "Associação entre %s e %s criada."
 msgid "ASTERISK"
 msgstr "ASTERISCO"
 
-msgid "Asterisk operator"
-msgstr "Operador Asterisk"
-
-msgid "Attempt (%d left)"
-msgstr "Tentativa (%d restante)"
-
-msgid "Attempt. You have %d attempts left for this question."
-msgstr "Tentativa. Você tem %d tentativas restantes para esta pergunta."
+msgid "Attachments"
+msgstr "Anexos"
 
 msgid "Audio Video Interleave"
-msgstr "Intervalo de Vídeo de Áudio"
-
-msgid "Austral sign"
-msgstr "Placa de Austral"
-
-msgid "Available"
-msgstr "Disponível"
+msgstr "Intercalação de áudio e vídeo"
 
 msgid "available %d times."
 msgstr "disponível %d vezes."
 
-msgid "Available options"
-msgstr "Opções disponíveis"
+msgid "Awaiting manual scoring."
+msgstr "Aguardando pontuação manual."
 
-msgid "Available options, %d items"
-msgstr "Opções disponíveis, %d itens"
+msgid "Azerbaijani"
+msgstr "azerbaijano"
 
-msgid "Back"
-msgstr "Anterior"
-
-msgid "Back to listing"
-msgstr "Voltar à listagem"
-
-msgid "back with leftwards arrow above"
-msgstr "voltar com a seta esquerda acima"
-
-msgid "Background"
-msgstr "Fundo"
-
-msgid "Base-10 logarithm"
-msgstr "Base-10 logarithm"
+msgid "Azerbaijani (Azerbaijan)"
+msgstr "Azerbaijão (Azerbaijan)"
 
 msgid "Basic Latin"
 msgstr "Latino Básico"
 
-msgid "Big"
-msgstr "Grande"
+msgid "Basque"
+msgstr "basco"
 
-msgid "Binary operator *"
-msgstr "Operador binário *"
+msgid "Belarusian"
+msgstr "Bielorrusso"
 
-msgid "Binary operator +"
-msgstr "Operador binário +"
+msgid "Belarusian (Belarus)"
+msgstr "Bielorusso (Bielorrússia)"
 
-msgid "Binary operator -"
-msgstr "Operador binário -"
+msgid "Bengali"
+msgstr "bengali"
 
-msgid "Binary operator /"
-msgstr "Operador binário /"
+msgid "Bengali (Bangladesh)"
+msgstr "Bengali (Bangélico)"
 
-msgid "Binary operator modulo"
-msgstr "Módulo do operador binário"
-
-msgid "Bitcoin sign"
-msgstr "Placa de Bitcoin"
+msgid "Bengali (India)"
+msgstr "Bengali (Índia)"
 
 msgid "Bitmap image"
 msgstr "Imagem bitmap"
 
-msgid "Black"
-msgstr "Preto"
-
 msgid "BLACK DIAMOND SUIT"
 msgstr "SEJA DIAMENTO BLACK"
+
+msgid "Black On Blue"
+msgstr "Preto no azul"
+
+msgid "Black On Cream"
+msgstr "Preto em Creme"
+
+msgid "Black On Magenta"
+msgstr "Preto em Magenta"
 
 msgid "BLACK RIGHT-POINTING POINTER"
 msgstr "POINTER DIREITO DE DIAGRAMENTO"
 
-msgid "Block quote"
-msgstr "Citação em bloco"
-
-msgid "Blue"
-msgstr "azul"
-
-msgid "Bold"
-msgstr "Bold"
-
-msgid "Bookmark this question"
-msgstr "Adicionar uma pergunta aos favoritos"
-
-msgid "bookmarked (%d)"
-msgstr "marcado (%d)"
+msgid "Blue On Yellow"
+msgstr "Azul no Amarelo"
 
 msgid "Bookmarked Question %d."
 msgstr "Pergunta %d favorita."
 
-msgid "Border"
-msgstr "Border"
+msgid "Bosnian"
+msgstr "bósnio"
 
-msgid "breadcrumb"
-msgstr "breadcrumb"
-
-msgid "Break text"
-msgstr "Quebrar texto"
+msgid "Bosnian (Bosnia and Herzegovina)"
+msgstr "Bósnio (Bosnia e Herzegovina)"
 
 msgid "BROKEN BAR"
 msgstr "BARRA DE TESTE"
 
-msgid "Browse folders:"
-msgstr "Navegar nas pastas:"
-
-msgid "Browse resources"
-msgstr "Procurar recursos"
-
-msgid "Browse your computer"
-msgstr "Procure no seu computador"
-
-msgid "Browse..."
-msgstr "Navegar..."
-
 msgid "Brush"
 msgstr "Escova"
 
-msgid "buffered"
-msgstr "bufferizado"
+msgid "Bulgarian"
+msgstr "búlgaro"
+
+msgid "Bulgarian (Bulgaria)"
+msgstr "Búlgaro (Bulgária)"
 
 msgid "BULLET"
 msgstr "EMPRESA"
 
-msgid "Bulleted List"
-msgstr "Lista com marcadores"
-
-msgid "Bulleted list styles toolbar"
-msgstr "Barra de estilos para lista com marcadores"
-
-msgid "button"
-msgstr "botão"
+msgid "Burmese (Myanmar)"
+msgstr "Burmese (Myanmar)"
 
 msgid "Button draggable."
 msgstr "Botão arrastável."
@@ -528,188 +291,53 @@ msgstr "Botão arrastável."
 msgid "Button."
 msgstr "Botão."
 
-msgid "C"
-msgstr "C"
-
 msgid "C file"
 msgstr "Arquivo C"
 
-msgid "C++ file (.cpp)"
-msgstr "Arquivo C++ (.cpp)"
+msgid "C++ file"
+msgstr "Arquivo C++"
 
 msgid "Calc speadsheet (Staroffice)"
-msgstr "Planilha das especificações Calc (Staroffice)"
+msgstr "Planilha Calc (Staroffice)"
 
 msgid "Calculator"
 msgstr "Calculadora"
 
-msgid "cancel"
-msgstr "Cancelar"
-
-msgid "Cancel"
-msgstr "cancelar"
-
-msgid "cancel the action"
-msgstr "cancelar a ação"
-
 msgid "cancelled"
 msgstr "cancelado"
 
-msgid "Cannot divide by zero"
-msgstr "Não é possível dividir por zero"
-
-msgid "Captions"
-msgstr "Legendas"
-
 msgid "Cascading Style Sheets"
-msgstr "Folhas de estilo cascata"
+msgstr "Folhas de estilo em cascata"
 
-msgid "Case sensitive"
-msgstr "Sensível ao caso"
+msgid "Catalan"
+msgstr "catalão"
 
-msgid "Cedi sign"
-msgstr "Placa de Cedi"
+msgid "Catalan (Spain)"
+msgstr "Catalão (Espanha)"
 
 msgid "CEDILLA"
 msgstr "CEDILLA"
 
-msgid "ceil"
-msgstr "cego"
-
-msgid "Cell properties"
-msgstr "Propriedades da célula"
-
 msgid "CENT SIGN"
 msgstr "SIGN CENTE"
 
-msgid "Cent sign"
-msgstr "Placa de centavo"
+msgid "Chinese"
+msgstr "chinês"
 
-msgid "Center table"
-msgstr "Tabela central"
+msgid "Chinese (China)"
+msgstr "Chinês (China)"
 
-msgid "Centered image"
-msgstr "Imagem centralizada"
-
-msgid "Change the sign of the current operand"
-msgstr "Alterar o sinal do operando atual"
-
-msgid "Changed to %d"
-msgstr "Alterado para %d"
-
-msgid "Changed to default"
-msgstr "Alterado para o padrão"
-
-msgid "Character categories"
-msgstr "Categorias de caracteres"
-
-msgid "Characters: %d"
-msgstr "Caracteres: %d"
-
-msgid "Check-in"
-msgstr "Desbloqueio"
-
-msgid "Choose a value..."
-msgstr "Escolha um valor..."
-
-msgid "Choose heading"
-msgstr "Escolher título"
-
-msgid "Circle"
-msgstr "Círculo"
+msgid "Chinese (Taiwan)"
+msgstr "Chinês (Taiwan)"
 
 msgid "CIRCUMFLEX ACCENT"
 msgstr "ACCENTO CIRCUMFLEX"
 
-msgid "Clear"
-msgstr "Limpar"
-
-msgid "clear all"
-msgstr "limpar tudo"
-
-msgid "Clear All"
-msgstr "Limpar Tudo"
-
-msgid "Clear all data"
-msgstr "Limpar todos os dados"
-
-msgid "Clear expression"
-msgstr "Limpar expressão"
-
-msgid "Clear file"
-msgstr "Limpar arquivo"
-
-msgid "Clear History"
-msgstr "Limpar Histórico"
-
-msgid "Clear history"
-msgstr "Limpar Histórico"
-
-msgid "Clear selection"
-msgstr "Limpar seleção"
-
-msgid "Clear the date time picker"
-msgstr "Limpar o seletor de data e hora"
-
-msgid "Clear the stored variables"
-msgstr "Limpar as variáveis armazenadas"
-
-msgid "Click to reload."
-msgstr "Clique para recarregar."
-
-msgid "Click to start"
-msgstr "Clique para começar"
-
-msgid "Close"
-msgstr "FECHAR"
-
-msgid "Close dialog"
-msgstr "Fechar diálogo"
-
-msgid "Close message"
-msgstr "Fechar mensagem"
-
-msgid "Close overlay"
-msgstr "Fechar sobreposição"
-
-msgid "Close Panel"
-msgstr "Fechar Painel"
-
-msgid "Code"
-msgstr "Código"
-
 msgid "COLON"
 msgstr "COLEÇÃO"
 
-msgid "Colon sign"
-msgstr "Placa de dois-pontos"
-
-msgid "Color"
-msgstr "Cor"
-
-msgid "Color picker"
-msgstr "Seletor de cores"
-
-msgid "Column"
-msgstr "Coluna"
-
-msgid "comment..."
-msgstr "comentário..."
-
 msgid "COMMERCIAL AT"
 msgstr "COMMERCIAL NA"
-
-msgid "Commit"
-msgstr "Comprometa-se"
-
-msgid "Completed"
-msgstr "Concluído"
-
-msgid "completed"
-msgstr "concluído"
-
-msgid "Completed - Error"
-msgstr "Concluído - Erro"
 
 msgid "Completed."
 msgstr "Concluído."
@@ -717,71 +345,23 @@ msgstr "Concluído."
 msgid "Compressed tar file"
 msgstr "Arquivo tar comprimido"
 
-msgid "Compute the expression"
-msgstr "Calcular a expressão"
-
-msgid "constraints:"
-msgstr "restrições:"
-
-msgid "Contains as member"
-msgstr "Contém como membro"
-
-msgid "Content is loading"
-msgstr "Conteúdo está carregando"
-
 msgid "Continue"
 msgstr "Continuar"
-
-msgid "Continuous reading"
-msgstr "Leitura contínua"
-
-msgid "Copy"
-msgstr "copiar"
-
-msgid "Copy to"
-msgstr "Copiar para"
-
-msgid "Copy to clipboard"
-msgstr "Copiar para área de transferência"
 
 msgid "COPYRIGHT SIGN"
 msgstr "INFORMAÇÕES DO COPIAR"
 
-msgid "Copyright sign"
-msgstr "Placa de Direitos Autorais"
-
-msgid "correct"
-msgstr "correto"
-
 msgid "Correct."
 msgstr "Correto."
 
-msgid "cos"
-msgstr "mg"
+msgid "Croatian"
+msgstr "croata"
 
-msgid "cosh"
-msgstr "cosh"
-
-msgid "Cosine"
-msgstr "Cosine"
-
-msgid "Created"
-msgstr "Criado"
-
-msgid "Creating report ..."
-msgstr "Criando relatório..."
-
-msgid "Cruzeiro sign"
-msgstr "Placa de Cruzeiro"
+msgid "Croatian (Croatia)"
+msgstr "Croata (Croatia)"
 
 msgid "CSV file"
 msgstr "Arquivo CSV"
-
-msgid "Cube root"
-msgstr "Raiz cúbica"
-
-msgid "Currency sign"
-msgstr "Placa de moeda"
 
 msgid "CURRENCY SIGN"
 msgstr "SIGN DA MOEDA"
@@ -789,122 +369,41 @@ msgstr "SIGN DA MOEDA"
 msgid "Currency Symbols"
 msgstr "Caracteres de moeda"
 
-msgid "Current playback position"
-msgstr "Posição atual da reprodução"
-
-msgid "Current question %d of %d"
-msgstr "Pergunta atual %d de %d"
-
-msgid "Current value %d"
-msgstr "Valor atual %d"
-
 msgid "Currently %d"
 msgstr "Atualmente %d"
 
-msgid "Dashed"
-msgstr "Tracejado"
+msgid "Czech"
+msgstr "tcheco"
+
+msgid "Czech (Czech Republic)"
+msgstr "Tcheco (Czech Republic)"
+
+msgid "Danish"
+msgstr "Dinamarquês"
+
+msgid "Danish (Denmark)"
+msgstr "Dinamarquês (Dinamarca)"
+
+msgid "Dari (Afghanistan)"
+msgstr "Dari (Afghanistan)"
 
 msgid "Database file"
-msgstr "Arquivo do banco"
-
-msgid "date range"
-msgstr "date range"
-
-msgid "date time"
-msgstr "data e hora"
-
-msgid "date time range"
-msgstr "intervalo de data"
-
-msgid "Decimal"
-msgstr "decimal"
-
-msgid "Decimal with leading zero"
-msgstr "Decimal com zero à esquerda"
-
-msgid "Decrease indent"
-msgstr "Diminuir recuo"
-
-msgid "default"
-msgstr "Padrão"
+msgstr "Arquivo de banco de dados"
 
 msgid "Default"
 msgstr "Padrão"
 
-msgid "Deg"
-msgstr "Deg"
-
-msgid "Degree"
-msgstr "Graus"
-
 msgid "DEGREE SIGN"
 msgstr "SIGN DE DEGOLPE"
-
-msgid "Degree sign"
-msgstr "Sinal de desgraça"
-
-msgid "delete"
-msgstr "Excluir"
-
-msgid "Delete"
-msgstr "excluir"
 
 msgid "Delete association between %s and %s."
 msgstr "Exclua associação entre %s e %s."
 
-msgid "Delete column"
-msgstr "Excluir coluna"
-
-msgid "Delete Left"
-msgstr "Excluir Esquerda"
-
-msgid "Delete Right"
-msgstr "Permissão para exclusão"
-
-msgid "Delete row"
-msgstr "Excluir linha"
-
-msgid "Delete the term on the left side of the cursor"
-msgstr "Excluir o termo no lado esquerdo do cursor"
-
-msgid "Delete the term on the right side of the cursor"
-msgstr "Excluir o termo no lado direito do cursor"
-
-msgid "deselected"
-msgstr "desmarcado"
+msgid "Deletion failed"
+msgstr "Exclusão falhou"
 
 msgid "DIAERESIS"
 msgstr "DIAERESIS"
-
-msgid "Digit 0"
-msgstr "Digit 0"
-
-msgid "Digit 1"
-msgstr "Digit 1"
-
-msgid "Digit 2"
-msgstr "Digit 2"
-
-msgid "Digit 3"
-msgstr "Digit 3"
-
-msgid "Digit 4"
-msgstr "Digit 4"
-
-msgid "Digit 5"
-msgstr "Digit 5"
-
-msgid "Digit 6"
-msgstr "Digit 6"
-
-msgid "Digit 7"
-msgstr "Digit 7"
-
-msgid "Digit 8"
-msgstr "Digit 8"
-
-msgid "Digit 9"
-msgstr "Digit 9"
 
 msgid "DIGIT EIGHT"
 msgstr "DIREITO DIREITO"
@@ -936,15 +435,6 @@ msgstr "DIGITAR DOIS"
 msgid "DIGIT ZERO"
 msgstr "DIGIT ZERO"
 
-msgid "Dim grey"
-msgstr "Escurecer cinza"
-
-msgid "Dimensions"
-msgstr "cotas"
-
-msgid "Disabled"
-msgstr "Desabilitado"
-
 msgid "Disabled hotspot %d."
 msgstr "Hotspot %d desabilitado."
 
@@ -954,173 +444,50 @@ msgstr "botão de alternância desativado"
 msgid "Disabled. To move to next available option, use the arrow keys."
 msgstr "Desativado. Para mover para a próxima opção disponível, use as setas do teclado."
 
-msgid "Disc"
-msgstr "Disco"
-
-msgid "Division sign"
-msgstr "Sinal de divisão"
+msgid "Divehi"
+msgstr "Divehi"
 
 msgid "DIVISION SIGN"
 msgstr "SINCRONIZAÇÃO DE DIVISÃO"
 
-msgid "Do you want to override \"%s\"?"
-msgstr "Você quer substituir \"%s\"?"
-
-msgid "Document colors"
-msgstr "Cores do documento"
-
 msgid "Document templates (Staroffice)"
-msgstr "Modelos de documento (Staroffice)"
-
-msgid "Document toolbar"
-msgstr "Barra de documentos"
-
-msgid "does not match"
-msgstr "não corresponde"
+msgstr "Modelos de documentos (Staroffice)"
 
 msgid "DOLLAR SIGN"
 msgstr "SIGN DO DOLLAR"
 
-msgid "Dollar sign"
-msgstr "Sinal de dólar"
-
-msgid "Dong sign"
-msgstr "Placa de Dong"
-
-msgid "Dot"
-msgstr "Ponto"
-
-msgid "Dotted"
-msgstr "Pontilhado"
-
-msgid "Double"
-msgstr "Duplo"
-
-msgid "Double dagger"
-msgstr "Pagão Duplo"
-
-msgid "Double exclamation mark"
-msgstr "Ponto de exclamação duplo"
-
-msgid "Double low-9 quotation mark"
-msgstr "Duplicar aspas de baixa 9"
-
 msgid "DOUBLE LOW-9 QUOTATION MARK"
 msgstr "BAIXA MARCA DE LOW-9"
 
-msgid "Double press shift+tab to return to choices."
-msgstr "Pressione duas vezes Shift+tab para retornar às escolhas."
+msgid "Dutch"
+msgstr "Neerlandês"
 
-msgid "Double question mark"
-msgstr "Ponto de interrogação duplo"
-
-msgid "Download"
-msgstr "BAIXAR"
-
-msgid "Download this file"
-msgstr "Baixar este arquivo"
-
-msgid "downwards arrow to bar"
-msgstr "seta para baixo até barra"
-
-msgid "downwards dashed arrow"
-msgstr "seta tracejada para baixo"
-
-msgid "downwards double arrow"
-msgstr "seta dupla para baixo"
-
-msgid "Drachma sign"
-msgstr "Placa de Dracma"
-
-msgid "Drag file here"
-msgstr "Arraste o arquivo aqui"
-
-msgid "Drag files here"
-msgstr "Arraste os arquivos aqui"
-
-msgid "Draggable element handle icon"
-msgstr "Ícone arrastável do elemento manipulador"
-
-msgid "draggable list"
-msgstr "lista arrastável"
-
-msgid "Drop the files to upload"
-msgstr "Arraste e solte os arquivos para enviar"
-
-msgid "Drop your file here"
-msgstr "Solte seu arquivo aqui"
-
-msgid "Drop zone occupied by "
-msgstr "Zona de solto ocupada por "
-
-msgid "Dropdown"
-msgstr "Suspensa"
-
-msgid "dropdown list"
-msgstr "lista suspensa"
-
-msgid "Dropdown toolbar"
-msgstr "Barra de ferramentas"
-
-msgid "Edit"
-msgstr "Alterar"
-
-msgid "Edit block"
-msgstr "Editar bloco"
-
-msgid "Editor toolbar"
-msgstr "Barra de ferramentas"
-
-msgid "Element deleted."
-msgstr "Elemento excluído."
-
-msgid "Element of"
-msgstr "Elemento de"
-
-msgid "eliminate choice number %d"
-msgstr "eliminar escolha número %d"
-
-msgid "eliminated"
-msgstr "eliminado"
+msgid "Dutch (Netherlands)"
+msgstr "Holandês (Holanda)"
 
 msgid "EM DASH"
 msgstr "EM DASH"
 
-msgid "Em dash"
-msgstr "Em dash"
-
-msgid "empty"
-msgstr "Vazio"
-
-msgid "Empty dropzone."
-msgstr "Área dropbox vazia."
-
-msgid "Empty files are not accepted, please try again."
-msgstr "Arquivos vazios não são aceitos. Por favor, tente novamente."
-
-msgid "Empty set"
-msgstr "Conjunto vazio"
-
 msgid "EN DASH"
 msgstr "ENCERRAMENTO"
 
-msgid "En dash"
-msgstr "Min traço"
+msgid "English"
+msgstr "Portuguese-Brazil"
 
-msgid "Enabled"
-msgstr "Ativado"
+msgid "English (Australia)"
+msgstr "Inglês (Austrália)"
 
-msgid "End of document reached. Continuing from the beginning."
-msgstr "Fim do documento alcançado. Continuando desde o início."
+msgid "English (India)"
+msgstr "Inglês (Índia)"
 
-msgid "end with leftwards arrow above"
-msgstr "termina com a seta esquerda acima"
+msgid "English (United Kingdom)"
+msgstr "Portuguese (Brazil) pt-BR"
+
+msgid "English (United States)"
+msgstr "Portuguese (Brazil) pt-BR"
 
 msgid "Enhanced metafile"
-msgstr "Metafile aprimorado"
-
-msgid "enter fullscreen"
-msgstr "entrar em tela cheia"
+msgstr "Metarquivo aprimorado"
 
 msgid "EQUALS SIGN"
 msgstr "SIGA DE EQUALS"
@@ -1128,143 +495,65 @@ msgstr "SIGA DE EQUALS"
 msgid "Eraser"
 msgstr "Eraser"
 
-msgid "Error"
-msgstr "ERRO"
+msgid "Estonian"
+msgstr "Estônio"
 
-msgid "Error in result"
-msgstr "Erro no resultado"
-
-msgid "Error in syntax"
-msgstr "Erro na sintaxe"
-
-msgid "Error in value"
-msgstr "Erro no valor"
+msgid "Estonian (Estonia)"
+msgstr "Estônio (Estônia)"
 
 msgid "EURO SIGN"
 msgstr "EURO SIGN"
 
-msgid "Euro sign"
-msgstr "Placa de euro"
-
-msgid "Euro-currency sign"
-msgstr "Sinal de euromoeda"
-
 msgid "EXCLAMATION MARK"
 msgstr "MARCA DE EXCLAMAÇÃO"
-
-msgid "Exclamation question mark"
-msgstr "Ponto de interrogação"
-
-msgid "Execute"
-msgstr "Executar"
 
 msgid "Exit full screen"
 msgstr "Sair da tela cheia"
 
-msgid "exit fullscreen"
-msgstr "sair de tela cheia"
+msgid "exporting item %d of %d"
+msgstr "exportando item %d de %d"
 
-msgid "Exit test review"
-msgstr "Sair revisão de teste"
+msgid "Extra time has been removed"
+msgstr "O tempo extra foi removido"
 
-msgid "exp"
-msgstr "exp"
+msgid "Extra time limit adjusted to %s"
+msgstr "Limite de tempo extra ajustado a %s"
 
-msgid "expected formats: %s"
-msgstr "formatos esperados: %s"
+msgid "Faroese"
+msgstr "Faroese"
 
-msgid "Exponent"
-msgstr "Expoente"
-
-msgid "Export CSV"
-msgstr "Exportar como CSV"
-
-msgid "Factorial"
-msgstr "Fatorial"
-
-msgid "fast"
-msgstr "rápido"
-
-msgid "female"
-msgstr "Feminino"
+msgid "Farsi (Iran)"
+msgstr "Farsi (Iran)"
 
 msgid "FEMININE ORDINAL INDICATOR"
 msgstr "INDICADOR ORDINAL DO FEMININININO"
 
-msgid "Fields must match"
-msgstr "Os campos devem corresponder"
-
-msgid "File download failed"
-msgstr "Download de arquivo falhou"
-
-msgid "File Properties"
-msgstr "Propriedades do arquivo"
-
-msgid "file selected"
-msgstr "arquivo selecionado"
-
-msgid "File selected successfully"
-msgstr "Arquivo selecionado com sucesso"
-
-msgid "files"
-msgstr "Arquivos"
-
-msgid "files selected"
-msgstr "arquivos selecionados"
-
-msgid "Filter"
-msgstr "filtro"
-
-msgid "Filter by value"
-msgstr "Filtro por valor"
+msgid "Filipino"
+msgstr "filipino"
 
 msgid "Finish the test"
 msgstr "Terminar o teste"
 
-msgid "First page"
-msgstr "Primeira página"
+msgid "Finnish"
+msgstr "Finlandês"
 
-msgid "Fit to width"
-msgstr "Ajustar à largura"
+msgid "Finnish (Finland)"
+msgstr "Finlandês (Finlândia)"
 
 msgid "Flash video"
 msgstr "Vídeo Flash"
 
-msgid "floor"
-msgstr "piso"
-
 msgid "Flowchart-based programming environment & TI Interactive Workbook"
-msgstr "Ambiente de programação baseado em Flowchart e TI Interativo"
+msgstr "Ambiente de programação baseado em fluxograma e TI Interactive Workbook"
 
-msgid "Folders are not accepted, expected formats are: %s"
-msgstr "Pastas não são aceitas, formatos esperados são: %s"
+msgid "French"
+msgstr "francês"
 
-msgid "Font Background Color"
-msgstr "Cor do fundo da fonte"
+msgid "French (Canada)"
+msgstr "French (Canada)"
 
-msgid "Font Color"
-msgstr "Font Color"
-
-msgid "Font Family"
-msgstr "Família de fonte"
-
-msgid "Font Size"
-msgstr "Font Size"
-
-msgid "For all"
-msgstr "Para todos"
-
-msgid "Form"
-msgstr "Formulário"
-
-msgid "Fraction slash"
-msgstr "Barra de fração"
-
-msgid "French franc sign"
-msgstr "Sinal de franco francês"
-
-msgid "From"
-msgstr "De"
+msgid "French (France)"
+msgstr "Francês (França)"
 
 msgid "Full screen"
 msgstr "Tela cheia"
@@ -1272,17 +561,14 @@ msgstr "Tela cheia"
 msgid "FULL STOP"
 msgstr "PARO COMPLETO"
 
-msgid "Functions"
-msgstr "Funções"
+msgid "Galician"
+msgstr "galego"
 
-msgid "Gap %d %s %s"
-msgstr "Desfasamento %d %s %s"
+msgid "Galician (Spain)"
+msgstr "Galego (Espanha)"
 
 msgid "General Punctuation"
 msgstr "Pontuação Geral"
-
-msgid "Generis Form"
-msgstr "Generis Form"
 
 msgid "Geogebra data file"
 msgstr "Arquivo de dados Geogebra"
@@ -1290,41 +576,38 @@ msgstr "Arquivo de dados Geogebra"
 msgid "Geometric Shapes"
 msgstr "Formas geométricas"
 
-msgid "German penny sign"
-msgstr "Sinal de centavo alemão"
+msgid "Georgian"
+msgstr "georgiano"
 
-msgid "Get History"
-msgstr "Obter histórico"
+msgid "Georgian (Georgia)"
+msgstr "Georgiano (Geórgia)"
 
-msgid "Get the history list"
-msgstr "Obter a lista de histórico"
+msgid "German"
+msgstr "alemão"
+
+msgid "German (Austria)"
+msgstr "Alemão (Áustria)"
+
+msgid "German (Germany)"
+msgstr "Alemão (Alemão)"
+
+msgid "German (Switzerland)"
+msgstr "Alemão (Switzerland)"
 
 msgid "GIF image"
 msgstr "Imagem GIF"
 
-msgid "Go back to previous menu"
-msgstr "Voltar ao menu anterior"
-
-msgid "Go to next question"
-msgstr "Ir para a próxima questão"
-
-msgid "Go to previous question"
-msgstr "Ir para a questão anterior"
-
-msgid "graphic interaction"
-msgstr "interação gráfica"
-
 msgid "GRAVE ACCENT"
 msgstr "ENVIAR ACCENTE"
-
-msgid "Greater-than or equal to"
-msgstr "Maior que ou igual a"
 
 msgid "GREATER-THAN SIGN"
 msgstr "GREADOR-THAN ASSINATURA"
 
-msgid "Greater-than sign"
-msgstr "Sinal de 'maior'"
+msgid "Greek"
+msgstr "Grego"
+
+msgid "Greek (Greece)"
+msgstr "Grego (Grécia)"
 
 msgid "Greek and Coptic"
 msgstr "Grego e Copta"
@@ -1332,17 +615,8 @@ msgstr "Grego e Copta"
 msgid "GREEK CAPITAL LETTER OMEGA"
 msgstr "OMEGA DE CAPITAL DESSULFURAÇÃO"
 
-msgid "Greek letters"
-msgstr "Letras gregas"
-
-msgid "Green"
-msgstr "Verde"
-
-msgid "Grey"
-msgstr "Cinza"
-
-msgid "Groove"
-msgstr "Groove"
+msgid "Grey On Green"
+msgstr "Cinza no verde"
 
 msgid "group %d."
 msgstr "grupo %d."
@@ -1350,101 +624,50 @@ msgstr "grupo %d."
 msgid "grouped in %s."
 msgstr "agrupados em %s."
 
-msgid "Guarani sign"
-msgstr "Placa de Guarani"
+msgid "Gujarati"
+msgstr "Gujarati"
+
+msgid "Gujarati (India)"
+msgstr "Gujarati (Índia)"
 
 msgid "GZip Compressed Archive"
-msgstr "Arquivo compactado GZip"
-
-msgid "Header column"
-msgstr "Coluna do cabeçalho"
+msgstr "Arquivo Comprimido GZip"
 
 msgid "Header file with extensionsLabels"
 msgstr "Arquivo de cabeçalho com extensLabels"
 
-msgid "Header row"
-msgstr "Linha de cabeçalho"
+msgid "Hebrew"
+msgstr "Hebraico"
 
-msgid "Heading"
-msgstr "Cabeçalho"
+msgid "Hebrew (Israel)"
+msgstr "Hebraico (Israel)"
 
-msgid "Heading 1"
-msgstr "Título 1"
-
-msgid "Heading 2"
-msgstr "Título 2"
-
-msgid "Heading 3"
-msgstr "Título 3"
-
-msgid "Heading 4"
-msgstr "Título 4"
-
-msgid "Heading 5"
-msgstr "Título 5"
-
-msgid "Heading 6"
-msgstr "Título 6"
-
-msgid "Height"
-msgstr "Altura"
-
-msgid "Hide detailed report"
-msgstr "Ocultar relatório detalhado"
-
-msgid "Hide password"
-msgstr "Ocultar senha"
-
-msgid "high pitch"
-msgstr "Tom alto"
-
-msgid "Highlight all"
-msgstr "Destacar todos"
+msgid "Hello World"
+msgstr "Olá mundo"
 
 msgid "Highlighter"
 msgstr "Destaque"
 
+msgid "Hindi"
+msgstr "hindi"
+
+msgid "Hindi (India)"
+msgstr "Hindi (Índia)"
+
 msgid "HORIZONTAL ELLIPSIS"
 msgstr "ELLIPSIS HORIZONTAL"
-
-msgid "Horizontal ellipsis"
-msgstr "elipse horizontal"
-
-msgid "Horizontal text alignment toolbar"
-msgstr "Barra de ferramentas de alinhamento de texto horizontal"
 
 msgid "Hotspot %d has been ordered to position %d."
 msgstr "Hotspot %d foi ordenado para a posição %d."
 
-msgid "hours"
-msgstr "horas"
+msgid "Hungarian"
+msgstr "Húngaro"
 
-msgid "Hryvnia sign"
-msgstr "Sinal de Hryvnia"
-
-msgid "Huge"
-msgstr "Gigante"
-
-msgid "Hyperbolic arc cosine"
-msgstr "Cosseno de arco hiperbólico"
-
-msgid "Hyperbolic arc sine"
-msgstr "Seno de arco hiperbólico"
-
-msgid "Hyperbolic arc tangent"
-msgstr "Arco hiperbólico tangente"
-
-msgid "Hyperbolic cosine"
-msgstr "Cosseno hiperbólico"
-
-msgid "Hyperbolic sine"
-msgstr "Hyperbolic sine"
-
-msgid "Hyperbolic tangent"
-msgstr "Hyperbolic tangent"
+msgid "Hungarian (Hungary)"
+msgstr "Húngaro (Hungária)"
 
 msgid "Hypertext markup language"
-msgstr "Idioma de marcação hipertexto"
+msgstr "Linguagem de marcação de hipertexto"
 
 msgid "HYPHEN-MINUS"
 msgstr "HYPHEN-MINUS"
@@ -1452,134 +675,32 @@ msgstr "HYPHEN-MINUS"
 msgid "I understand"
 msgstr "Eu entendo"
 
-msgid "I understand that this action is permanent."
-msgstr "Compreendo que esta acção seja permanente."
-
-msgid "icon bar button"
-msgstr "botão barra de ícone"
-
-msgid "Identical to"
-msgstr "Identico a"
+msgid "Icelandic"
+msgstr "Icelandic"
 
 msgid "If you move away your last answer will be lost when you come back."
 msgstr "Se você se afastar sua última resposta será perdida quando você voltar."
 
-msgid "In line"
-msgstr "Em linha"
-
-msgid "In progress"
-msgstr "Em Execução"
-
-msgid "inactive"
-msgstr "Inativo"
-
 msgid "Inactive. To move to next available option, use the arrow keys."
 msgstr "Inativo. Para mover para a próxima opção disponível, use as teclas de seta."
-
-msgid "incomplete (%d)"
-msgstr "incompleto (%d)"
-
-msgid "incorrect"
-msgstr "incorreto"
 
 msgid "Incorrect."
 msgstr "Incorreto."
 
-msgid "Increase indent"
-msgstr "Aumentar recuo"
+msgid "Indonesian"
+msgstr "indonésio"
 
-msgid "Indian rupee sign"
-msgstr "Sinal de rupia indiana"
-
-msgid "Infinity"
-msgstr "Infinito"
-
-msgid "informational item %d"
-msgstr "item informativo %d"
+msgid "Indonesian (Indonesia)"
+msgstr "Indonésio (Indonésia)"
 
 msgid "Informational Item."
 msgstr "Item informativo."
 
-msgid "Inline"
-msgstr "Embutido"
-
-msgid "Insert column left"
-msgstr "Inserir coluna à esquerda"
-
-msgid "Insert column right"
-msgstr "Inserir coluna à direita"
-
-msgid "Insert entry"
-msgstr "Inserir entrada"
-
-msgid "Insert image"
-msgstr "Inserir imagem"
-
-msgid "Insert math"
-msgstr "Insert math"
-
-msgid "Insert math expression"
-msgstr "Inserir expressão matemática"
-
-msgid "Insert paragraph after block"
-msgstr "Inserir parágrafo após o bloco"
-
-msgid "Insert paragraph before block"
-msgstr "Inserir parágrafo antes do bloco"
-
-msgid "Insert row above"
-msgstr "Inserir linha acima"
-
-msgid "Insert row below"
-msgstr "Inserir linha abaixo"
-
-msgid "Insert table"
-msgstr "Inserir tabela"
-
-msgid "Inset"
-msgstr "Inset"
-
-msgid "Integral"
-msgstr "Integral"
-
 msgid "Interaction %s is not supported in test runner."
 msgstr "A interação %s não é suportada em runner de teste."
 
-msgid "Intersection"
-msgstr "Interseção"
-
-msgid "Invalid format, please refer to the instructions."
-msgstr "Formato inválido, por favor consulte as instruções."
-
-msgid "Invalid input"
-msgstr "Invalid input"
-
-msgid "Invalid input for function"
-msgstr "Entrada inválida para a função"
-
-msgid "Invalid or corrupted PDF file."
-msgstr "Arquivo PDF inválido ou corrompido."
-
-msgid "invalid regular expression"
-msgstr "expressão regular inválida"
-
-msgid "Invalid value, please refer to the instructions"
-msgstr "Valor inválido, por favor consulte as instruções"
-
-msgid "Invalid value."
-msgstr "Valor inválido."
-
-msgid "invalid:"
-msgstr "inválido:"
-
 msgid "INVERTED EXCLAMATION MARK"
 msgstr "MARCADOR INVERTIDO"
-
-msgid "Inverted exclamation mark"
-msgstr "Ponto de exclamação invertido"
-
-msgid "Inverted question mark"
-msgstr "Ponto de interrogação invertido"
 
 msgid "INVERTED QUESTION MARK"
 msgstr "MARCADOR INVERTIDO"
@@ -1587,29 +708,35 @@ msgstr "MARCADOR INVERTIDO"
 msgid "Issue with preview item \"%s\": %s"
 msgstr "Issue com preview item \"%s\": %s"
 
-msgid "Italic"
-msgstr "Italic"
+msgid "Italian"
+msgstr "italiano"
 
-msgid "items per page"
-msgstr "Itens por página"
+msgid "Italian (Italy)"
+msgstr "Italiano (Itália)"
+
+msgid "Item attachment"
+msgstr "Item anexado"
+
+msgid "Japanese"
+msgstr "japonês"
+
+msgid "Japanese (Japan)"
+msgstr "Japonês (Japão)"
 
 msgid "Javascript code"
-msgstr "Código Javascript"
+msgstr "Código javascript"
 
 msgid "JPEG image"
-msgstr "Imagem JPEG"
+msgstr "imagem JPEG"
 
-msgid "Jump Menu"
-msgstr "Pular Menu"
+msgid "Kannada"
+msgstr "Kannada"
 
-msgid "Jump to"
-msgstr "Pular para"
+msgid "Kazakh"
+msgstr "Kazakh"
 
-msgid "Justify"
-msgstr "Justificar"
-
-msgid "Justify cell text"
-msgstr "Justificar texto celular"
+msgid "Kazakh (Kazakhstan)"
+msgstr "Kazakh (Kazakhstan)"
 
 msgid "Keep answering"
 msgstr "Continuar respondendo"
@@ -1617,35 +744,29 @@ msgstr "Continuar respondendo"
 msgid "Keep attempting"
 msgstr "Continue tentando"
 
-msgid "Kip sign"
-msgstr "Placa de Kip"
+msgid "Khmer"
+msgstr "Khmer"
 
-msgid "Label"
-msgstr "Descrição"
+msgid "Korean"
+msgstr "coreano"
+
+msgid "Korean (South Korea)"
+msgstr "Coreano (Coreia do Sul)"
+
+msgid "Kyrgyz"
+msgstr "Kyrgyz"
+
+msgid "Lao"
+msgstr "Lao"
 
 msgid "Large brush"
 msgstr "Escova grande"
-
-msgid "Last page"
-msgstr "Última página"
-
-msgid "Last result"
-msgstr "Último resultado"
-
-msgid "last saved on %s"
-msgstr "última salvo em %s"
-
-msgid "LaTeX command mode"
-msgstr "Modo de comando LaTeX"
 
 msgid "LATIN CAPITAL LETTER A"
 msgstr "LATIN LETTER CAPITAL A"
 
 msgid "LATIN CAPITAL LETTER A WITH ACUTE"
 msgstr "LATIN LETTER DE CAPITAL COM A CONTA"
-
-msgid "Latin capital letter a with breve"
-msgstr "Letra latina com breve"
 
 msgid "LATIN CAPITAL LETTER A WITH BREVE"
 msgstr "LATIN LETTER CAPITAL UMA BREVE"
@@ -1662,14 +783,8 @@ msgstr "LETTER DE CAPITAL LATIN UM GRANDE"
 msgid "LATIN CAPITAL LETTER A WITH MACRON"
 msgstr "LATIN LETTER MAIS UM COM MACRON"
 
-msgid "Latin capital letter a with macron"
-msgstr "Letra latina com macro com letra macron"
-
 msgid "LATIN CAPITAL LETTER A WITH OGONEK"
 msgstr "LATIN LETTER CAPITAL A COM OGONEK"
-
-msgid "Latin capital letter a with ogonek"
-msgstr "Letra latina com letras maiúsculas com ogonek"
 
 msgid "LATIN CAPITAL LETTER A WITH RING ABOVE"
 msgstr "LATIN LETTER DA CAPITAL COM A SOBRE"
@@ -1689,14 +804,8 @@ msgstr "LATIN LETTER CAPITAL C"
 msgid "LATIN CAPITAL LETTER C WITH ACUTE"
 msgstr "LATIN LETTER DE CAPITAL COM A CONTA"
 
-msgid "Latin capital letter c with acute"
-msgstr "Letra latina c com agudo"
-
 msgid "LATIN CAPITAL LETTER C WITH CARON"
 msgstr "LATIN LETTER C CAPITAL COM CARREGADO"
-
-msgid "Latin capital letter c with caron"
-msgstr "Letra latina c com carão"
 
 msgid "LATIN CAPITAL LETTER C WITH CEDILLA"
 msgstr "LATIN LETTER C CAPITAL COM CEDILLA"
@@ -1704,26 +813,14 @@ msgstr "LATIN LETTER C CAPITAL COM CEDILLA"
 msgid "LATIN CAPITAL LETTER C WITH CIRCUMFLEX"
 msgstr "LATIN LETTER CAPITAL C COM CIRCUMFLEX"
 
-msgid "Latin capital letter c with circumflex"
-msgstr "Letra latina c com circunflexo"
-
 msgid "LATIN CAPITAL LETTER C WITH DOT ABOVE"
 msgstr "LATIN LETTER C CAPITAL COM ABAIXO SOBRE"
-
-msgid "Latin capital letter c with dot above"
-msgstr "Letra latina c com ponto acima"
 
 msgid "LATIN CAPITAL LETTER D"
 msgstr "LATIN LETTER DE CAPITAL"
 
-msgid "Latin capital letter d with caron"
-msgstr "Letra em latina d com carrinho"
-
 msgid "LATIN CAPITAL LETTER D WITH CARON"
 msgstr "LATIN LETTER DA CAPITAL COM CARTA"
-
-msgid "Latin capital letter d with stroke"
-msgstr "Letra latina d com traço"
 
 msgid "LATIN CAPITAL LETTER D WITH STROKE"
 msgstr "LATIN LETTER DA DESSULFURAÇÃO COM STROKE"
@@ -1734,14 +831,8 @@ msgstr "LATIN LETTER DE CAPITAL"
 msgid "LATIN CAPITAL LETTER E WITH ACUTE"
 msgstr "LATIN LETTER DE CAPITAL COM A CONTA"
 
-msgid "Latin capital letter e with breve"
-msgstr "Letra em latim e com breve"
-
 msgid "LATIN CAPITAL LETTER E WITH BREVE"
 msgstr "POR LETTER CAPITAL DE LATIN COM BREVE"
-
-msgid "Latin capital letter e with caron"
-msgstr "Letra em maiúsculas e com carão"
 
 msgid "LATIN CAPITAL LETTER E WITH CARON"
 msgstr "LATIN LETTER CAPITAL E COM CARREGAMENTO"
@@ -1752,9 +843,6 @@ msgstr "LATIN LETTER CAPITAL COM CIRCUMFLEX"
 msgid "LATIN CAPITAL LETTER E WITH DIAERESIS"
 msgstr "LATIN LETTER DE CAPITAL COM A DISPOSITIVO"
 
-msgid "Latin capital letter e with dot above"
-msgstr "Letra latina e com ponto acima"
-
 msgid "LATIN CAPITAL LETTER E WITH DOT ABOVE"
 msgstr "O LETTER CAPITAL DE LATIN COM O BAIXO SOBRE"
 
@@ -1764,20 +852,11 @@ msgstr "O LATIN LETTER CAPITAL COM GRANDE"
 msgid "LATIN CAPITAL LETTER E WITH MACRON"
 msgstr "LATIN LETTER CAPITAL E COM MACRON"
 
-msgid "Latin capital letter e with macron"
-msgstr "Letra latina e com macron"
-
 msgid "LATIN CAPITAL LETTER E WITH OGONEK"
 msgstr "LATIN LETTER CAPITAL COM OGONEK"
 
-msgid "Latin capital letter e with ogonek"
-msgstr "Letra latina e com ogonek"
-
 msgid "LATIN CAPITAL LETTER ENG"
 msgstr "ENG DE LETTER CAPITAL"
-
-msgid "Latin capital letter eng"
-msgstr "Carta latina eng"
 
 msgid "LATIN CAPITAL LETTER ETH"
 msgstr "ETH LETTER DE LATIN CAPITAL"
@@ -1791,23 +870,11 @@ msgstr "LATIN LETTER CAPITAL G"
 msgid "LATIN CAPITAL LETTER G WITH BREVE"
 msgstr "LATIN LETTER DE CAPITAL COM O DESAFIO"
 
-msgid "Latin capital letter g with breve"
-msgstr "Letra em latina com breve"
-
-msgid "Latin capital letter g with cedilla"
-msgstr "Letra latina com cedilha"
-
 msgid "LATIN CAPITAL LETTER G WITH CEDILLA"
 msgstr "LATIN LETTER DE CAPITAL COM CEDILLA"
 
-msgid "Latin capital letter g with circumflex"
-msgstr "Letra em latina com circunflexo"
-
 msgid "LATIN CAPITAL LETTER G WITH CIRCUMFLEX"
 msgstr "LATIN LETTER DE CAPITAL COM CIRCUMFLEX"
-
-msgid "Latin capital letter g with dot above"
-msgstr "Letra latina g com ponto acima"
 
 msgid "LATIN CAPITAL LETTER G WITH DOT ABOVE"
 msgstr "LATIN LETTER DE CAPITAL COM DOTA SOBRE"
@@ -1818,12 +885,6 @@ msgstr "LATIN LETTER DE CAPITAL H"
 msgid "LATIN CAPITAL LETTER H WITH CIRCUMFLEX"
 msgstr "LATIN LETTER CAPITAL COM CIRCUMFLEX"
 
-msgid "Latin capital letter h with circumflex"
-msgstr "Letra de capital latina h com circunflexo"
-
-msgid "Latin capital letter h with stroke"
-msgstr "Letra latina h com traço"
-
 msgid "LATIN CAPITAL LETTER I"
 msgstr "LATIN LETTER CAPITAL I"
 
@@ -1832,9 +893,6 @@ msgstr "LETTER CAPITAL LATIN EU COM ACUAR"
 
 msgid "LATIN CAPITAL LETTER I WITH BREVE"
 msgstr "LETTER CAPITAL LATIN EU COM ESCOLHER"
-
-msgid "Latin capital letter i with breve"
-msgstr "Letra latina i com breve"
 
 msgid "LATIN CAPITAL LETTER I WITH CIRCUMFLEX"
 msgstr "LATIN LETTER CAPITAL I COM CIRCUMFLEX"
@@ -1845,14 +903,8 @@ msgstr "LETTER CAPITAL DE LATIN EU COM A DISPOSITIVO"
 msgid "LATIN CAPITAL LETTER I WITH DOT ABOVE"
 msgstr "LETTER CAPITAL LATIN EU COM DOTA SOBRE"
 
-msgid "Latin capital letter i with dot above"
-msgstr "Letra latina i com ponto acima"
-
 msgid "LATIN CAPITAL LETTER I WITH GRAVE"
 msgstr "LATIN LETTER CAPITAL EU COM GRANDE"
-
-msgid "Latin capital letter i with macron"
-msgstr "Letra latina i com macron"
 
 msgid "LATIN CAPITAL LETTER I WITH MACRON"
 msgstr "LATIN LETTER CAPITAL I COM MACRON"
@@ -1860,20 +912,11 @@ msgstr "LATIN LETTER CAPITAL I COM MACRON"
 msgid "LATIN CAPITAL LETTER I WITH OGONEK"
 msgstr "LATIN LETTER CAPITAL I COM OGONEK"
 
-msgid "Latin capital letter i with ogonek"
-msgstr "Letra latina i com ogonek"
-
-msgid "Latin capital letter i with tilde"
-msgstr "Letra latina i com tiro"
-
 msgid "LATIN CAPITAL LETTER I WITH TILDE"
 msgstr "LATIN LETTER CAPITAL I COM TILDE"
 
 msgid "LATIN CAPITAL LETTER J"
 msgstr "LETTER DE CAPITAL LATIN J"
-
-msgid "Latin capital letter j with circumflex"
-msgstr "Carteira latina j com circunflexo"
 
 msgid "LATIN CAPITAL LETTER K"
 msgstr "LETTER DE CAPITAL LATIN K"
@@ -1881,29 +924,11 @@ msgstr "LETTER DE CAPITAL LATIN K"
 msgid "LATIN CAPITAL LETTER K WITH CEDILLA"
 msgstr "LATIN LETTER DE CAPITAL COM CEDILLA"
 
-msgid "Latin capital letter k with cedilla"
-msgstr "Letra latina k com cedilha"
-
 msgid "LATIN CAPITAL LETTER L"
 msgstr "LATIN LETTER CAPITAL L"
 
-msgid "Latin capital letter l with acute"
-msgstr "Letra em latina l com aguda"
-
-msgid "Latin capital letter l with caron"
-msgstr "Letra latina l com carão"
-
-msgid "Latin capital letter l with cedilla"
-msgstr "Letra latina com cedilha"
-
 msgid "LATIN CAPITAL LETTER L WITH CEDILLA"
 msgstr "LATIN LETTER CAPITAL COM CEDILLA"
-
-msgid "Latin capital letter l with middle dot"
-msgstr "Letra latina l com ponto central"
-
-msgid "Latin capital letter l with stroke"
-msgstr "Letra latina l com traço"
 
 msgid "LATIN CAPITAL LETTER L WITH STROKE"
 msgstr "POR LETTER CAPITAL DE LATIN COM STROKE"
@@ -1914,23 +939,14 @@ msgstr "LATIN LETTER CAPITAL M"
 msgid "LATIN CAPITAL LETTER N"
 msgstr "LATIN LETTER CAPITAL N"
 
-msgid "Latin capital letter n with acute"
-msgstr "Letra em latina n com aguda"
-
 msgid "LATIN CAPITAL LETTER N WITH ACUTE"
 msgstr "LATIN LETTER DE CAPITAL COM A CONTA"
 
 msgid "LATIN CAPITAL LETTER N WITH CARON"
 msgstr "LATIN LETTER CAPITAL N COM CARTA"
 
-msgid "Latin capital letter n with caron"
-msgstr "Letra latina n com carão"
-
 msgid "LATIN CAPITAL LETTER N WITH CEDILLA"
 msgstr "LATIN LETTER CAPITAL N COM CEDILLA"
-
-msgid "Latin capital letter n with cedilla"
-msgstr "Letra em latina n com cedilha"
 
 msgid "LATIN CAPITAL LETTER N WITH TILDE"
 msgstr "LATIN LETTER CAPITAL N COM TAMBÉRIO"
@@ -1940,9 +956,6 @@ msgstr "LATIN LETTER DE CAPITAL"
 
 msgid "LATIN CAPITAL LETTER O WITH ACUTE"
 msgstr "LATIN O LETTER DE CAPITAL COM A CONTA"
-
-msgid "Latin capital letter o with breve"
-msgstr "Letra latina com breve"
 
 msgid "LATIN CAPITAL LETTER O WITH BREVE"
 msgstr "LATIN O LETTER CAPITAL COM O DESAFIO"
@@ -1956,17 +969,11 @@ msgstr "LATIN O LETTER DE CAPITAL COM A DISPOSITIVO"
 msgid "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE"
 msgstr "O LETTER DE LATIN CAPITAL COM A ACEITA EM DOBRO"
 
-msgid "Latin capital letter o with double acute"
-msgstr "Letra latina com cifra dupla"
-
 msgid "LATIN CAPITAL LETTER O WITH GRAVE"
 msgstr "O LATIN LETTER DE CAPITAL COM GRANDE"
 
 msgid "LATIN CAPITAL LETTER O WITH MACRON"
 msgstr "LATIN O LETTER DE CAPITAL COM MACRON"
-
-msgid "Latin capital letter o with macron"
-msgstr "Letra latina com macro"
 
 msgid "LATIN CAPITAL LETTER O WITH STROKE"
 msgstr "O LETTER DE LATIN CAPITAL COM A INICIAR"
@@ -1983,26 +990,14 @@ msgstr "LETTER DE CAPITAL LATIN Q"
 msgid "LATIN CAPITAL LETTER R"
 msgstr "LATIN LETTER CAPITAL"
 
-msgid "Latin capital letter r with acute"
-msgstr "Letra latina r com agudo"
-
 msgid "LATIN CAPITAL LETTER R WITH ACUTE"
 msgstr "LETTER DE LATIN CAPITAL COM A CONTA"
-
-msgid "Latin capital letter r with caron"
-msgstr "Letra latina r com carão"
 
 msgid "LATIN CAPITAL LETTER R WITH CARON"
 msgstr "LETTER DE LATIN CAPITAL COM CARREGADO"
 
-msgid "Latin capital letter r with cedilla"
-msgstr "Letra latina r com cedilha"
-
 msgid "LATIN CAPITAL LETTER S"
 msgstr "LATIN LETTER CAPITAL"
-
-msgid "Latin capital letter s with acute"
-msgstr "Letras em latina com agudo"
 
 msgid "LATIN CAPITAL LETTER S WITH ACUTE"
 msgstr "LATIN LETTER DE CAPITAL COM ACUAR"
@@ -2010,17 +1005,8 @@ msgstr "LATIN LETTER DE CAPITAL COM ACUAR"
 msgid "LATIN CAPITAL LETTER S WITH CARON"
 msgstr "LATIN LETTER DE CAPITAL COM CARTA"
 
-msgid "Latin capital letter s with caron"
-msgstr "Letras em maiúsculas do latim com carão"
-
-msgid "Latin capital letter s with cedilla"
-msgstr "Letras latinas com cedilha"
-
 msgid "LATIN CAPITAL LETTER S WITH CEDILLA"
 msgstr "LATIN LETTER DE CAPITAL COM CEDILLA"
-
-msgid "Latin capital letter s with circumflex"
-msgstr "Letras em maiúsculas em latim com circunflexo"
 
 msgid "LATIN CAPITAL LETTER S WITH CIRCUMFLEX"
 msgstr "LATIN LETTER CAPITAL COM CIRCUMFLEX"
@@ -2028,23 +1014,14 @@ msgstr "LATIN LETTER CAPITAL COM CIRCUMFLEX"
 msgid "LATIN CAPITAL LETTER T"
 msgstr "LATIN LETTER DE CAPITAL"
 
-msgid "Latin capital letter t with caron"
-msgstr "Letra de capital latino com carrinho"
-
 msgid "LATIN CAPITAL LETTER T WITH CARON"
 msgstr "LETTER DE LATIN CAPITAL COM CARTA"
 
 msgid "LATIN CAPITAL LETTER T WITH CEDILLA"
 msgstr "LATIN LETTER DE CAPITAL COM CEDILLA"
 
-msgid "Latin capital letter t with cedilla"
-msgstr "Letra em latino com cedilha"
-
 msgid "LATIN CAPITAL LETTER T WITH STROKE"
 msgstr "LATIN LETTER DA CAPITAL COM INICIAR"
-
-msgid "Latin capital letter t with stroke"
-msgstr "Letra latina com traço"
 
 msgid "LATIN CAPITAL LETTER THORN"
 msgstr "ESCOLHER LETTER CAPITAL"
@@ -2058,9 +1035,6 @@ msgstr "LATIN LETTER DE CAPITAL COM A CONTA"
 msgid "LATIN CAPITAL LETTER U WITH BREVE"
 msgstr "LATIN O LETTER DE CAPITAL COM O BREVE"
 
-msgid "Latin capital letter u with breve"
-msgstr "Letra de capital latino com breve"
-
 msgid "LATIN CAPITAL LETTER U WITH CIRCUMFLEX"
 msgstr "LATIN LETTER DE CAPITAL COM CIRCUMFLEX"
 
@@ -2070,41 +1044,23 @@ msgstr "LATIN LETTER DE CAPITAL COM A DISPOSITIVO"
 msgid "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE"
 msgstr "LATIN LETTER DE CAPITAL U COM ATUALIZAÇÃO EM DOBRO"
 
-msgid "Latin capital letter u with double acute"
-msgstr "Letra latina u com acúmulo duplo"
-
 msgid "LATIN CAPITAL LETTER U WITH GRAVE"
 msgstr "LATIN LETTER DE CAPITAL COM GRANDE"
-
-msgid "Latin capital letter u with macron"
-msgstr "Letra de capital latino com macron"
 
 msgid "LATIN CAPITAL LETTER U WITH MACRON"
 msgstr "LATIN LETTER DE CAPITAL COM MACRON"
 
-msgid "Latin capital letter u with ogonek"
-msgstr "Letra latina u com ogonek"
-
 msgid "LATIN CAPITAL LETTER U WITH OGONEK"
 msgstr "LATIN LETTER DE CAPITAL COM OGONEK"
 
-msgid "Latin capital letter u with ring above"
-msgstr "Caracteres latinos com anel acima"
-
 msgid "LATIN CAPITAL LETTER U WITH TILDE"
 msgstr "LATIN LETTER DE CAPITAL COM TAMBÉRIO"
-
-msgid "Latin capital letter u with tilde"
-msgstr "Letra de capital latino u com tiro"
 
 msgid "LATIN CAPITAL LETTER V"
 msgstr "LETTER DE CAPITAL LATIN V"
 
 msgid "LATIN CAPITAL LETTER W"
 msgstr "LETADOR DE CAPITAL LATIN O"
-
-msgid "Latin capital letter w with circumflex"
-msgstr "Letra de capital latim estava com circunflexo"
 
 msgid "LATIN CAPITAL LETTER W WITH CIRCUMFLEX"
 msgstr "LATIN LETTER CAPITAL COM CIRCUMFLEX"
@@ -2118,14 +1074,8 @@ msgstr "LATIN LETTER DE CAPITAL Y"
 msgid "LATIN CAPITAL LETTER Y WITH ACUTE"
 msgstr "LATIN LETTER DA CAPITAL COM A CONTA"
 
-msgid "Latin capital letter y with circumflex"
-msgstr "Letra de capital latino com circunflexo"
-
 msgid "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX"
 msgstr "LATIN LETTER DA CAPITAL COM CIRCUMFLEX"
-
-msgid "Latin capital letter y with diaeresis"
-msgstr "Letra de capital latino com diaeresis"
 
 msgid "LATIN CAPITAL LETTER Y WITH DIAERESIS"
 msgstr "LATIN LETTER Y DA CAPITAL COM A DISPOSITIVO"
@@ -2133,29 +1083,14 @@ msgstr "LATIN LETTER Y DA CAPITAL COM A DISPOSITIVO"
 msgid "LATIN CAPITAL LETTER Z"
 msgstr "LETTER DE CAPITAL LATIN Z"
 
-msgid "Latin capital letter z with acute"
-msgstr "Letra em latina com agudo"
-
 msgid "LATIN CAPITAL LETTER Z WITH ACUTE"
 msgstr "LATIN LETTER Z COM ATUAL"
-
-msgid "Latin capital letter z with caron"
-msgstr "Carta latina z com carrinho"
 
 msgid "LATIN CAPITAL LETTER Z WITH CARON"
 msgstr "LATIN LETTER Z COM CARTA CAPITAL"
 
-msgid "Latin capital letter z with dot above"
-msgstr "Letra latina z com ponto acima"
-
 msgid "LATIN CAPITAL LETTER Z WITH DOT ABOVE"
 msgstr "LATIN LETTER Z COM ABAIXO SOBRE"
-
-msgid "Latin capital ligature ij"
-msgstr "ligatura latina ij"
-
-msgid "Latin capital ligature oe"
-msgstr "ligadura latina de capital"
 
 msgid "LATIN CAPITAL LIGATURE OE"
 msgstr "OE LATIN LIGATURA CAPITAL"
@@ -2168,9 +1103,6 @@ msgstr "PEQUENO LATIN O LETTER A"
 
 msgid "LATIN SMALL LETTER A WITH ACUTE"
 msgstr "A LATIN PEQUENO O LETTER UMA CONTA"
-
-msgid "Latin small letter a with breve"
-msgstr "Letra em latim pequena com breve"
 
 msgid "LATIN SMALL LETTER A WITH BREVE"
 msgstr "PEQUENO O LETTER UMA COM O MOINHA"
@@ -2187,14 +1119,8 @@ msgstr "PEQUENO O LETTER UMA GRANDE"
 msgid "LATIN SMALL LETTER A WITH MACRON"
 msgstr "PEQUENO O LETTER UMA COM MACRON"
 
-msgid "Latin small letter a with macron"
-msgstr "Letra em latim pequena a com macro"
-
 msgid "LATIN SMALL LETTER A WITH OGONEK"
 msgstr "LATIN PEQUENO LETTER UMA SEM OGONEK"
-
-msgid "Latin small letter a with ogonek"
-msgstr "Letra latina pequena uma com ogonek"
 
 msgid "LATIN SMALL LETTER A WITH RING ABOVE"
 msgstr "PEQUENO O LETTER UMA ESTANDO SOBRE"
@@ -2211,23 +1137,14 @@ msgstr "SMALL LETTER B"
 msgid "LATIN SMALL LETTER C"
 msgstr "SMALL LETTER C"
 
-msgid "Latin small letter c with acute"
-msgstr "Pequena letra latina c com agudo"
-
 msgid "LATIN SMALL LETTER C WITH ACUTE"
 msgstr "A LATIN PEQUENO C COM ATUALIZAÇÃO"
 
 msgid "LATIN SMALL LETTER C WITH CARON"
 msgstr "SMALL LETTER C COM CARREGAMENTO"
 
-msgid "Latin small letter c with caron"
-msgstr "Letra latina c com carão"
-
 msgid "LATIN SMALL LETTER C WITH CEDILLA"
 msgstr "LATIN SMALL LETTER C COM CEDILLA"
-
-msgid "Latin small letter c with circumflex"
-msgstr "Letra em latim c com circunflexo"
 
 msgid "LATIN SMALL LETTER C WITH CIRCUMFLEX"
 msgstr "A LATIN PEQUENO C COM CIRCUMFLEX"
@@ -2235,29 +1152,17 @@ msgstr "A LATIN PEQUENO C COM CIRCUMFLEX"
 msgid "LATIN SMALL LETTER C WITH DOT ABOVE"
 msgstr "SMALL LETTER C COM DOMESTICAR SOBRE"
 
-msgid "Latin small letter c with dot above"
-msgstr "Pequena letra latina c com ponto acima"
-
 msgid "LATIN SMALL LETTER D"
 msgstr "SMALL LETTER D"
 
 msgid "LATIN SMALL LETTER D WITH CARON"
 msgstr "SMALL LETTER D COM CARREGAMENTO"
 
-msgid "Latin small letter d with caron"
-msgstr "Letra latim pequena d com carão"
-
-msgid "Latin small letter d with stroke"
-msgstr "Letra latina pequena d com traço"
-
 msgid "LATIN SMALL LETTER D WITH STROKE"
 msgstr "PEQUENO O LETTER D COM STROKE"
 
 msgid "LATIN SMALL LETTER DOTLESS I"
 msgstr "LATIN SMALL LETTER DOTLESS I"
-
-msgid "Latin small letter dotless i"
-msgstr "Pequena letra latina dotless i"
 
 msgid "LATIN SMALL LETTER E"
 msgstr "PEQUENO O LETTER E"
@@ -2268,14 +1173,8 @@ msgstr "A LATIN PEQUENO LETTER E COM A CONTA"
 msgid "LATIN SMALL LETTER E WITH BREVE"
 msgstr "PEQUENO O LETTER E COM ESQUERDAR"
 
-msgid "Latin small letter e with breve"
-msgstr "Letra em latim pequena e com breve"
-
 msgid "LATIN SMALL LETTER E WITH CARON"
 msgstr "SMALL LETTER E COM CARREGAMENTO"
-
-msgid "Latin small letter e with caron"
-msgstr "Letra latim pequena e com carão"
 
 msgid "LATIN SMALL LETTER E WITH CIRCUMFLEX"
 msgstr "A LATIN SMALL LETTER E COM CIRCUMFLEX"
@@ -2286,29 +1185,17 @@ msgstr "SMALL LETTER E COM A DISPOSITIVO"
 msgid "LATIN SMALL LETTER E WITH DOT ABOVE"
 msgstr "PEQUENO O LETTER E COM O BAIXO SOBRE"
 
-msgid "Latin small letter e with dot above"
-msgstr "Letra em latim pequena e com ponto acima"
-
 msgid "LATIN SMALL LETTER E WITH GRAVE"
 msgstr "PEQUENO O LETTER E COM GRANDE"
 
 msgid "LATIN SMALL LETTER E WITH MACRON"
 msgstr "A LATIN PEQUENO LETTER E COM MACRON"
 
-msgid "Latin small letter e with macron"
-msgstr "Letra em latim pequena e com macron"
-
 msgid "LATIN SMALL LETTER E WITH OGONEK"
 msgstr "LATIN SMALL LETTER E COM OGONEK"
 
-msgid "Latin small letter e with ogonek"
-msgstr "Letra latina pequena e com ogonek"
-
 msgid "LATIN SMALL LETTER ENG"
 msgstr "TEMPO DA ENG DE LETRA"
-
-msgid "Latin small letter eng"
-msgstr "Pequena letra latina eng"
 
 msgid "LATIN SMALL LETTER ETH"
 msgstr "ALTURA DA PEQUENA DE LETRA"
@@ -2316,47 +1203,26 @@ msgstr "ALTURA DA PEQUENA DE LETRA"
 msgid "LATIN SMALL LETTER F"
 msgstr "LATIN SMALL LETTER F"
 
-msgid "Latin small letter f with hook"
-msgstr "Letra em latim pequena f com gancho"
-
 msgid "LATIN SMALL LETTER G"
 msgstr "LATIN SMALL LETTER G"
 
 msgid "LATIN SMALL LETTER G WITH BREVE"
 msgstr "POR TEMPO DA PEQUENA DE LETRA COM O DESAFIO"
 
-msgid "Latin small letter g with breve"
-msgstr "Letra em latim pequena com breve"
-
 msgid "LATIN SMALL LETTER G WITH CEDILLA"
 msgstr "A LATIN SMALL LETTER G COM CEDILLA"
-
-msgid "Latin small letter g with cedilla"
-msgstr "Letra latim pequena com cedilha"
 
 msgid "LATIN SMALL LETTER G WITH CIRCUMFLEX"
 msgstr "A LATIN SMALL LETTER G COM CIRCUMFLEX"
 
-msgid "Latin small letter g with circumflex"
-msgstr "Letra em latim pequena com circunflexo"
-
 msgid "LATIN SMALL LETTER G WITH DOT ABOVE"
 msgstr "A LATIN SMALL LETTER G COM DOT SOBRE"
-
-msgid "Latin small letter g with dot above"
-msgstr "Letra latim pequena g com ponto acima"
 
 msgid "LATIN SMALL LETTER H"
 msgstr "PEQUENO O LETTER H"
 
-msgid "Latin small letter h with circumflex"
-msgstr "Pequena letra latina h com circunflexo"
-
 msgid "LATIN SMALL LETTER H WITH CIRCUMFLEX"
 msgstr "SMALL LATIN LETTER COM CIRCUMFLEX"
-
-msgid "Latin small letter h with stroke"
-msgstr "Pequena letra latina h com traço"
 
 msgid "LATIN SMALL LETTER I"
 msgstr "LATIN SMALL LETTER I"
@@ -2367,9 +1233,6 @@ msgstr "MENSAL SENHA LETTER EU COM CADA"
 msgid "LATIN SMALL LETTER I WITH BREVE"
 msgstr "PEQUENO O LETTER EU COM O DESAFIO"
 
-msgid "Latin small letter i with breve"
-msgstr "Pequena letra latina i com breve"
-
 msgid "LATIN SMALL LETTER I WITH CIRCUMFLEX"
 msgstr "SMALL LATIN LETTER EU COM CIRCUMFLEX"
 
@@ -2379,20 +1242,11 @@ msgstr "SMALL LATIN LETTER EU COM A DIAERESIS"
 msgid "LATIN SMALL LETTER I WITH GRAVE"
 msgstr "PEQUENO O LETTER EU COM GRANDE"
 
-msgid "Latin small letter i with macron"
-msgstr "Pequena letra latina i com macro"
-
 msgid "LATIN SMALL LETTER I WITH MACRON"
 msgstr "PEQUENO O LETTER EU COM MACRON"
 
 msgid "LATIN SMALL LETTER I WITH OGONEK"
 msgstr "LATIN PEQUENO LETTER Eu COM OGONEK"
-
-msgid "Latin small letter i with ogonek"
-msgstr "Pequena letra latina i com ogonek"
-
-msgid "Latin small letter i with tilde"
-msgstr "Pequena letra latina i com tiro"
 
 msgid "LATIN SMALL LETTER I WITH TILDE"
 msgstr "PEQUENO O LETTER EU COM TAMBÉRIO"
@@ -2400,47 +1254,20 @@ msgstr "PEQUENO O LETTER EU COM TAMBÉRIO"
 msgid "LATIN SMALL LETTER J"
 msgstr "SMALL LETTER J"
 
-msgid "Latin small letter j with circumflex"
-msgstr "Letra latim pequena j com circunflexo"
-
 msgid "LATIN SMALL LETTER K"
 msgstr "MENSAGEM DO LETTER K"
-
-msgid "Latin small letter k with cedilla"
-msgstr "Pequena letra latina k com cedilha"
 
 msgid "LATIN SMALL LETTER K WITH CEDILLA"
 msgstr "A LATIN SMALL LETTER K COM CEDILLA"
 
-msgid "Latin small letter kra"
-msgstr "Pequena letra latina kra"
-
 msgid "LATIN SMALL LETTER L"
 msgstr "SMALL LETTER L"
-
-msgid "Latin small letter l with acute"
-msgstr "Pequena letra latina l com agudo"
-
-msgid "Latin small letter l with caron"
-msgstr "Letra latina l com carão"
-
-msgid "Latin small letter l with cedilla"
-msgstr "Pequena letra latina l com cedilha"
 
 msgid "LATIN SMALL LETTER L WITH CEDILLA"
 msgstr "A LATIN SMALL LETTER E COM CEDILLA"
 
-msgid "Latin small letter l with middle dot"
-msgstr "Letra latina pequena l com ponto do meio"
-
 msgid "LATIN SMALL LETTER L WITH STROKE"
 msgstr "SMALL LATIN O LETTER COM STROKE"
-
-msgid "Latin small letter l with stroke"
-msgstr "Letra latina l com traço"
-
-msgid "Latin small letter long s"
-msgstr "Letra latina pequena"
 
 msgid "LATIN SMALL LETTER M"
 msgstr "SMALL LETTER M"
@@ -2448,23 +1275,11 @@ msgstr "SMALL LETTER M"
 msgid "LATIN SMALL LETTER N"
 msgstr "SMALL LETTER N"
 
-msgid "Latin small letter n preceded by apostrophe"
-msgstr "Pequena letra latina n precedida por apóstrofo"
-
-msgid "Latin small letter n with acute"
-msgstr "Pequena letra latina n com agudo"
-
 msgid "LATIN SMALL LETTER N WITH ACUTE"
 msgstr "MENSAL SENHA E COM ATUALIZAÇÃO"
 
-msgid "Latin small letter n with caron"
-msgstr "Pequena letra latina n com carão"
-
 msgid "LATIN SMALL LETTER N WITH CARON"
 msgstr "SMALL LETTER E COM CARREGAMENTO"
-
-msgid "Latin small letter n with cedilla"
-msgstr "Pequena letra latina n com cedilha"
 
 msgid "LATIN SMALL LETTER N WITH CEDILLA"
 msgstr "SMALL LETTER E COM CÉDILLA"
@@ -2481,9 +1296,6 @@ msgstr "A LATIN SMALL LETTER O COM A CONTA"
 msgid "LATIN SMALL LETTER O WITH BREVE"
 msgstr "PEQUENO O LETTER O BREVE"
 
-msgid "Latin small letter o with breve"
-msgstr "Letra latim pequena com breve"
-
 msgid "LATIN SMALL LETTER O WITH CIRCUMFLEX"
 msgstr "PEQUENO O LETTER COM CIRCUMFLEX"
 
@@ -2493,17 +1305,11 @@ msgstr "PEQUENO O LETTER O DIAERESIS"
 msgid "LATIN SMALL LETTER O WITH DOUBLE ACUTE"
 msgstr "A LATIN SMALL LETTER O COM A CONTA EM DOBRO"
 
-msgid "Latin small letter o with double acute"
-msgstr "Letra latim pequena com acúmulo"
-
 msgid "LATIN SMALL LETTER O WITH GRAVE"
 msgstr "PEQUENO O LETTER O GRANDE"
 
 msgid "LATIN SMALL LETTER O WITH MACRON"
 msgstr "PEQUENO O LETTER O COM MACRON"
-
-msgid "Latin small letter o with macron"
-msgstr "Pequena letra latina o com macro"
 
 msgid "LATIN SMALL LETTER O WITH STROKE"
 msgstr "PEQUENO O LETTER O COM STROKE"
@@ -2523,17 +1329,8 @@ msgstr "PEQUENO LATIN LETTER"
 msgid "LATIN SMALL LETTER R WITH ACUTE"
 msgstr "A LATIN SMALL LETTER R COM A CONTA"
 
-msgid "Latin small letter r with acute"
-msgstr "Pequena letra latina r com agudo"
-
-msgid "Latin small letter r with caron"
-msgstr "Pequena letra latina r com carão"
-
 msgid "LATIN SMALL LETTER R WITH CARON"
 msgstr "PEQUENO LETTER R COM CARREGAMENTO"
-
-msgid "Latin small letter r with cedilla"
-msgstr "Pequena letra latina r com cedilha"
 
 msgid "LATIN SMALL LETTER S"
 msgstr "SMALL LETADOR DE LATIN"
@@ -2541,23 +1338,11 @@ msgstr "SMALL LETADOR DE LATIN"
 msgid "LATIN SMALL LETTER S WITH ACUTE"
 msgstr "A LATIN SMALL LETTER COM A CONTA"
 
-msgid "Latin small letter s with acute"
-msgstr "Pequenas letras latinas com agudo"
-
-msgid "Latin small letter s with caron"
-msgstr "Letras minúsculas do latim com carão"
-
 msgid "LATIN SMALL LETTER S WITH CARON"
 msgstr "A LATIN SMALL LETTER COM CARREGADA"
 
-msgid "Latin small letter s with cedilla"
-msgstr "Letras pequenas do latim com cedilha"
-
 msgid "LATIN SMALL LETTER S WITH CEDILLA"
 msgstr "A LATIN SMALL LETTER COM CÉDILLA"
-
-msgid "Latin small letter s with circumflex"
-msgstr "Letras em latim pequenos com circunflexo"
 
 msgid "LATIN SMALL LETTER S WITH CIRCUMFLEX"
 msgstr "A LATIN PEQUENO SO COM CIRCUMFLEX"
@@ -2568,23 +1353,14 @@ msgstr "MELHOR COMPARTILHAMENTO DE LETTER"
 msgid "LATIN SMALL LETTER T"
 msgstr "SMALL LETTER T"
 
-msgid "Latin small letter t with caron"
-msgstr "Pequena letra latina t com carão"
-
 msgid "LATIN SMALL LETTER T WITH CARON"
 msgstr "PEQUENO DA LETTER COM CARREGA"
 
 msgid "LATIN SMALL LETTER T WITH CEDILLA"
 msgstr "A LATIN PEQUENO T COM CÉDILLA"
 
-msgid "Latin small letter t with cedilla"
-msgstr "Pequena letra latina t com cedilha"
-
 msgid "LATIN SMALL LETTER T WITH STROKE"
 msgstr "PEQUENO O LETTER T COM STROKE"
-
-msgid "Latin small letter t with stroke"
-msgstr "Pequena letra latina t com traço"
 
 msgid "LATIN SMALL LETTER THORN"
 msgstr "ESPINHO DA PEQUENA DE LETTER"
@@ -2594,9 +1370,6 @@ msgstr "SMALL LETTER U"
 
 msgid "LATIN SMALL LETTER U WITH ACUTE"
 msgstr "A LATIN SMALL LETTER U COM A CONTA"
-
-msgid "Latin small letter u with breve"
-msgstr "Pequena letra latina u com breve"
 
 msgid "LATIN SMALL LETTER U WITH BREVE"
 msgstr "MELHOR O LETTER U COM O DESAFIO"
@@ -2610,41 +1383,23 @@ msgstr "SMALL LETTER U COM A DISPOSITIVO"
 msgid "LATIN SMALL LETTER U WITH DOUBLE ACUTE"
 msgstr "A LATIN SMALL O LETTER U COM A CONTA EM DOBRO"
 
-msgid "Latin small letter u with double acute"
-msgstr "Pequena letra latina u com acúmulo duplo"
-
 msgid "LATIN SMALL LETTER U WITH GRAVE"
 msgstr "MELHOR O LETTER U COM GRANDE"
 
 msgid "LATIN SMALL LETTER U WITH MACRON"
 msgstr "PEQUENO O LETTER U COM MACRON"
 
-msgid "Latin small letter u with macron"
-msgstr "Pequena letra latina u com macron"
-
 msgid "LATIN SMALL LETTER U WITH OGONEK"
 msgstr "A LATIN SMALL LETTER U COM OGONEK"
 
-msgid "Latin small letter u with ogonek"
-msgstr "Pequena letra latina u com ogonek"
-
-msgid "Latin small letter u with ring above"
-msgstr "Pequena letra latim u com anel acima"
-
 msgid "LATIN SMALL LETTER U WITH TILDE"
 msgstr "PEQUENO O LETTER U COM TAMBÉRIO"
-
-msgid "Latin small letter u with tilde"
-msgstr "Letra latim u com tiro"
 
 msgid "LATIN SMALL LETTER V"
 msgstr "SMALL LETTER V"
 
 msgid "LATIN SMALL LETTER W"
 msgstr "SMALL LETTER A LATIN"
-
-msgid "Latin small letter w with circumflex"
-msgstr "Letra em latim pequena w com circunflexo"
 
 msgid "LATIN SMALL LETTER W WITH CIRCUMFLEX"
 msgstr "SMALL LATIN NO LETTER COM CIRCUMFLEX"
@@ -2658,9 +1413,6 @@ msgstr "LATIN PEQUENO Y"
 msgid "LATIN SMALL LETTER Y WITH ACUTE"
 msgstr "A LATIN SMALL LETTER Y COM A CONTA"
 
-msgid "Latin small letter y with circumflex"
-msgstr "Letra em latim pequena com circunflexo"
-
 msgid "LATIN SMALL LETTER Y WITH CIRCUMFLEX"
 msgstr "A LATIN SMALL LETTER Y COM CIRCUMFLEX"
 
@@ -2673,44 +1425,29 @@ msgstr "SMALL LETTER Z"
 msgid "LATIN SMALL LETTER Z WITH ACUTE"
 msgstr "A LATIN PEQUENO O LETTER Z COM A CONTA"
 
-msgid "Latin small letter z with acute"
-msgstr "Pequena letra latina z com agudo"
-
-msgid "Latin small letter z with caron"
-msgstr "Pequena letra latim z com carão"
-
 msgid "LATIN SMALL LETTER Z WITH CARON"
 msgstr "SMALL LETTER Z COM CARREGADO"
 
 msgid "LATIN SMALL LETTER Z WITH DOT ABOVE"
 msgstr "PEQUENO O LETTER Z COM ABAIXAR SOBRE"
 
-msgid "Latin small letter z with dot above"
-msgstr "Pequena letra latina z com ponto acima"
-
-msgid "Latin small ligature ij"
-msgstr "Ligatura latim pequena ij"
-
 msgid "LATIN SMALL LIGATURE OE"
 msgstr "POUCO PEQUENO LIGATURA"
-
-msgid "Latin small ligature oe"
-msgstr "ligadura latina pequena"
 
 msgid "Latin-1 Supplement"
 msgstr "Suplemento Latino-1"
 
-msgid "leave blank"
-msgstr "deixar em branco"
+msgid "Latvian"
+msgstr "Letã"
 
-msgid "Left aligned image"
-msgstr "Imagem alinhada à esquerda"
+msgid "Latvian (Latvia)"
+msgstr "Letão (Letónia)"
+
+msgid "Leaving the test window is not allowed"
+msgstr "Não é permitido sair da janela de teste"
 
 msgid "LEFT CURLY BRACKET"
 msgstr "ESQUERDA CURLY BRACKET"
-
-msgid "Left double quotation mark"
-msgstr "Marco de citação dupla esquerdo"
 
 msgid "LEFT DOUBLE QUOTATION MARK"
 msgstr "MARCADOR DE QUANTIDADE ESQUERDA"
@@ -2718,14 +1455,8 @@ msgstr "MARCADOR DE QUANTIDADE ESQUERDA"
 msgid "LEFT PARENTHESIS"
 msgstr "ESQUERDA PARENTES"
 
-msgid "Left parenthesis"
-msgstr "Parêntese esquerdo"
-
 msgid "LEFT RIGHT DOUBLE ARROW"
 msgstr "MELHOR DIREITO DIREITO EM DOBRO"
-
-msgid "Left single quotation mark"
-msgstr "Marcador de citação simples esquerda"
 
 msgid "LEFT SINGLE QUOTATION MARK"
 msgstr "MARCADOR DE QUOTAÇÃO ESQUERDO"
@@ -2736,185 +1467,77 @@ msgstr "ESQUERDO ESQUERDO BRACKET"
 msgid "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
 msgstr "MARCADOR DE QUANTIDADE ANGAL ESQUERDA DA ESQUERDA"
 
-msgid "Left-pointing double angle quotation mark"
-msgstr "Marcador de citação de ângulo duplo apontado pela esquerda"
-
-msgid "leftwards arrow to bar"
-msgstr "seta para a esquerda até a barra"
-
-msgid "leftwards dashed arrow"
-msgstr "seta tracejada para a esquerda"
-
-msgid "leftwards double arrow"
-msgstr "seta dupla para esquerda"
-
-msgid "Less-than or equal to"
-msgstr "Menor ou igual a"
-
-msgid "Less-than sign"
-msgstr "Sinal de aula"
-
 msgid "LESS-THAN SIGN"
 msgstr "SINCRONIZAÇÃO LESS-THAN"
 
 msgid "Letterlike Symbols"
 msgstr "Letterlike Symbols"
 
-msgid "Light blue"
-msgstr "Azul claro"
-
-msgid "Light green"
-msgstr "Verde claro"
-
-msgid "Light grey"
-msgstr "Cinza claro"
-
 msgid "Line"
 msgstr "Linha"
 
 msgid "Line Reader"
-msgstr "Leitor de Linhas"
-
-msgid "Lira sign"
-msgstr "Sinal de Lira"
-
-msgid "List"
-msgstr "Lista"
+msgstr "Leitor de Linha"
 
 msgid "List available options."
 msgstr "Lista de opções disponíveis."
 
-msgid "Livre tournois sign"
-msgstr "Livre tournois sign"
+msgid "Lithuanian"
+msgstr "lituano"
 
-msgid "Load more"
-msgstr "Carregue mais"
+msgid "Lithuanian (Lithuania)"
+msgstr "Lituano (Lituânia)"
 
-msgid "Loading"
-msgstr "Carregando..."
-
-msgid "loading"
-msgstr "carregando"
-
-msgid "Loading status"
-msgstr "Estado de carregamento"
-
-msgid "Loading task status ..."
-msgstr "Carregando status da tarefa..."
-
-msgid "Loading..."
-msgstr "Carregandochar@@0"
-
-msgid "Located in question group %d of %d."
-msgstr "Localizado no grupo de questões %d de %d."
-
-msgid "Log in"
-msgstr "Efetuar Login"
-
-msgid "Logical and"
-msgstr "Lógica e"
-
-msgid "Logical or"
-msgstr "Lógica ou"
-
-msgid "Logout"
-msgstr "Desconectar"
+msgid "Look at the formula."
+msgstr "Olha a fórmula."
 
 msgid "LOW LINE"
 msgstr "LINHA BAIXA"
 
-msgid "low pitch"
-msgstr "Tom baixo"
-
-msgid "Lower-latin"
-msgstr "Baixo-latino"
-
-msgid "Lower–roman"
-msgstr "Baixo-roman"
-
 msgid "M4A audio"
-msgstr "Áudio M4A"
+msgstr "áudio M4A"
 
-msgid "Macron"
-msgstr "Macron"
+msgid "Macedonian"
+msgstr "macedônio"
+
+msgid "Macedonian (North Macedonia)"
+msgstr "Macedônio (Macedônia do Norte)"
 
 msgid "MACRON"
 msgstr "MACRON"
 
-msgid "Main menu"
-msgstr "Menu principal"
+msgid "Malay"
+msgstr "malaio"
 
-msgid "male"
-msgstr "masculino"
+msgid "Malay (Malaysia)"
+msgstr "Malásia (Malásia)"
 
-msgid "manage columns"
-msgstr "gerenciar colunas"
+msgid "Malayalam"
+msgstr "Malaialam"
 
-msgid "Manat sign"
-msgstr "Manat sign"
+msgid "Malayalam (India)"
+msgstr "Malaialam (Índia)"
+
+msgid "Maltese"
+msgstr "Maltese"
+
+msgid "Marathi"
+msgstr "marata"
+
+msgid "Marathi (India)"
+msgstr "Marati (Índia)"
 
 msgid "MASCULINE ORDINAL INDICATOR"
 msgstr "INDICADOR DE ORDINAL DE MASCULINO"
 
-msgid "MATH"
-msgstr "MATEM"
-
-msgid "Math block"
-msgstr "Bloco de matemática"
-
 msgid "Mathematical Operators"
 msgstr "Operadores Matemáticos"
-
-msgid "max %d"
-msgstr "máx. %d"
-
-msgid "Max length has been reached"
-msgstr "O comprimento máximo foi atingido"
-
-msgid "Maximum characters reached (maximum: %d)"
-msgstr "Máximo de caracteres alcançado (máximo: %d)"
 
 msgid "Maximum choices already reached."
 msgstr "O máximo de escolhas já foi atingido."
 
-msgid "maximum file size: %s"
-msgstr "tamanho máximo do arquivo: %s"
-
-msgid "Maximum selection reached"
-msgstr "Seleção máxima atingida"
-
-msgid "media player"
-msgstr "reprodutor de mídia"
-
-msgid "Media resize along with their container, e.g. 50% means half of the container size not half of the media size."
-msgstr "Redimensionar a mídia junto com seu contêiner, por exemplo, 50% significa metade do tamanho do contêiner não metade do tamanho da mídia."
-
 msgid "Medium brush"
 msgstr "Escova média"
-
-msgid "medium fast"
-msgstr "médio rápido"
-
-msgid "medium slow"
-msgstr "média lenta"
-
-msgid "Merge cell down"
-msgstr "Mesclar célula abaixo"
-
-msgid "Merge cell left"
-msgstr "Mesclar célula à esquerda"
-
-msgid "Merge cell right"
-msgstr "Mesclar a célula direita"
-
-msgid "Merge cell up"
-msgstr "Mesclar célula acima"
-
-msgid "Merge cells"
-msgstr "Mesclar células"
-
-msgid "Message"
-msgstr "mensagem"
 
 msgid "MICRO SIGN"
 msgstr "SIGN DE MICRO"
@@ -2923,19 +1546,19 @@ msgid "Microsoft Excel"
 msgstr "Microsoft Excel"
 
 msgid "Microsoft Excel binary format"
-msgstr "Microsoft Excel binary format"
+msgstr "Formato binário do Microsoft Excel"
 
 msgid "Microsoft Office Document Imaging"
-msgstr "Imagem de documento do Microsoft Office"
+msgstr "Imagens de documentos do Microsoft Office"
 
 msgid "Microsoft Powerpoint"
-msgstr "Microsoft Powerpoint"
+msgstr "Microsoft PowerPoint"
 
 msgid "Microsoft Powerpoint slideshow"
 msgstr "Slideshow do Microsoft Powerpoint"
 
 msgid "Microsoft Project file"
-msgstr "Arquivo do Projeto Microsoft"
+msgstr "Arquivo do Microsoft Project"
 
 msgid "Microsoft Visio file"
 msgstr "Arquivo do Microsoft Visio"
@@ -2944,7 +1567,7 @@ msgid "Microsoft Word"
 msgstr "Microsoft Word"
 
 msgid "Microsoft Word template"
-msgstr "Modelo de Microsoft Word"
+msgstr "Modelo do Microsoft Word"
 
 msgid "Microsoft Works file"
 msgstr "Arquivo Microsoft Works"
@@ -2955,164 +1578,59 @@ msgstr "Arquivo Microsoft XPS"
 msgid "MIDDLE DOT"
 msgstr "DOT MIDDLE"
 
-msgid "Mill sign"
-msgstr "Placa de moinho"
-
 msgid "MIME encapsulation of aggregate HTML documents"
-msgstr "encapsulamento MIME de documentos HTML agregados"
-
-msgid "min %d"
-msgstr "%d min"
+msgstr "Encapsulamento MIME de documentos HTML agregados"
 
 msgid "Mind mapping software application (free mind open source)"
 msgstr "Aplicativo de software de mapeamento mental (código aberto livre)"
 
-msgid "Minus sign"
-msgstr "Sinal de menos"
-
-msgid "Minus. %s"
-msgstr "Minus. %s"
-
-msgid "minutes"
-msgstr "Minutos"
-
 msgid "Miscellaneous Symbols"
 msgstr "Símbolos Variados"
 
-msgid "Missing PDF file %s"
-msgstr "Faltando arquivo PDF %s"
-
-msgid "Missing PDF file."
-msgstr "Arquivo PDF ausente"
-
-msgid "modulo"
-msgstr "modulo"
+msgid "Mongolian"
+msgstr "Mongol"
 
 msgid "Move away"
 msgstr "Mover para longe"
 
-msgid "Move Left"
-msgstr "Mover à esquerda"
-
-msgid "Move Right"
-msgstr "Mover à direita"
-
-msgid "Move the cursor one step on the left"
-msgstr "Mova o cursor um passo à esquerda"
-
-msgid "Move the cursor one step on the right"
-msgstr "Mova o cursor um passo à direita"
-
 msgid "MP4 video"
-msgstr "Arquivo MP4"
+msgstr "Vídeo MP4"
 
 msgid "MPEG audio"
 msgstr "Áudio MPEG"
 
 msgid "MPEG video"
-msgstr "Arquivo MPEG"
+msgstr "Vídeo do MPEG"
 
 msgid "MPEG-4 audio file"
-msgstr "Arquivo de áudio MPEG-4"
-
-msgid "Multiple files are not accepted. Please try again."
-msgstr "Vários arquivos não são aceitos. Por favor, tente novamente."
-
-msgid "Multiplication sign"
-msgstr "Sinal de multiplicação"
+msgstr "Arquivos de áudio MPEG-4"
 
 msgid "MULTIPLICATION SIGN"
 msgstr "INFORMAÇÕES DE MULTICAÇÃO"
 
-msgid "Multiply the value by 10^x"
-msgstr "Multiplique o valor por 10^x"
+msgid "Nepali"
+msgstr "Nepali"
 
-msgid "mute"
-msgstr "silenciar"
-
-msgid "Mute"
-msgstr "Silenciar"
-
-msgid "My accessibility tools"
-msgstr "Minhas ferramentas de acessibilidade"
-
-msgid "My settings"
-msgstr "Minhas Configurações"
-
-msgid "N-ary product"
-msgstr "Produto nacional"
-
-msgid "N-ary summation"
-msgstr "Soma Nacional"
-
-msgid "Nabla"
-msgstr "Nabla"
-
-msgid "Naira sign"
-msgstr "Placa de Naira"
-
-msgid "Natural logarithm"
-msgstr "Logaritmo natural"
-
-msgid "New sheqel sign"
-msgstr "Nova placa sheqel"
-
-msgid "Next"
-msgstr "Próximo"
-
-msgid "Next match"
-msgstr "Próxima partida"
-
-msgid "Next page"
-msgstr "Página seguinte"
-
-msgid "Next question"
-msgstr "Próxima pergunta"
-
-msgid "No"
-msgstr "Não"
-
-msgid "No answer file selected"
-msgstr "Nenhum arquivo de resposta selecionado"
+msgid "Nepali (Nepal)"
+msgstr "Nepali (Nepal)"
 
 msgid "No association."
 msgstr "Nenhuma associação."
 
-msgid "no file not found in this location"
-msgstr "nenhum arquivo encontrado neste local"
+msgid "Norwegian Bokmål"
+msgstr "Norueguês Bokmahl"
 
-msgid "No file selected"
-msgstr "Nenhum arquivo selecionado"
+msgid "Norwegian Bokmål (Norway)"
+msgstr "Norueguês Bokmahl (Noruega)"
 
-msgid "No files"
-msgstr "Nenhum arquivo"
+msgid "Norwegian Nynorsk"
+msgstr "Norwegian Nynorsk"
 
-msgid "No item found. Please try other search criteria."
-msgstr "Nenhum item encontrado. Por favor, tente outro critério de pesquisa."
-
-msgid "No suspicion of plagiarism."
-msgstr "Sem suspeita de plágio."
-
-msgid "No Task yet"
-msgstr "Nenhuma tarefa ainda"
-
-msgid "None"
-msgstr "Nenhuma"
-
-msgid "Nordic mark sign"
-msgstr "Sinal de marca nórdica"
-
-msgid "normal pitch"
-msgstr "Tom normal"
-
-msgid "Not an element of"
-msgstr "Não é um elemento de"
+msgid "Norwegian Nynorsk (Norway)"
+msgstr "Norueguês Nynorsk (Noruega)"
 
 msgid "Not completed."
 msgstr "Não concluído."
-
-msgid "Not equal to"
-msgstr "Não igual a"
 
 msgid "Not seen."
 msgstr "Não visto."
@@ -3120,92 +1638,38 @@ msgstr "Não visto."
 msgid "NOT SIGN"
 msgstr "NÃO SIGA"
 
-msgid "Not sign"
-msgstr "Não assinar"
-
-msgid "Not started"
-msgstr "Não Iniciado"
-
-msgid "Nothing to list!"
-msgstr "Nada a listar!"
-
-msgid "Nth root"
-msgstr "Raiz enésima"
-
-msgid "Number is out of range"
-msgstr "O número está fora do intervalo"
-
 msgid "NUMBER SIGN"
 msgstr "SIGN DE NÚMERO"
 
-msgid "Numbered List"
-msgstr "Lista Numerada"
-
-msgid "Numbered list styles toolbar"
-msgstr "Barra de ferramentas de estilos da lista numerada"
-
-msgid "Numeric"
-msgstr "Numeric"
-
-msgid "Numeric Keyboard"
-msgstr "Numeric Keyboard"
-
-msgid "of %d"
-msgstr "de %d"
-
-msgid "Off"
-msgstr "Desligado"
-
 msgid "Ogg Vorbis audio"
-msgstr "Áudio do Ogg Vorbis"
+msgstr "Áudio Ogg Vorbis"
 
 msgid "Ogg Vorbis video"
-msgstr "Vídeo do Ogg Vorbis"
-
-msgid "ok"
-msgstr "Ok"
-
-msgid "OK"
-msgstr "Certo"
+msgstr "Vídeo Ogg Vorbis"
 
 msgid "Ok"
 msgstr "OK"
 
-msgid "On"
-msgstr "Ligado"
+msgid "OK"
+msgstr "Certo"
 
-msgid "on with exclamation mark with left right arrow above"
-msgstr "ligado com ponto de exclamação com seta para a esquerda acima"
-
-msgid "Open overview of all %d questions"
-msgstr "Visão geral de todas as %d questões"
-
-msgid "Open overview of all items"
-msgstr "Visão geral aberta de todos os itens"
-
-msgid "Open overview. Currently %s"
-msgstr "Abrir visão geral. Atualmente %s"
-
-msgid "Open overview. Currently %s of %d"
-msgstr "Abrir visão geral. Atualmente %s de %d"
+msgid "Open accessibility panel"
+msgstr "Abrir painel de acessibilidade"
 
 msgid "OpenDocument Database"
-msgstr "Banco OpenDocument"
+msgstr "Banco de dados OpenDocument"
 
 msgid "OpenDocument Presentation"
-msgstr "Apresentação do OpenDocument"
+msgstr "Apresentação OpenDocument"
 
 msgid "OpenDocument spreadsheet document"
-msgstr "Documento da planilha OpenDocument"
+msgstr "Documento de planilha OpenDocument"
 
 msgid "OpenDocument text document"
 msgstr "Documento de texto OpenDocument"
 
 msgid "OpenDocument Text Template"
-msgstr "Modelo de texto OpenDocument"
-
-msgid "Option %d"
-msgstr "Opção %d"
+msgstr "Modelo de Texto OpenDocument"
 
 msgid "option %d of %d"
 msgstr "opção %d de %d"
@@ -3213,17 +1677,8 @@ msgstr "opção %d de %d"
 msgid "option %d of %d."
 msgstr "opção %d de %d."
 
-msgid "Option %d."
-msgstr "Opção %d."
-
 msgid "option %s"
 msgstr "opção %s"
-
-msgid "or"
-msgstr "ou"
-
-msgid "Orange"
-msgstr "Laranja"
 
 msgid "Ordered hotspot %d has been unordered."
 msgstr "Hotspot %d foi desordenado."
@@ -3231,86 +1686,35 @@ msgstr "Hotspot %d foi desordenado."
 msgid "Ordered hotspot %d."
 msgstr "Hotspot %d ordenado."
 
-msgid "Original"
-msgstr "Original"
-
-msgid "OUT OF TIME"
-msgstr "FORA DE TEMPO"
-
-msgid "Outlook on the next Synchronization"
-msgstr "Outlook na próxima Sincronização"
-
-msgid "Outset"
-msgstr "Saída"
+msgid "Oriya"
+msgstr "Oriya"
 
 msgid "Oval"
 msgstr "Opala"
 
-msgid "Overlay"
-msgstr "Overlay"
-
-msgid "Overline"
-msgstr "Sobrenome"
-
 msgid "Overview"
 msgstr "Geral"
-
-msgid "Overview (%d)"
-msgstr "Visão geral (%d)"
-
-msgid "Padding"
-msgstr "Padding"
-
-msgid "Page"
-msgstr "Página"
-
-msgid "Paragraph"
-msgstr "Parágrafo"
-
-msgid "Paragraph sign"
-msgstr "Sinal de parágrafo"
 
 msgid "Part"
 msgstr "Parte"
 
-msgid "partial"
-msgstr "parciais"
-
-msgid "Partial differential"
-msgstr "Diferencial parcial"
-
 msgid "Partial."
 msgstr "Parcial."
 
-msgid "Pascal file (.pas)"
-msgstr "Pascal file (.pas)"
+msgid "Pascal file"
+msgstr "Arquivo Pascal"
 
-msgid "Password"
-msgstr "Palavra-passe"
-
-msgid "pause"
-msgstr "Pausa"
-
-msgid "Pause"
-msgstr "Suspender"
+msgid "Pashto (Afghanistan)"
+msgstr "Pashto (Afeganistão)"
 
 msgid "PDF file"
 msgstr "Arquivo PDF"
 
-msgid "Per mille sign"
-msgstr "Por sinal de milha"
-
-msgid "Per ten thousand sign"
-msgstr "Por dez mil sinais"
-
 msgid "PERCENT SIGN"
 msgstr "SIGN DE PESQUISA"
 
-msgid "Peseta sign"
-msgstr "Placa de peseta"
-
-msgid "Peso sign"
-msgstr "Placa de peso"
+msgid "Persian"
+msgstr "persa"
 
 msgid "PILCROW SIGN"
 msgstr "ASSINATURA DA PILAGEM"
@@ -3318,74 +1722,41 @@ msgstr "ASSINATURA DA PILAGEM"
 msgid "Plain text"
 msgstr "Texto sem formatação"
 
-msgid "Play"
-msgstr "Reproduzir"
-
-msgid "play"
-msgstr "reproduzir"
-
-msgid "play again"
-msgstr "reproduzir novamente"
-
-msgid "Play: %d of %d"
-msgstr "Jogar: %d de %d"
-
-msgid "Player for {title}"
-msgstr "Jogador por {title}"
-
 msgid "Please confirm you want to leave the test."
-msgstr "Confirme se deseja sair do teste."
+msgstr "Por favor, confirme que deseja sair do teste."
 
-msgid "Please contact your system administrator."
-msgstr "Por favor, contate o administrador do sistema."
-
-msgid "Please define your search in the search panel."
-msgstr "Por favor, defina sua pesquisa no painel de pesquisa."
-
-msgid "Please download the track and listen offline."
-msgstr "Baixe a faixa e ouça offline."
-
-msgid "Please download the video and view offline."
-msgstr "Baixe o vídeo e veja offline."
-
-msgid "Please give a message to your commit"
-msgstr "Por favor, envie uma mensagem para seu commit"
-
-msgid "Please provide a reason"
-msgstr "Por favor, forneça um motivo"
+msgid "Please launch your test again or contact your administrator."
+msgstr "Por favor, inicie o teste novamente ou contate o administrador."
 
 msgid "Please provide a valid answer."
 msgstr "Por favor, forneça uma resposta válida."
 
-msgid "Please select an image file from the resource manager. You can add files from your computer with the button \"Add file(s)\"."
-msgstr "Por favor, selecione um arquivo de imagem do gerenciador de recursos. Você pode adicionar arquivos de seu computador com o botão \"Adicionar arquivos\"."
+msgid "Please try again."
+msgstr "Por favor, tente novamente."
 
-msgid "Please wait"
-msgstr "Por favor, aguarde"
-
-msgid "Please wait a little longer while your content loads"
-msgstr "Por favor, aguarde um pouco mais enquanto o seu conteúdo carrega"
-
-msgid "Please wait while ..."
-msgstr "Por favor, aguarde enquanto ..."
+msgid "Please wait while booklet export is in progress"
+msgstr "Por favor, aguarde enquanto a exportação do booklet está em andamento"
 
 msgid "PLUS SIGN"
 msgstr "SINCRONIZAÇÃO DO PLUS"
 
-msgid "Plus-minus sign"
-msgstr "Sinal de +-menos"
-
-msgid "Plus. %s"
-msgstr "Adicionalmente %s"
-
 msgid "PNG image"
 msgstr "Imagem PNG"
 
-msgid "Position"
-msgstr "Posição"
+msgid "Polish"
+msgstr "Polonês"
 
-msgid "Position %d"
-msgstr "Posição %d"
+msgid "Polish (Poland)"
+msgstr "Polonês (Polônio)"
+
+msgid "Portuguese"
+msgstr "Português"
+
+msgid "Portuguese (Brazil)"
+msgstr "Português (Brasil)"
+
+msgid "Portuguese (Portugal)"
+msgstr "Português (Portugal)"
 
 msgid "Position %d."
 msgstr "Posição %d."
@@ -3393,44 +1764,14 @@ msgstr "Posição %d."
 msgid "POUND SIGN"
 msgstr "SIGN PODER"
 
-msgid "Pound sign"
-msgstr "Placa de Libra"
-
-msgid "Power of"
-msgstr "Poder de"
-
-msgid "Power of 10"
-msgstr "Poder de 10"
-
-msgid "Press Backspace/Delete to remove a selected answer"
-msgstr "Pressione Backspace/Delete para remover uma resposta selecionada"
-
-msgid "Press enter or space to activate continuous reading. If activated press enter or space to stop the reading."
-msgstr "Pressione enter ou espaço para ativar a leitura contínua. Se ativo, pressione enter ou espaço para interromper a leitura."
-
-msgid "Press enter or space to activate select and read. To move the next available action, use the arrow keys. To close press escape."
-msgstr "Pressione enter ou espaço para ativar e ler a seleção. Para mover a próxima ação disponível, use as teclas de seta. Para fechar a lista, pressione escape."
-
 msgid "press enter or space to deselect"
 msgstr "pressione enter ou espaço para desmarcar"
 
 msgid "Press enter or space to grab and browse the answer area."
 msgstr "Pressione Enter ou espaço para pegar e navegar pela área de resposta."
 
-msgid "Press enter or space to grab and browse the answer area. To move to next available option, use the arrow keys."
-msgstr "Pressione enter ou espaço para pegar e navegar pela área da resposta. Para mover para a próxima opção disponível, use as teclas de seta."
-
-msgid "Press enter or space to grab and browse the answer area. To move to the next available option, use the arrow keys."
-msgstr "Pressione enter ou espaço para pegar e navegar pela área da resposta. Para mover para a próxima opção disponível, use as teclas de seta."
-
-msgid "Press enter or space to grab and place in the answer area. To move to next available option, use the arrow keys."
-msgstr "Pressione enter ou espaço para pegar e colocar na área da resposta. Para mover para a próxima opção disponível, use as setas do teclado."
-
 msgid "Press enter or space to grab."
 msgstr "Pressione enter ou espaço para pegar."
-
-msgid "Press enter or space to grab. To move to next available answer, use the arrow keys"
-msgstr "Pressione enter ou espaço para pegar. Para ir para a próxima resposta disponível, use as setas do teclado"
 
 msgid "Press enter or space to grab. To move to next available answer, use the arrow keys."
 msgstr "Pressione enter ou espaço para pegar. Para ir para a próxima resposta disponível, use as setas do teclado."
@@ -3441,23 +1782,8 @@ msgstr "Pressione enter ou espaço para ordenar a posição %d."
 msgid "Press enter or space to place down."
 msgstr "Pressione Enter ou espaço para colocar para baixo."
 
-msgid "Press enter or space to place down. To browse other drop zones use the arrow keys. Press escape to cancel."
-msgstr "Pressione enter ou espaço para colocar para baixo. Para procurar outras zonas use as setas do teclado. Pressione escape para cancelar."
-
-msgid "Press enter or space to place down. To browse other gaps use the arrow keys. Press escape to cancel."
-msgstr "Pressione enter ou espaço para colocar para baixo. Para percorrer outras lacunas use as teclas de seta. Pressione escape para cancelar."
-
-msgid "Press enter or space to place down. To reorder use the arrow keys. Press escape to cancel"
-msgstr "Pressione Enter ou espaço para posicionar para baixo. Para reordenar use as teclas de seta. Pressione escape para cancelar"
-
-msgid "Press enter or space to replace. To browse other drop zones use the arrow keys. Press escape to cancel."
-msgstr "Pressione enter ou espaço para substituir. Para navegar por outras zonas use as setas do teclado. Pressione escape para cancelar."
-
 msgid "press enter or space to select"
 msgstr "pressione enter ou espaço para selecionar"
-
-msgid "Press enter or space to select and form an association. To move to the next available option, use the arrow keys"
-msgstr "Pressione enter ou espaço para selecionar e formar uma associação. Para mover para a próxima opção disponível, use as teclas de seta"
 
 msgid "Press enter or space to unorder."
 msgstr "Pressione Enter ou espaço para desordenar."
@@ -3465,92 +1791,35 @@ msgstr "Pressione Enter ou espaço para desordenar."
 msgid "Press escape to cancel."
 msgstr "Pressione esc para cancelar."
 
-msgid "Press space to associate. To move to next available option, use the arrow keys. Press escape to cancel."
-msgstr "Pressione espaço para associar. Para mover para a próxima opção disponível, use as teclas de seta. Pressione escape para cancelar."
+msgid "Print"
+msgstr "Impressão"
 
-msgid "Press Space/Enter again to place your answer"
-msgstr "Pressione espaço/Enter novamente para colocar sua resposta"
-
-msgid "Preview"
-msgstr "Pré-visualizar"
-
-msgid "Previous"
-msgstr "Anterior"
-
-msgid "Previous match"
-msgstr "Partida anterior"
-
-msgid "Previous page"
-msgstr "Página anterior"
-
-msgid "Privacy Policy"
-msgstr "Política de Privacidade"
-
-msgid "Proceed"
-msgstr "Continuar"
-
-msgid "Proportional to"
-msgstr "Proporcional a"
-
-msgid "Publish"
-msgstr "Publicar"
-
-msgid "Publish the test"
-msgstr "Publicar o teste"
-
-msgid "Purple"
-msgstr "Roxo"
+msgid "Punjabi"
+msgstr "Punjabi"
 
 msgid "Question %d"
 msgstr "Questão %d"
 
-msgid "question %d"
-msgstr "pergunta %d"
-
-msgid "Question %d of %d"
-msgstr "Pergunta %d de %d"
-
 msgid "Question %d."
 msgstr "Pergunta %d."
-
-msgid "Question exclamation mark"
-msgstr "Ponto de exclamação das perguntas"
 
 msgid "QUESTION MARK"
 msgstr "MARCADOR DE QUESTÕES"
 
 msgid "Quicktime video"
-msgstr "Vídeo rápido"
+msgstr "Vídeo Quicktime"
 
 msgid "QUOTATION MARK"
 msgstr "MARCADOR DE Cotação"
 
-msgid "Rad"
-msgstr "Triste"
-
-msgid "Radian"
-msgstr "Radian"
-
-msgid "Radio button"
-msgstr "Botão de rádio"
-
-msgid "random"
-msgstr "aleatório"
-
-msgid "Random value"
-msgstr "Valor aleatório"
-
 msgid "RAR archive"
 msgstr "Arquivo RAR"
 
-msgid "Read aloud"
-msgstr "Ler em voz alta"
-
-msgid "read aloud"
-msgstr "lido em voz alta"
-
 msgid "Read Aloud"
 msgstr "Ler em voz alta"
+
+msgid "Read aloud not available"
+msgstr "Ler em voz alta não disponível"
 
 msgid "Read aloud tool. To close, press enter or space"
 msgstr "Leia a ferramenta alta. Para fechar, pressione Enter ou Espaço"
@@ -3561,113 +1830,14 @@ msgstr "Ler a ferramenta alta. Para abrir, pressione Enter ou Espaço"
 msgid "RealMedia file"
 msgstr "Arquivo RealMedia"
 
-msgid "recommended: %d"
-msgstr "recomendado: %d"
-
 msgid "Rectangle"
 msgstr "Retângulo"
-
-msgid "Red"
-msgstr "Vermelho"
-
-msgid "Redo"
-msgstr "Refazer"
-
-msgid "redo"
-msgstr "refazer"
-
-msgid "Refresh"
-msgstr "atualizar"
 
 msgid "REGISTERED SIGN"
 msgstr "ASSINATURA REGISTRADA"
 
-msgid "Registered sign"
-msgstr "Sinal de registro"
-
-msgid "Release"
-msgstr "Versão"
-
-msgid "Reload"
-msgstr "Reload"
-
-msgid "Remaining time for this item - %s"
-msgstr "Tempo restante para este item - %s"
-
-msgid "Remaining time for this part - %s"
-msgstr "Tempo restante para esta parte - %s"
-
-msgid "Remaining time for this section - %s"
-msgstr "Tempo restante para esta seção - %s"
-
-msgid "Remaining time for this test - %s"
-msgstr "Tempo restante para este teste - %s"
-
-msgid "Remind"
-msgstr "Lembrete"
-
-msgid "Remind Last"
-msgstr "Lembrar último"
-
-msgid "Remind the last value"
-msgstr "Lembrar o último valor"
-
-msgid "Remind the next expression in the history"
-msgstr "Lembrar a próxima expressão na história"
-
-msgid "Remind the previous expression in the history"
-msgstr "Lembrar a expressão anterior no histórico"
-
-msgid "Remind the recorded value"
-msgstr "Lembrar o valor gravado"
-
-msgid "Remove"
-msgstr "Excluir"
-
-msgid "Remove bookmark from this question"
-msgstr "Remover os marcadores desta pergunta"
-
-msgid "Remove color"
-msgstr "Remover cor"
-
-msgid "Remove criteria"
-msgstr "Remover critérios"
-
-msgid "Remove Message"
-msgstr "Remover mensagem"
-
-msgid "Remove this file"
-msgstr "Remover este arquivo"
-
-msgid "required"
-msgstr "Obrigatório"
-
-msgid "required length"
-msgstr "comprimento obrigatório"
-
-msgid "Reset"
-msgstr "Reset"
-
-msgid "Reset the range values"
-msgstr "Redefinir os valores de intervalo"
-
-msgid "Resize image"
-msgstr "Redimensionar imagem"
-
-msgid "resources"
-msgstr "recursos"
-
-msgid "Responsive mode"
-msgstr "Modo responsivo"
-
-msgid "restore choice number %d"
-msgstr "restaurar escolha número %d"
-
-msgid "Restore sound"
-msgstr "Restaurar som"
-
-msgid "resume playing"
-msgstr "retomar a reprodução"
+msgid "Restart now"
+msgstr "Reiniciar agora"
 
 msgid "Return %s to the available options"
 msgstr "Retornar %s para as opções disponíveis"
@@ -3675,35 +1845,11 @@ msgstr "Retornar %s para as opções disponíveis"
 msgid "Return %s to the available options."
 msgstr "Retornar %s para as opções disponíveis."
 
-msgid "Return %s to the unordered options"
-msgstr "Retornar %s às opções desordenadas"
-
-msgid "Return %s to unassociated options."
-msgstr "Retornar %s para opções não associadas."
-
-msgid "Return the association %s and %s to unassociated options."
-msgstr "Retornar a associação %s e %s para opções desassociadas."
-
-msgid "Reversed paragraph sign"
-msgstr "Sinal de parágrafo invertido"
-
 msgid "Review my answers"
 msgstr "Revisar minhas respostas"
 
-msgid "Rich Text Editor"
-msgstr "Editor de Rich Text"
-
-msgid "Rich Text Editor, %s"
-msgstr "Editor de Rich Text, %s"
-
 msgid "Rich Text Format file"
 msgstr "Formato de arquivo Rich Text"
-
-msgid "Ridge"
-msgstr "Cume"
-
-msgid "Right aligned image"
-msgstr "Imagem alinhada à direita"
 
 msgid "RIGHT CURLY BRACKET"
 msgstr "ALTO DO CURLY BRACKET"
@@ -3711,17 +1857,8 @@ msgstr "ALTO DO CURLY BRACKET"
 msgid "RIGHT DOUBLE QUOTATION MARK"
 msgstr "MARCADOR DE QUOTAÇÃO DO DOBRO DIREITO"
 
-msgid "Right double quotation mark"
-msgstr "Marco de citação dupla direita"
-
 msgid "RIGHT PARENTHESIS"
 msgstr "PARÊNCIA DA DIREITA"
-
-msgid "Right parenthesis"
-msgstr "Parênteses direito"
-
-msgid "Right single quotation mark"
-msgstr "Marcador de citação simples direita"
 
 msgid "RIGHT SINGLE QUOTATION MARK"
 msgstr "MARCADOR DE QUOTAÇÃO DIREITA"
@@ -3732,89 +1869,32 @@ msgstr "ESQUADRÃO DIREITO BRACKET"
 msgid "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"
 msgstr "MARCADOR DE QUANTIDADE ANGAL DO DIREITO DA DIREITA"
 
-msgid "Right-pointing double angle quotation mark"
-msgstr "Marco de citação dupla apontando para a direita"
-
 msgid "RIGHTWARDS ARROW"
 msgstr "DIREITAS DA FLECHA"
-
-msgid "rightwards arrow to bar"
-msgstr "seta para a direita a barra"
-
-msgid "rightwards dashed arrow"
-msgstr "seta tracejada para direita"
-
-msgid "rightwards double arrow"
-msgstr "seta dupla para direita"
 
 msgid "RIGHTWARDS DOUBLE ARROW"
 msgstr "DIREITAS DO ARMA EM DOBRO"
 
-msgid "Roman letters"
-msgstr "Letras romanas"
+msgid "Romanian"
+msgstr "romeno"
 
-msgid "round"
-msgstr "arredonde"
+msgid "Romanian (Romania)"
+msgstr "Romeno (Romênia)"
 
-msgid "Round to closest whole number"
-msgstr "Arredondar para o número natural mais próximo"
+msgid "Russian"
+msgstr "Russo"
 
-msgid "Round to lower whole number"
-msgstr "Arredondar para diminuir o número natural"
+msgid "Russian (Russia)"
+msgstr "Russo (Rússia)"
 
-msgid "Round to upper whole number"
-msgstr "Arredondar para o número natural superior"
-
-msgid "Row"
-msgstr "Linha"
-
-msgid "Ruble sign"
-msgstr "Placa de Rublo"
-
-msgid "Rupee sign"
-msgstr "Placa de rupe"
-
-msgid "Save"
-msgstr "Salvar"
-
-msgid "saved"
-msgstr "guardado"
-
-msgid "saved %d hours ago"
-msgstr "economizado há %d horas"
-
-msgid "saved %d minutes ago"
-msgstr "economizado há %d minutos"
-
-msgid "saved 1 hour ago"
-msgstr "economizado há 1 hora"
-
-msgid "saved 1 minute ago"
-msgstr "economizado há 1 minuto"
-
-msgid "Scientific Calculator"
-msgstr "Calculadora científica"
+msgid "Saving failed"
+msgstr "Falha ao salvar"
 
 msgid "Scratchpad"
-msgstr "Editor"
-
-msgid "Search"
-msgstr "Pesquisa"
-
-msgid "Search by properties"
-msgstr "Pesquisa por propriedades"
-
-msgid "seconds"
-msgstr "segundos"
+msgstr "Painel de rascunho"
 
 msgid "SECTION SIGN"
 msgstr "SIGN DE SEÇÃO"
-
-msgid "Section sign"
-msgstr "Placa de seção"
-
-msgid "seek"
-msgstr "procurar"
 
 msgid "Seen."
 msgstr "Visto."
@@ -3822,131 +1902,62 @@ msgstr "Visto."
 msgid "Select"
 msgstr "Selecionar"
 
-msgid "Select a class"
-msgstr "Selecione uma classe"
-
-msgid "Select a destination"
-msgstr "Selecione um destino"
-
-msgid "Select a file"
-msgstr "Selecione um arquivo"
-
-msgid "Select all"
-msgstr "Selecionar todos"
-
-msgid "Select and read"
-msgstr "Selecionar e ler"
-
-msgid "Select column"
-msgstr "Selecionar coluna"
-
-msgid "Select different file"
-msgstr "Selecione um arquivo diferente"
-
-msgid "Select loaded %s"
-msgstr "Selecionar %s carregado"
-
-msgid "Select row"
-msgstr "Selecione a linha"
-
-msgid "Select text to read aloud"
-msgstr "Selecione o texto a ser lido"
-
-msgid "Select this file"
-msgstr "Selecione este arquivo"
-
-msgid "select..."
-msgstr "selecionar..."
-
-msgid "Selected"
-msgstr "Selecionado"
-
-msgid "selected %s"
-msgstr "%s selecionados"
-
 msgid "selected toggle button"
 msgstr "botão de alternância selecionado"
-
-msgid "Selected. To move to next available option, use the arrow keys. Press escape or space to cancel."
-msgstr "Selecionado. Para mover para a próxima opção disponível, use as setas do teclado. Pressione escape ou espaço para cancelar."
 
 msgid "SEMICOLON"
 msgstr "SEMICOLON"
 
-msgid "Set the trigonometric function to work in degrees"
-msgstr "Defina a função trigonométrica para funcionar em graus"
+msgid "Serbian"
+msgstr "Sérvio"
 
-msgid "Set the trigonometric function to work in radians"
-msgstr "Defina a função trigonométrica para trabalhar em radianos"
+msgid "Serbian (Serbia)"
+msgstr "Serbian (Serbia)"
 
 msgid "Settings"
-msgstr "Confirgurações"
-
-msgid "Show detailed report"
-msgstr "Mostrar relatório detalhado"
-
-msgid "Show more items"
-msgstr "Mostrar mais itens"
-
-msgid "Show password"
-msgstr "Mostrar senha"
+msgstr "Configurações"
 
 msgid "Sibelius music notation"
-msgstr "Notação de música Sibelius"
-
-msgid "Sign change"
-msgstr "Mudança de sinal"
-
-msgid "sin"
-msgstr "pecado"
-
-msgid "Sine"
-msgstr "Seno"
+msgstr "Notação musical do Sibelius"
 
 msgid "SINGLE HIGH-REVERSED-9 QUOTATION MARK"
 msgstr "MARCADOR DE QUOTAMENTO ALG-REVERSED-9"
 
-msgid "Single left-pointing angle quotation mark"
-msgstr "Marco de citação de ângulo simples apontando para esquerda"
-
-msgid "Single low-9 quotation mark"
-msgstr "Simples marca de citação de baixa 9"
-
 msgid "SINGLE LOW-9 QUOTATION MARK"
 msgstr "MARCADOR DE LOW-9 DE QUOTAMENTO"
 
-msgid "Single right-pointing angle quotation mark"
-msgstr "Marca de citação ângulo simples de direita"
+msgid "Sinhala"
+msgstr "cingalês"
 
-msgid "sinh"
-msgstr "sinh"
-
-msgid "Size"
-msgstr "Tamanho"
-
-msgid "Skip question"
-msgstr "Pular pergunta"
+msgid "Sinhala (Sri Lanka)"
+msgstr "Sinhala (Sri Lanka)"
 
 msgid "Skip the question"
 msgstr "Ignorar a pergunta"
 
-msgid "slow"
-msgstr "devagar"
+msgid "Slovak"
+msgstr "Eslovaco"
 
-msgid "Small"
-msgstr "Pequeno"
+msgid "Slovak (Slovakia)"
+msgstr "Slovak (Slovakia)"
+
+msgid "Slovenian"
+msgstr "Slovenian"
+
+msgid "Slovenian (Slovenia)"
+msgstr "Slovenian (Slovenia)"
 
 msgid "Small brush"
 msgstr "Escova pequena"
 
-msgid "Solid"
-msgstr "Solid"
-
 msgid "SOLIDUS"
 msgstr "SOLIDOS"
 
-msgid "soon with rightwards arrow above"
-msgstr "logo com seta para a direita acima"
+msgid "Somali (Somalia)"
+msgstr "Somali (Somalia)"
+
+msgid "Sorani (Iraq)"
+msgstr "Sorani (Iraque)"
 
 msgid "Sorry, this item cannot be previewed. Please contact your administrator."
 msgstr "Desculpe, este item não pode ser pré-visualizado. Por favor, contate o administrador."
@@ -3954,80 +1965,32 @@ msgstr "Desculpe, este item não pode ser pré-visualizado. Por favor, contate o
 msgid "Sorry, this test cannot be previewed. Please contact your administrator."
 msgstr "Desculpe, este teste não pode ser visualizado. Por favor, contate o administrador."
 
-msgid "Special characters"
-msgstr "Caracteres especiais"
+msgid "Spanish"
+msgstr "espanhol"
 
-msgid "Spesmilo sign"
-msgstr "Placa de Spesmilo"
+msgid "Spanish (Argentina)"
+msgstr "Espanhol (Argentina)"
 
-msgid "Split cell horizontally"
-msgstr "Dividir célula horizontalmente"
+msgid "Spanish (Mexico)"
+msgstr "Espanhol (México)"
 
-msgid "Split cell vertically"
-msgstr "Dividir célula verticalmente"
-
-msgid "Square"
-msgstr "Quadrado"
-
-msgid "Square root"
-msgstr "Raiz quadrada"
-
-msgid "Start"
-msgstr "Iniciar"
-
-msgid "Start of document reached. Continuing from the end."
-msgstr "Início do documento alcançado. Continuando do final."
-
-msgid "start playing"
-msgstr "começar a jogar"
-
-msgid "Status"
-msgstr "SItuação"
-
-msgid "Status of"
-msgstr "Estado de"
+msgid "Spanish (Spain)"
+msgstr "Espanhol (Espanha)"
 
 msgid "Stay"
 msgstr "Permanecer"
 
-msgid "Store"
-msgstr "Armazém"
-
-msgid "Store the value a variable"
-msgstr "Armazenar o valor de uma variável"
-
 msgid "Storing digital video data on a computer game"
-msgstr "Armazenar dados de vídeo digital em uma partida de computador"
+msgstr "Armazenando dados de vídeo digitais em uma partida de computador"
 
-msgid "Strikethrough"
-msgstr "Riscado"
+msgid "Submit and proceed"
+msgstr "Enviar e continuar"
 
-msgid "Style"
-msgstr "Estilo"
-
-msgid "Submit"
-msgstr "submeter"
-
-msgid "Submit anyway"
-msgstr "Enviar mesmo assim"
-
-msgid "Submit test part"
-msgstr "Enviar parte de teste"
-
-msgid "Submit the part and finish the test?"
-msgstr "Enviar a parte e terminar o teste?"
-
-msgid "Submit the part and proceed to the next one?"
-msgstr "Enviar a parte e prosseguir para a próxima?"
+msgid "Submit the Test"
+msgstr "Enviar o teste"
 
 msgid "Submit this part"
 msgstr "Enviar esta parte"
-
-msgid "Subscript"
-msgstr "Sub-script"
-
-msgid "Superscript"
-msgstr "Sobrescrito"
 
 msgid "SUPERSCRIPT ONE"
 msgstr "SUPERSCRIPTO UM"
@@ -4038,68 +2001,58 @@ msgstr "SUPERSCRIPTO ESSE"
 msgid "SUPERSCRIPT TWO"
 msgstr "TWO SUPERSCRIPTO"
 
-msgid "Suspicion of plagiarism:"
-msgstr "Suspeita do plágio:"
-
 msgid "SVG image"
-msgstr "SVG image"
+msgstr "Imagem SVG"
 
-msgid "Symbols"
-msgstr "Símbolos"
+msgid "Swahili"
+msgstr "Suaíli"
 
-msgid "Syntax error"
-msgstr "Erro de sintaxe"
+msgid "Swahili (Kenya)"
+msgstr "Suaíli (Quênia)"
 
-msgid "Table alignment toolbar"
-msgstr "Barra de alinhamento de tabela"
+msgid "Swedish"
+msgstr "sueco"
 
-msgid "Table cell text alignment"
-msgstr "Alinhamento da célula da tabela"
+msgid "Swedish (Sweden)"
+msgstr "Sueco (Sweden)"
 
-msgid "Table properties"
-msgstr "Propriedades da tabela"
-
-msgid "Table toolbar"
-msgstr "Barra de tabela"
+msgid "Tagalog (Philippines)"
+msgstr "Tagalog (Philippines)"
 
 msgid "Tagged image file"
-msgstr "Arquivo de imagem marcado"
+msgstr "Arquivo de imagem marcados"
 
-msgid "tan"
-msgstr "tan"
+msgid "Tamil"
+msgstr "Tamil"
 
-msgid "Tangent"
-msgstr "Tangent"
+msgid "Tamil (India)"
+msgstr "Tamil (Índia)"
 
-msgid "tanh"
-msgstr "tanh"
+#, tao-public
+msgid "taoTestPreviewUILoader"
+msgstr "taoTestPreviewUILoader"
 
-msgid "TAO Logo"
-msgstr "Logotipo da TAO"
+msgid "Telugu"
+msgstr "Telugu"
 
-msgid "TAO logo"
-msgstr "Logotipo TAO"
+msgid "Telugu (India)"
+msgstr "Télugo (Índia)"
 
-msgid "Task Listing"
-msgstr "Lista de tarefas"
-
-msgid "Task Name"
-msgstr "Nome da tarefa"
-
-msgid "Tenge sign"
-msgstr "Placa de tiro"
-
-msgid "Term"
-msgstr "Período:"
+#, tao-public
+msgid "Template"
+msgstr "Modelo"
 
 msgid "Test Configuration"
 msgstr "Testar configuração"
 
 msgid "Test Navigation"
-msgstr "Testar Navegação"
+msgstr "Navegação do Teste"
 
-msgid "Test Terminated"
-msgstr "Teste Terminado"
+msgid "Test paused"
+msgstr "Teste pausado"
+
+msgid "Test terminated"
+msgstr "Teste terminado"
 
 msgid "TeX file"
 msgstr "Arquivo TeX"
@@ -4107,74 +2060,26 @@ msgstr "Arquivo TeX"
 msgid "Text"
 msgstr "texto"
 
-msgid "Text alignment"
-msgstr "Alinhamento de texto"
-
-msgid "Text alignment toolbar"
-msgstr "Barra de alinhamento de texto"
-
 msgid "Text document file format (Staroffice)"
-msgstr "Formato do arquivo de documento de texto (Staroffice)"
+msgstr "Formato de arquivo de documento de texto (Staroffice)"
 
-msgid "Text editor"
-msgstr "Editor de texto"
+msgid "Thai"
+msgstr "Tailandês"
 
-msgid "Text Editor"
-msgstr "Editor de Texto"
+msgid "Thai (Thailand)"
+msgstr "Tailandês (Tailândia)"
 
-msgid "Text Passage. To read use the arrow keys."
-msgstr "Passagem de texto. Para ler, use as setas do teclado."
-
-msgid "Textarea"
-msgstr "Textarea"
-
-msgid "The %s file format is not accepted, expected formats are: %s"
-msgstr "O formato do arquivo %s não é aceito, os formatos esperados são: %s"
-
-msgid "The action will be applied to"
-msgstr "A ação será aplicada a"
-
-msgid "The action will be applied to the following"
-msgstr "A ação será aplicada ao seguinte"
-
-msgid "The action will not be applied to "
-msgstr "A ação não será aplicada a "
-
-msgid "The action will not be applied to the following"
-msgstr "A ação não será aplicada ao seguinte"
+msgid "The administrator reset your test, you need to start again."
+msgstr "O administrador redefiniu o teste, você precisa iniciar novamente."
 
 msgid "The association between %s and %s has been deleted."
 msgstr "A associação entre %s e %s foi excluída."
 
-msgid "The color is invalid. Try \"#FF0000\" or \"rgb(255,0,0)\" or \"red\"."
-msgstr "Cor inválida. Tente \"#FF0000\" ou \"rgb(255, 0,0)\" ou \"vermelho\"."
-
-msgid "The following criteria are not applicable to the selected class and have been removed from the search"
-msgstr "Os seguintes critérios não são aplicáveis à classe selecionada e foram removidos da pesquisa"
-
-msgid "The format must match the pattern."
-msgstr "O formato deve corresponder ao padrão."
-
-msgid "The maximum length is %d."
-msgstr "O comprimento máximo é %d."
-
-msgid "The minimum length is %d."
-msgstr "O comprimento mínimo é de %d."
-
 msgid "the overview of all %d questions"
 msgstr "visão geral de todas as %d questões"
 
-msgid "The plagiarism check could not be performed. Please contact an administrator."
-msgstr "A verificação de plagiarismo não pôde ser executada. Por favor, contate um administrador."
-
-msgid "The Read Aloud will read all the text on your screen to you."
-msgstr "A leitura em voz alta lerá todo o texto na tela para você."
-
 msgid "The server has sent an empty response"
 msgstr "O servidor enviou uma resposta vazia"
-
-msgid "The size of the selected file is %s that is more than the accepted %s"
-msgstr "O tamanho do arquivo selecionado é %s que é mais do que os %s aceitos"
 
 msgid "The time limit for the test has been reached."
 msgstr "O tempo limite para o teste foi atingido."
@@ -4188,47 +2093,17 @@ msgstr "O limite de tempo desta parte foi atingido."
 msgid "The time limit for this section has been reached."
 msgstr "O limite de tempo para esta seção foi atingido."
 
-msgid "The unknown file format is not accepted, expected formats are: %s"
-msgstr "O formato de arquivo desconhecido não é aceito, os formatos esperados são: %s"
-
-msgid "The value is invalid. Try \"10px\" or \"2em\" or simply \"2\"."
-msgstr "O valor é inválido. Tente \"10px\" ou \"2em\" simplesmente \"2\"."
-
-msgid "The value of this field must be numeric"
-msgstr "O valor deste campo deve ser numérico"
-
-msgid "There exists"
-msgstr "Existe"
-
 msgid "There is no item %s in the testMap!"
 msgstr "Não há item %s no mapa!"
 
-msgid "There is nothing to list!"
-msgstr "Não há nada para listar!"
+msgid "This test needs to be taken in full screen mode"
+msgstr "Este teste precisa ser feito em tela cheia"
 
-msgid "This field is required"
-msgstr "Este campo é obrigatório"
-
-msgid "This file is not accepted"
-msgstr "Este arquivo não é aceito"
-
-msgid "This is a required field."
-msgstr "Este campo é obrigatório."
-
-msgid "this is required"
-msgstr "isto é necessário"
-
-msgid "This media cannot be played!"
-msgstr "Esta mídia não pode ser reproduzida!"
-
-msgid "This resource is locked"
-msgstr "Este recurso está bloqueado"
+msgid "Tigrinya (Eritrea)"
+msgstr "Tigrinya (Eritrea)"
 
 msgid "TILDE"
 msgstr "TAMANHO"
-
-msgid "Tilde operator"
-msgstr "Operador de inclinação"
 
 msgid "Time has run out for this question"
 msgstr "O tempo esgotou para esta questão"
@@ -4239,26 +2114,8 @@ msgstr "O tempo esgotou para a seção desta questão"
 msgid "Timed out."
 msgstr "Tempo esgotado."
 
-msgid "Tiny"
-msgstr "Minúsculo"
-
-msgid "to"
-msgstr "para"
-
-msgid "To add an answer, press Space/Enter"
-msgstr "Para adicionar uma resposta, pressione Espaço/Enter"
-
-msgid "To browse other gaps use the arrow keys."
-msgstr "Para visualizar as outras lacunas use as setas do teclado."
-
 msgid "To browse other groups use the arrow keys."
 msgstr "Para navegar por outros grupos use as setas do teclado."
-
-msgid "To enter the slider value in this field, type."
-msgstr "Para inserir o valor do controle deslizante neste campo, digite o tipo."
-
-msgid "To move it around use arrow keys, or Shift + arrow keys for more precise placement"
-msgstr "Para movê-lo ao redor use as setas do teclado, ou Shift + setas para um posicionamento mais preciso"
 
 msgid "To move to next available answer, use the arrow keys."
 msgstr "Para ir para a próxima resposta disponível, use as setas do teclado."
@@ -4272,257 +2129,74 @@ msgstr "para mover para a próxima opção disponível, use as teclas de seta"
 msgid "To move to next available option, use the arrow keys."
 msgstr "Para mover para a próxima opção disponível, use as setas do teclado."
 
-msgid "To-do List"
-msgstr "Lista de Tarefas"
-
 msgid "Toggle button."
 msgstr "Botão alternar."
-
-msgid "Toggle multiple/single selection"
-msgstr "Alternar seleção múltipla/única"
-
-msgid "Toggle the circle list style"
-msgstr "Alternar o estilo da lista do círculo"
-
-msgid "Toggle the date time picker"
-msgstr "Alternar o seletor de data e hora"
-
-msgid "Toggle the decimal list style"
-msgstr "Alternar o estilo da lista decimal"
-
-msgid "Toggle the decimal with leading zero list style"
-msgstr "Ative a vírgula com o estilo de lista zero à esquerda"
-
-msgid "Toggle the disc list style"
-msgstr "Alternar o estilo da lista de discos"
-
-msgid "Toggle the lower–latin list style"
-msgstr "Alternar o estilo da lista inferior - latina"
-
-msgid "Toggle the lower–roman list style"
-msgstr "Alternar o estilo da lista inferior"
-
-msgid "Toggle the square list style"
-msgstr "Alternar o estilo da lista de quadrados"
-
-msgid "Toggle the upper–latin list style"
-msgstr "Alternar o estilo da lista alto-latina"
-
-msgid "Toggle the upper–roman list style"
-msgstr "Alternar o estilo da lista upper-roman"
-
-msgid "Toggle virtual keyboard"
-msgstr "Ativar/Desativar teclado virtual"
-
-msgid "Too many suggestions match your query. Only a few are listed"
-msgstr "Muitas sugestões correspondem à sua consulta. Apenas algumas estão listadas"
 
 msgid "Toolbox & Configuration"
 msgstr "Ferramentas e Configuração"
 
-msgid "top with upwards arrow above"
-msgstr "cima com seta para cima acima"
-
-msgid "Total duration"
-msgstr "Duração total"
-
-msgid "Total score"
-msgstr "Pontuação total"
-
-msgid "Trade mark sign"
-msgstr "Placa de marca comercial"
-
 msgid "TRADE MARK SIGN"
 msgstr "OPERE ASSINATURA DO MARK"
 
-msgid "trunc"
-msgstr "trunc"
+msgid "Turkish"
+msgstr "Turco"
 
-msgid "Tugrik sign"
-msgstr "Placa do Tugrik"
+msgid "Turkish (Turkey)"
+msgstr "Turco (Turquia)"
 
-msgid "Turkish lira sign"
-msgstr "Sinal de lira turco"
+msgid "Ukrainian"
+msgstr "ucraniano"
 
-msgid "Turquoise"
-msgstr "Turquoise"
-
-msgid "Two dot leader"
-msgstr "Dois pontos líder"
-
-msgid "Type"
-msgstr "tipo"
-
-msgid "Type or paste your content here."
-msgstr "Digite ou cole seu conteúdo aqui."
-
-msgid "Type your search"
-msgstr "Digite sua pesquisa"
-
-msgid "Type your title"
-msgstr "Digite seu título"
-
-msgid "Unable to upload file"
-msgstr "Não foi possível carregar o arquivo"
-
-msgid "Unable to upload file %s : %s"
-msgstr "Não foi possível carregar o arquivo %s : %s"
-
-msgid "Unable to upload the selected file"
-msgstr "Não é possível carregar o arquivo selecionado"
+msgid "Ukrainian (Ukraine)"
+msgstr "Ucraniano (Ucrânia)"
 
 msgid "unanswered"
 msgstr "sem resposta"
 
-msgid "Unary operator +"
-msgstr "Operador USB +"
-
-msgid "Unary operator -"
-msgstr "Operador USB -"
-
-msgid "unassociated options"
-msgstr "opções não associadas"
-
-msgid "Undefined amount of the pages for pagination"
-msgstr "Valor indefinido das páginas para paginação"
-
-msgid "Undefined amount of the totalPages for pagination"
-msgstr "Quantidade indefinida de páginas totais para paginação"
-
-msgid "Underline"
-msgstr "Sublinhar"
-
-msgid "Undo"
-msgstr "Desfazer"
-
-msgid "undo"
-msgstr "desfazer"
-
-msgid "Union"
-msgstr "União"
-
 msgid "UNIX Compressed Archive File"
-msgstr "Arquivo de arquivo compactado UNIX"
-
-msgid "unmute"
-msgstr "reativar"
+msgstr "Arquivo de Compressão UNIX"
 
 msgid "Unordered hotspot %d."
 msgstr "Ponto de acesso %d não ordenado."
 
-msgid "Unordered options"
-msgstr "Opções não ordenadas"
-
 msgid "unselected toggle button"
 msgstr "botão de alternância desselecionado"
-
-msgid "up down arrow with base"
-msgstr "seta para cima com base"
-
-msgid "Update entry"
-msgstr "Atualizar entrada"
-
-msgid "Upload"
-msgstr "Transferir"
-
-msgid "Upload into:"
-msgstr "Enviar em:"
 
 msgid "Uploaded image"
 msgstr "Imagem carregada"
 
-msgid "Upper-latin"
-msgstr "Superior-latina"
+msgid "Urdu"
+msgstr "urdu"
 
-msgid "Upper-roman"
-msgstr "Brasília"
+msgid "Urdu (India)"
+msgstr "Urdu (Índia)"
 
-msgid "upwards arrow to bar"
-msgstr "seta para cima para barra"
+msgid "Urdu (Pakistan)"
+msgstr "Urdu (Paquistão)"
 
-msgid "upwards dashed arrow"
-msgstr "seta tracejada para cima"
+msgid "Uyghur (China)"
+msgstr "Uigur (China)"
 
-msgid "upwards double arrow"
-msgstr "seta dupla para cima"
-
-msgid "Use a term"
-msgstr "Utilizar um termo"
-
-msgid "Use a variable"
-msgstr "Usar uma variável"
-
-msgid "Use the arrow keys to increase or decrease the value by %d"
-msgstr "Use as teclas de seta para aumentar ou diminuir o valor em %d"
-
-msgid "Use to decrease the slider value by %d"
-msgstr "Use para diminuir o valor do controle deslizante em %d"
-
-msgid "Use to increase the slider value by %d"
-msgstr "Use para aumentar o valor do controle deslizante em %d"
-
-msgid "valid:"
-msgstr "valid:"
-
-msgid "Value ellipsis"
-msgstr "elipse de valor"
-
-msgid "Value of E"
-msgstr "Valor de E"
-
-msgid "Value of PI"
-msgstr "Valor do PI"
-
-msgid "Variable"
-msgstr "Variável"
-
-msgid "Variable %s"
-msgstr "Variável %s"
+msgid "Uzbek"
+msgstr "Uzbek"
 
 msgid "VERTICAL LINE"
 msgstr "LINHA VERTICAL"
 
-msgid "Vertical resize cursor icon"
-msgstr "Redimensionar ícone do cursor vertical"
+msgid "Vietnamese"
+msgstr "Vietnamese"
 
-msgid "Vertical text alignment toolbar"
-msgstr "Barra de ferramentas de alinhamento de texto vertical"
-
-msgid "View"
-msgstr "Visualizar"
-
-msgid "view report"
-msgstr "visualizar relatório"
-
-msgid "visited"
-msgstr "visitado"
-
-msgid "volume"
-msgstr "volume"
+msgid "Vietnamese (Vietnam)"
+msgstr "Vietnamese (Vietnam)"
 
 msgid "VULGAR FRACTION ONE HALF"
 msgstr "FRACÇÃO VULGAR UM HALF"
 
-msgid "Vulgar fraction one half"
-msgstr "Fração vulgar para uma metade"
-
 msgid "VULGAR FRACTION ONE QUARTER"
 msgstr "FRACÇÃO VULGAR UM QUARTER"
 
-msgid "Vulgar fraction one quarter"
-msgstr "Fração vulgar um quarto"
-
-msgid "Vulgar fraction three quarters"
-msgstr "Fração vulgar três quartos"
-
 msgid "VULGAR FRACTION THREE QUARTERS"
 msgstr "FRACÇÃO VULGAR TERCEIROS"
-
-msgid "Wait is over"
-msgstr "Espera acabou"
-
-msgid "Waiting"
-msgstr "Esperando"
 
 msgid "WAV audio"
 msgstr "Áudio WAV"
@@ -4533,74 +2207,44 @@ msgstr "Áudio WebM"
 msgid "WebM video"
 msgstr "WebM vídeo"
 
-msgid "White"
-msgstr "Branco"
+msgid "Welsh"
+msgstr "galês"
 
-msgid "Whole number part"
-msgstr "Parte número inteiro"
+msgid "Welsh (United Kingdom)"
+msgstr "Galês (Reino Unido)"
 
-msgid "Widget toolbar"
-msgstr "Barra de ferramentas"
+msgid "White On Black"
+msgstr "Branco no preto"
 
-msgid "Width"
-msgstr "Width"
+msgid "White On Blue"
+msgstr "Branco sobre azul"
 
 msgid "Windows help file"
-msgstr "Arquivo de ajuda Windows"
+msgstr "Arquivo de ajuda do Windows"
 
 msgid "Windows Media audio"
 msgstr "Áudio do Windows Media"
 
 msgid "Windows Media file (metafile)"
-msgstr "Arquivo Windows Media (metafile)"
+msgstr "Arquivo de mídia Windows (metafile)"
 
 msgid "Windows Media video"
-msgstr "Vídeo do Windows Media"
-
-msgid "with"
-msgstr "de"
-
-msgid "Won sign"
-msgstr "Placa de vitória"
-
-msgid "Words: %d"
-msgstr "Palavras: %d"
-
-msgid "Wrap image left"
-msgstr "Wrap image left"
-
-msgid "Wrap image right"
-msgstr "Ajustar imagem à direita"
-
-msgid "Wrap text"
-msgstr "Ajustar texto"
+msgstr "Áudio do Windows Media"
 
 msgid "Write Document"
-msgstr "Escrever documento"
+msgstr "Escrever Documento"
 
 msgid "XML file"
 msgstr "Arquivo XML"
 
-msgid "Yellow"
-msgstr "Amarelo"
+msgid "Yellow On Black"
+msgstr "Amarelo Sobre Preto"
+
+msgid "Yellow On Blue"
+msgstr "Amarelo Sobre Azul"
 
 msgid "YEN SIGN"
 msgstr "ASSINATURA AO"
-
-msgid "Yen sign"
-msgstr "Placa de iene"
-
-msgid "Yes"
-msgstr "sim"
-
-msgid "You are at the end of the test. You can either finish the test or keep reviewing your answers."
-msgstr "Você está no final do teste. Você pode terminar o teste ou continuar revisando suas respostas."
-
-msgid "You are at the end of this part. You can either submit this part or keep reviewing your answers."
-msgstr "Você está no final desta parte. Você pode também enviar esta parte ou continuar revisando suas respostas."
-
-msgid "You are encountering a prolonged connectivity loss."
-msgstr "Você está encontrando uma perda de conectividade prolongada."
 
 msgid "You can place up to %d answers"
 msgstr "Você pode colocar até %d respostas"
@@ -4608,17 +2252,11 @@ msgstr "Você pode colocar até %d respostas"
 msgid "You can select up to %d choices"
 msgstr "Você pode selecionar até %d opções"
 
-msgid "You can use this option %d times."
-msgstr "Você pode usar esta opção %d vezes."
-
-msgid "You can use this option multiple times."
-msgstr "Você pode usar essa opção várias vezes."
-
 msgid "You have %d attempts left for this question"
 msgstr "Você tem %d tentativas restantes para esta questão"
 
-msgid "You have %d invalid answers out of %d. Please provide valid answers before proceeding."
-msgstr "Você tem %d respostas inválidas de %d. Por favor, forneça respostas válidas antes de prosseguir."
+msgid "You have %s left to finish the test"
+msgstr ""
 
 msgid "You have changed your answer since your last attempt."
 msgstr "Você mudou sua resposta desde a sua última tentativa."
@@ -4626,8 +2264,8 @@ msgstr "Você mudou sua resposta desde a sua última tentativa."
 msgid "You have not made any attempt yet with your answer."
 msgstr "Você ainda não fez qualquer tentativa com a sua resposta."
 
-msgid "You have played this media maximum times"
-msgstr "Você já jogou esta mídia no máximo de vezes"
+msgid "You have reached the end of the test. Are you sure you want to submit the test for scoring?"
+msgstr "Você chegou ao final do teste. Tem certeza de que deseja enviar o teste para marcar um marcador?"
 
 msgid "You must make a maximum of %d associations"
 msgstr "Você deve fazer no máximo %d associações"
@@ -4637,9 +2275,6 @@ msgstr "Você deve fazer no máximo 1 associação"
 
 msgid "You must make at least %d associations"
 msgstr "Você deve fazer pelo menos %d associações"
-
-msgid "You must make at least %d associations and a maximum of %d"
-msgstr "Você deve tornar no mínimo %d associações e no máximo %d"
 
 msgid "You must make at least 1 association"
 msgstr "Você deve fazer pelo menos uma associação"
@@ -4677,9 +2312,6 @@ msgstr "Você deve escolher exatamente %d escolhas"
 msgid "You must pick exactly 1 choice"
 msgstr "Você precisa escolher exatamente 1 escolha"
 
-msgid "You must play this media at least %d times"
-msgstr "Você deve reproduzir esta mídia pelo menos %d vezes"
-
 msgid "You need to place %d answers"
 msgstr "Você precisa colocar %d respostas"
 
@@ -4688,6 +2320,9 @@ msgstr "Você precisa colocar pelo menos %d respostas"
 
 msgid "You need to place from %d to %d answers"
 msgstr "Você precisa colocar de %d para %d respostas"
+
+msgid "You need to restart the test"
+msgstr "É necessário reiniciar o teste"
 
 msgid "You need to select %d choices"
 msgstr "Você precisa selecionar %d escolhas"
@@ -4698,17 +2333,11 @@ msgstr "Você precisa selecionar pelo menos %d opções"
 msgid "You need to select from %d to %d choices"
 msgstr "Você precisa selecionar entre %d e %d escolhas"
 
-msgid "You still have %d attempts left. You won't be able to change your answer later if you skip this question."
-msgstr "Você ainda tem %d tentativas restantes. Você não poderá mudar sua resposta mais tarde se pular esta pergunta."
-
-msgid "You still have %d incomplete questions, if you submit you won't be able to change your answers."
-msgstr "Você ainda tem %d perguntas incompletas, se você enviar não poderá mudar suas respostas."
-
 msgid "You will be able to navigate away once you answer the question."
 msgstr "Você poderá navegar para fora depois de responder à pergunta."
 
-msgid "You won't be able to review your answers after submission."
-msgstr "Você não poderá rever suas respostas após o envio."
+msgid "You won't be able to go back to review or change your answers after submission."
+msgstr "Você não poderá voltar a rever ou alterar suas respostas após o envio."
 
 msgid "Your answer is not valid."
 msgstr "A sua resposta não é válida."
@@ -4716,27 +2345,21 @@ msgstr "A sua resposta não é válida."
 msgid "Your answer or parts of it are not valid."
 msgstr "Sua resposta ou partes dela não são válidas."
 
-msgid "Your browser doesn’t support the audio player."
-msgstr "Seu navegador não suporta o reprodutor de áudio."
+msgid "Your test and its timer have been paused by proctor."
+msgstr "Seu teste e seu temporizador foram pausados pelo proctor."
 
-msgid "Your browser doesn’t support the video player."
-msgstr "Seu navegador não suporta o reprodutor de vídeo."
+msgid "Your test has been paused by the proctor."
+msgstr "Seu teste foi pausado pelo proctor."
 
-msgid "Your image failed to upload, please try again"
-msgstr "Falha ao carregar a imagem, por favor tente novamente"
-
-msgid "Your image file is too big. Please insert an image no larger than %s"
-msgstr "Seu arquivo de imagem é muito grande. Por favor, insira uma imagem menor que %s"
-
-msgid "Your test has been terminated by the Proctor."
-msgstr "Seu teste foi terminado pelo Proctor."
+msgid "Your test has been terminated by the proctor and your answers have been submitted."
+msgstr "Seu teste foi terminado pelo perfil e suas respostas foram enviadas."
 
 msgid "ZIP archive"
 msgstr "Arquivo ZIP"
 
-msgid "Zoom in"
-msgstr "Aumentar zoom"
+msgid "Zulu"
+msgstr "Zulu"
 
-msgid "Zoom out"
-msgstr "Diminuir zoom"
+msgid "Zulu (South Africa)"
+msgstr "Zulu (África do Sul)"
 

@@ -1,0 +1,2365 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: tao-open-source\n"
+"PO-Revision-Date: 2026-02-04 15:55\n"
+"Last-Translator: TAO Translation Team <translation@tao.lu>\n"
+"MIME-Version: 1.0\n"
+"Language: sk\n"
+"sourceLanguage: en-US\n"
+"targetLanguage: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../../\n"
+"X-Poedit-KeywordsList: __\n"
+"X-Poedit-SearchPath-0: .\n"
+"Plural-Forms: nplurals=4; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 3;\n"
+"X-Crowdin-Project: tao-open-source\n"
+"X-Crowdin-Project-ID: 590867\n"
+"X-Crowdin-Language: sk\n"
+"X-Crowdin-File: /[oat-sa.extension-tao-test-preview-ui-loader] develop/locales/en-US/messages.po\n"
+"X-Crowdin-File-ID: 1263\n"
+"Language-Team: Slovak\n"
+
+msgid "%d days"
+msgstr "%d dní"
+
+msgid "%d hours"
+msgstr "%d hodín"
+
+msgid "%d minutes"
+msgstr "%d minút"
+
+msgid "%d second"
+msgstr "%d sekunda"
+
+msgid "%d seconds"
+msgstr "%d sekúnd"
+
+msgid "%dd"
+msgstr "%dd"
+
+msgid "%dh"
+msgstr "%dhod."
+
+msgid "%dmin"
+msgstr "%dmin"
+
+msgid "%ds"
+msgstr "%ds"
+
+msgid "%s gap %d, filled with %s"
+msgstr "%s medzera %d, vyplnená s %s"
+
+msgid "%s gap %d. Empty"
+msgstr "%s medzera %d. Prázdne"
+
+msgid "%s gap %d. Partially filled"
+msgstr "%s medzera %d. Čiastočne vyplnená"
+
+msgid "%s has been placed in %s (group %d)."
+msgstr "%s bol umiestnený do %s (skupina %d)."
+
+msgid "%s has been removed from %s."
+msgstr "%s bol odstránený z %s."
+
+msgid "%s has been returned to available options"
+msgstr "%s bolo vrátené medzi dostupné možnosti"
+
+msgid "%s has been returned to the available options."
+msgstr "Možnosť %s bola vrátená medzi dostupné možnosti."
+
+msgid "%s has not been placed."
+msgstr "%s nebol umiestnený."
+
+msgid "%s of extra time granted"
+msgstr "%s udeleného času navyše"
+
+msgid "%s option %d"
+msgstr "Možnosť %s %d"
+
+msgid "%s option %d has not been placed."
+msgstr "Možnosť %s %d nebola umiestnená."
+
+msgid "%s. Max associations reached. %s"
+msgstr "%s. Dosiahnutý maximálny počet asociácií. %s"
+
+msgid "1 day"
+msgstr "1 deň"
+
+msgid "1 hour"
+msgstr "1 hodina"
+
+msgid "1 minute"
+msgstr "1 minúta"
+
+msgid "7-zip archive"
+msgstr "7-zip archív"
+
+msgid "AAC audio"
+msgstr "Zvuk vo formáte AAC"
+
+msgid "ACUTE ACCENT"
+msgstr "AKÚTNY PRÍZNAK"
+
+msgid "Adobe Flash file"
+msgstr "Súbor Adobe Flash"
+
+msgid "Afrikaans"
+msgstr "Afrikánčina"
+
+msgid "Afrikaans (Suid-Afrika)"
+msgstr "Afrikánčina (Južná Afrika)"
+
+msgid "Albanian"
+msgstr "Albánčina"
+
+msgid "Albanian (Albania)"
+msgstr "Albánčina (Albánsko)"
+
+msgid "All attempts have been used for this question"
+msgstr "Na túto otázku boli použité všetky pokusy"
+
+msgid "all audios"
+msgstr "všetky zvukové súbory"
+
+msgid "all images"
+msgstr "všetky obrázky"
+
+msgid "all videos"
+msgstr "všetky videá"
+
+msgid "ALMOST EQUAL TO"
+msgstr "SKORO ROVNÁ SA"
+
+msgid "Amharic"
+msgstr "Amharčina"
+
+msgid "Amharic (Ethiopia)"
+msgstr "Amharčina (Etiópia)"
+
+msgid "AMPERSAND"
+msgstr "&mpersand"
+
+msgid "An answer is required"
+msgstr "Vyžaduje sa odpoveď"
+
+msgid "An answer is required before leaving this question."
+msgstr "Pred opustením tejto otázky je potrebná odpoveď."
+
+msgid "An error occurred!"
+msgstr "Vyskytla sa chyba!"
+
+msgid "Answer area is full. To move to the answer area press Tab"
+msgstr "Oblasť odpovedí je plná. Ak sa chcete presunúť do oblasti odpovedí, stlačte kláves Tab."
+
+msgid "Answer area is full. To move to the answer area press tab."
+msgstr "Oblasť odpovedí je plná. Ak sa chcete presunúť do oblasti odpovedí, stlačte kláves Tab."
+
+msgid "Answer area is full. To return an answer use the arrow keys."
+msgstr "Oblasť odpovedí je plná. Ak chcete vrátiť odpoveď, použite klávesy so šípkami."
+
+msgid "answered"
+msgstr "zodpovedané"
+
+msgid "APOSTROPHE"
+msgstr "APOSTROF"
+
+msgid "Arabic"
+msgstr "arabčina"
+
+msgid "Arabic (Saudi Arabia)"
+msgstr "Arabčina (Saudská Arábia)"
+
+msgid "Arabic (UAE)"
+msgstr "Arabčina (SAE)"
+
+msgid "Are you sure you want to skip this question?"
+msgstr "Naozaj chcete túto otázku preskočiť?"
+
+msgid "Are you sure you want to submit this part and proceed to the next one?"
+msgstr "Naozaj chcete odoslať túto časť a pokračovať na ďalšiu?"
+
+msgid "Armenian"
+msgstr "Arménčina"
+
+msgid "Arrows"
+msgstr "Šípky"
+
+msgid "Associated with %s."
+msgstr "Súvisí s %s."
+
+msgid "Association between %s and %s created."
+msgstr "Vzniklo prepojenie medzi %s a %s ."
+
+msgid "ASTERISK"
+msgstr "HVIEZDIČKA"
+
+msgid "Attachments"
+msgstr "Prílohy"
+
+msgid "Audio Video Interleave"
+msgstr "Prekladanie zvuku a videa"
+
+msgid "available %d times."
+msgstr "k dispozícii %d krát."
+
+msgid "Awaiting manual scoring."
+msgstr "Čaká sa na manuálne bodovanie."
+
+msgid "Azerbaijani"
+msgstr "Azerbajdžančina"
+
+msgid "Azerbaijani (Azerbaijan)"
+msgstr "Azerbajdžančina (Azerbajdžan)"
+
+msgid "Basic Latin"
+msgstr "Základná latinčina"
+
+msgid "Basque"
+msgstr "baskičtina"
+
+msgid "Belarusian"
+msgstr "Bieloruský"
+
+msgid "Belarusian (Belarus)"
+msgstr "Bieloruský (Bielorusko)"
+
+msgid "Bengali"
+msgstr "Bengálčina"
+
+msgid "Bengali (Bangladesh)"
+msgstr "Bengálčina (Bangladéš)"
+
+msgid "Bengali (India)"
+msgstr "Bengálčina (India)"
+
+msgid "Bitmap image"
+msgstr "Bitmapový obrázok"
+
+msgid "BLACK DIAMOND SUIT"
+msgstr "ČIERNY DIAMANTOVÝ OBLEČOK"
+
+msgid "Black On Blue"
+msgstr "Čierna na modrej"
+
+msgid "Black On Cream"
+msgstr "Čierna na krémovej"
+
+msgid "Black On Magenta"
+msgstr "Čierna na purpurovej"
+
+msgid "BLACK RIGHT-POINTING POINTER"
+msgstr "ČIERNY UKAZOVAČ SMERUJÚCI DOPRAVA"
+
+msgid "Blue On Yellow"
+msgstr "Modrá na žltej"
+
+msgid "Bookmarked Question %d."
+msgstr "Otázka uložená medzi záložkami %d."
+
+msgid "Bosnian"
+msgstr "Bosniacky"
+
+msgid "Bosnian (Bosnia and Herzegovina)"
+msgstr "bosniančina (Bosna a Hercegovina)"
+
+msgid "BROKEN BAR"
+msgstr "ZLOMENÝ BAR"
+
+msgid "Brush"
+msgstr "Štetec"
+
+msgid "Bulgarian"
+msgstr "Bulharčina"
+
+msgid "Bulgarian (Bulgaria)"
+msgstr "Bulharčina (Bulharsko)"
+
+msgid "BULLET"
+msgstr "ODRUŠKA"
+
+msgid "Burmese (Myanmar)"
+msgstr "Barmčina (Mjanmarsko)"
+
+msgid "Button draggable."
+msgstr "Tlačidlo je možné pretiahnuť."
+
+msgid "Button."
+msgstr "Tlačidlo."
+
+msgid "C file"
+msgstr "Súbor C"
+
+msgid "C++ file"
+msgstr "Súbor C++"
+
+msgid "Calc speadsheet (Staroffice)"
+msgstr "Tabuľka Calc (Staroffice)"
+
+msgid "Calculator"
+msgstr "Kalkulačka"
+
+msgid "cancelled"
+msgstr "zrušené"
+
+msgid "Cascading Style Sheets"
+msgstr "Kaskádové štýly"
+
+msgid "Catalan"
+msgstr "Katalánčina"
+
+msgid "Catalan (Spain)"
+msgstr "Katalánčina (Španielsko)"
+
+msgid "CEDILLA"
+msgstr "CEDILLA"
+
+msgid "CENT SIGN"
+msgstr "ZNAK CENTA"
+
+msgid "Chinese"
+msgstr "Čínština"
+
+msgid "Chinese (China)"
+msgstr "Čínština (Čína)"
+
+msgid "Chinese (Taiwan)"
+msgstr "Čínština (Taiwan)"
+
+msgid "CIRCUMFLEX ACCENT"
+msgstr "CIRCUMFLEXOVÝ PRÍZNAK"
+
+msgid "COLON"
+msgstr "Hrubé črevo"
+
+msgid "COMMERCIAL AT"
+msgstr "OBCHODNÉ PRIESTORY"
+
+msgid "Completed."
+msgstr "Dokončené."
+
+msgid "Compressed tar file"
+msgstr "Komprimovaný súbor tar"
+
+msgid "Continue"
+msgstr "Pokračovať"
+
+msgid "COPYRIGHT SIGN"
+msgstr "ZNAČKA AUTORSKÝCH PRÁV"
+
+msgid "Correct."
+msgstr "Správne."
+
+msgid "Croatian"
+msgstr "Chorvátčina"
+
+msgid "Croatian (Croatia)"
+msgstr "Chorvátčina (Chorvátsko)"
+
+msgid "CSV file"
+msgstr "Súbor CSV"
+
+msgid "CURRENCY SIGN"
+msgstr "ZNAK MENY"
+
+msgid "Currency Symbols"
+msgstr "Symboly mien"
+
+msgid "Currently %d"
+msgstr "Momentálne %d"
+
+msgid "Czech"
+msgstr "čeština"
+
+msgid "Czech (Czech Republic)"
+msgstr "Čeština (Česká republika)"
+
+msgid "Danish"
+msgstr "Dánčina"
+
+msgid "Danish (Denmark)"
+msgstr "Dánčina (Dánsko)"
+
+msgid "Dari (Afghanistan)"
+msgstr "Dari (Afganistan)"
+
+msgid "Database file"
+msgstr "Databázový súbor"
+
+msgid "Default"
+msgstr "Predvolené"
+
+msgid "DEGREE SIGN"
+msgstr "ZNAČKA STUPŇA"
+
+msgid "Delete association between %s and %s."
+msgstr "Odstrániť asociáciu medzi %s a %s."
+
+msgid "Deletion failed"
+msgstr "Odstránenie zlyhalo"
+
+msgid "DIAERESIS"
+msgstr "HIAERÉZA"
+
+msgid "DIGIT EIGHT"
+msgstr "OSMIČKA"
+
+msgid "DIGIT FIVE"
+msgstr "PÄŤ ČÍSEL"
+
+msgid "DIGIT FOUR"
+msgstr "ŠTVRTÁ ČÍSLA"
+
+msgid "DIGIT NINE"
+msgstr "DEVÄŤ ČÍSEL"
+
+msgid "DIGIT ONE"
+msgstr "ČÍSLO JEDNA"
+
+msgid "DIGIT SEVEN"
+msgstr "ČÍSLO SEDEM"
+
+msgid "DIGIT SIX"
+msgstr "ŠESŤ ČÍSEL"
+
+msgid "DIGIT THREE"
+msgstr "TRI ČÍSLY"
+
+msgid "DIGIT TWO"
+msgstr "DRUHÁ ČÍSLA"
+
+msgid "DIGIT ZERO"
+msgstr "ČÍSLA NULA"
+
+msgid "Disabled hotspot %d."
+msgstr "Zakázaný hotspot %d."
+
+msgid "disabled toggle button"
+msgstr "zakázané prepínacie tlačidlo"
+
+msgid "Disabled. To move to next available option, use the arrow keys."
+msgstr "Zakázané. Ak chcete prejsť na ďalšiu dostupnú možnosť, použite klávesy so šípkami."
+
+msgid "Divehi"
+msgstr "Divehi"
+
+msgid "DIVISION SIGN"
+msgstr "ZNAK DELENIA"
+
+msgid "Document templates (Staroffice)"
+msgstr "Šablóny dokumentov (Staroffice)"
+
+msgid "DOLLAR SIGN"
+msgstr "ZNAK DOLÁRA"
+
+msgid "DOUBLE LOW-9 QUOTATION MARK"
+msgstr "DVOJITÉ ÚVODZOVKY S NÍZKYMI 9"
+
+msgid "Dutch"
+msgstr "Holandčina"
+
+msgid "Dutch (Netherlands)"
+msgstr "holandčina (Holandsko)"
+
+msgid "EM DASH"
+msgstr "Dlhá pomlčka"
+
+msgid "EN DASH"
+msgstr "POMLČKA"
+
+msgid "English"
+msgstr "Angličtina"
+
+msgid "English (Australia)"
+msgstr "Angličtina (Austrália)"
+
+msgid "English (India)"
+msgstr "Angličtina (India)"
+
+msgid "English (United Kingdom)"
+msgstr "Angličtina (Spojené kráľovstvo)"
+
+msgid "English (United States)"
+msgstr "Angličtina (Spojené štáty)"
+
+msgid "Enhanced metafile"
+msgstr "Vylepšený metasúbor"
+
+msgid "EQUALS SIGN"
+msgstr "ZNAMENO ROVNÁ SA"
+
+msgid "Eraser"
+msgstr "Guma"
+
+msgid "Estonian"
+msgstr "Estónčina"
+
+msgid "Estonian (Estonia)"
+msgstr "Estónčina (Estónsko)"
+
+msgid "EURO SIGN"
+msgstr "ZNAK EURA"
+
+msgid "EXCLAMATION MARK"
+msgstr "VÝKRIČNÍK"
+
+msgid "Exit full screen"
+msgstr "Ukončiť režim celej obrazovky"
+
+msgid "exporting item %d of %d"
+msgstr "export položky %d z %d"
+
+msgid "Extra time has been removed"
+msgstr "Predĺžený čas bol odstránený"
+
+msgid "Extra time limit adjusted to %s"
+msgstr "Predĺžený časový limit upravený na %s"
+
+msgid "Faroese"
+msgstr "Faerčina"
+
+msgid "Farsi (Iran)"
+msgstr "Perzština (Irán)"
+
+msgid "FEMININE ORDINAL INDICATOR"
+msgstr "Ženský radový ukazovateľ"
+
+msgid "Filipino"
+msgstr "Filipínčina"
+
+msgid "Finish the test"
+msgstr "Dokončite test"
+
+msgid "Finnish"
+msgstr "Fínčina"
+
+msgid "Finnish (Finland)"
+msgstr "Fínčina (Fínsko)"
+
+msgid "Flash video"
+msgstr "Flashové video"
+
+msgid "Flowchart-based programming environment & TI Interactive Workbook"
+msgstr "Programovacie prostredie založené na vývojových diagramoch a interaktívny pracovný zošit TI"
+
+msgid "French"
+msgstr "Francúzština"
+
+msgid "French (Canada)"
+msgstr "Francúzština (Kanada)"
+
+msgid "French (France)"
+msgstr "Francúzština (Francúzsko)"
+
+msgid "Full screen"
+msgstr "Celá obrazovka"
+
+msgid "FULL STOP"
+msgstr "BODKA"
+
+msgid "Galician"
+msgstr "Galícijčina"
+
+msgid "Galician (Spain)"
+msgstr "Galícijčina (Španielsko)"
+
+msgid "General Punctuation"
+msgstr "Všeobecná interpunkcia"
+
+msgid "Geogebra data file"
+msgstr "Dátový súbor Geogebry"
+
+msgid "Geometric Shapes"
+msgstr "Geometrické tvary"
+
+msgid "Georgian"
+msgstr "Gruzínska"
+
+msgid "Georgian (Georgia)"
+msgstr "Gruzínska (Gruzínsko)"
+
+msgid "German"
+msgstr "Nemčina"
+
+msgid "German (Austria)"
+msgstr "Nemčina (Rakúsko)"
+
+msgid "German (Germany)"
+msgstr "nemčina (Nemecko)"
+
+msgid "German (Switzerland)"
+msgstr "Nemčina (Švajčiarsko)"
+
+msgid "GIF image"
+msgstr "Obrázok GIF"
+
+msgid "GRAVE ACCENT"
+msgstr "HRÔZNY PRÍZNAK"
+
+msgid "GREATER-THAN SIGN"
+msgstr "ZNAMENO VÄČŠIE AKO"
+
+msgid "Greek"
+msgstr "gréčtina"
+
+msgid "Greek (Greece)"
+msgstr "gréčtina (Grécko)"
+
+msgid "Greek and Coptic"
+msgstr "Gréčtina a koptčina"
+
+msgid "GREEK CAPITAL LETTER OMEGA"
+msgstr "VEĽKÉ GRÉCKE PÍSMENO OMEGA"
+
+msgid "Grey On Green"
+msgstr "Sivá na zelenej"
+
+msgid "group %d."
+msgstr "skupina %d."
+
+msgid "grouped in %s."
+msgstr "zoskupené v %s."
+
+msgid "Gujarati"
+msgstr "Gudžarátčina"
+
+msgid "Gujarati (India)"
+msgstr "Gudžarátčina (India)"
+
+msgid "GZip Compressed Archive"
+msgstr "Komprimovaný archív GZip"
+
+msgid "Header file with extensionsLabels"
+msgstr "Hlavičkový súbor s príponamiLabels"
+
+msgid "Hebrew"
+msgstr "Hebrejčina"
+
+msgid "Hebrew (Israel)"
+msgstr "Hebrejčina (Izrael)"
+
+msgid "Hello World"
+msgstr "Ahoj svet"
+
+msgid "Highlighter"
+msgstr "Zvýrazňovač"
+
+msgid "Hindi"
+msgstr "Hindčina"
+
+msgid "Hindi (India)"
+msgstr "Hindčina (India)"
+
+msgid "HORIZONTAL ELLIPSIS"
+msgstr "HORIZONTÁLNA ELIPSA"
+
+msgid "Hotspot %d has been ordered to position %d."
+msgstr "Hotspot %d bol presunutý na pozíciu %d."
+
+msgid "Hungarian"
+msgstr "maďarčina"
+
+msgid "Hungarian (Hungary)"
+msgstr "maďarčina (Maďarsko)"
+
+msgid "Hypertext markup language"
+msgstr "Hypertextový značkovací jazyk"
+
+msgid "HYPHEN-MINUS"
+msgstr "SPOJKA-MÍNUS"
+
+msgid "I understand"
+msgstr "Rozumiem"
+
+msgid "Icelandic"
+msgstr "Islandčina"
+
+msgid "If you move away your last answer will be lost when you come back."
+msgstr "Ak sa vzdiali, vaša posledná odpoveď sa po návrate stratí."
+
+msgid "Inactive. To move to next available option, use the arrow keys."
+msgstr "Neaktívne. Ak chcete prejsť na ďalšiu dostupnú možnosť, použite klávesy so šípkami."
+
+msgid "Incorrect."
+msgstr "Nesprávne."
+
+msgid "Indonesian"
+msgstr "Indonézština"
+
+msgid "Indonesian (Indonesia)"
+msgstr "Indonézština (Indonézia)"
+
+msgid "Informational Item."
+msgstr "Informačná položka."
+
+msgid "Interaction %s is not supported in test runner."
+msgstr "Interakcia %s nie je v teste podporovaná."
+
+msgid "INVERTED EXCLAMATION MARK"
+msgstr "INVERTOVANÝ VÝKRIČNÍK"
+
+msgid "INVERTED QUESTION MARK"
+msgstr "INVERTOVANÝ OTÁZNIK"
+
+msgid "Issue with preview item \"%s\": %s"
+msgstr "Problém s položkou ukážky „%s“: %s"
+
+msgid "Italian"
+msgstr "taliančina"
+
+msgid "Italian (Italy)"
+msgstr "Taliančina (Taliansko)"
+
+msgid "Item attachment"
+msgstr "Príloha položky"
+
+msgid "Japanese"
+msgstr "Japončina"
+
+msgid "Japanese (Japan)"
+msgstr "Japončina (Japonsko)"
+
+msgid "Javascript code"
+msgstr "Javascriptový kód"
+
+msgid "JPEG image"
+msgstr "Obrázok JPEG"
+
+msgid "Kannada"
+msgstr "Kannadčina"
+
+msgid "Kazakh"
+msgstr "Kazaština"
+
+msgid "Kazakh (Kazakhstan)"
+msgstr "Kazaština (Kazachstan)"
+
+msgid "Keep answering"
+msgstr "Pokračujte v odpovedi"
+
+msgid "Keep attempting"
+msgstr "Pokračujte v skúšaní"
+
+msgid "Khmer"
+msgstr "Khmérčina"
+
+msgid "Korean"
+msgstr "kórejčina"
+
+msgid "Korean (South Korea)"
+msgstr "kórejčina (Južná Kórea)"
+
+msgid "Kyrgyz"
+msgstr "Kirgizčina"
+
+msgid "Lao"
+msgstr "Laoský"
+
+msgid "Large brush"
+msgstr "Veľký štetec"
+
+msgid "LATIN CAPITAL LETTER A"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A"
+
+msgid "LATIN CAPITAL LETTER A WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER A WITH BREVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S KRÁTKYM"
+
+msgid "LATIN CAPITAL LETTER A WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER A WITH DIAERESIS"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S DIAERÉZOU"
+
+msgid "LATIN CAPITAL LETTER A WITH GRAVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S HROBOM"
+
+msgid "LATIN CAPITAL LETTER A WITH MACRON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S MACRONOM"
+
+msgid "LATIN CAPITAL LETTER A WITH OGONEK"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S OGONEK"
+
+msgid "LATIN CAPITAL LETTER A WITH RING ABOVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S KRÚŽKOM NAD HOROU"
+
+msgid "LATIN CAPITAL LETTER A WITH TILDE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO A S TILDOU"
+
+msgid "LATIN CAPITAL LETTER AE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO AE"
+
+msgid "LATIN CAPITAL LETTER B"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO B"
+
+msgid "LATIN CAPITAL LETTER C"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO C"
+
+msgid "LATIN CAPITAL LETTER C WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO C S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER C WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO C S KARONOM"
+
+msgid "LATIN CAPITAL LETTER C WITH CEDILLA"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO C S CEDILLOU"
+
+msgid "LATIN CAPITAL LETTER C WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO C S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER C WITH DOT ABOVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO C S BODKOU NAD HOROU"
+
+msgid "LATIN CAPITAL LETTER D"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO D"
+
+msgid "LATIN CAPITAL LETTER D WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO D S KARONOM"
+
+msgid "LATIN CAPITAL LETTER D WITH STROKE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO D S ŤAHOM"
+
+msgid "LATIN CAPITAL LETTER E"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E"
+
+msgid "LATIN CAPITAL LETTER E WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER E WITH BREVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S KRÁTKYM"
+
+msgid "LATIN CAPITAL LETTER E WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S KARONOM"
+
+msgid "LATIN CAPITAL LETTER E WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER E WITH DIAERESIS"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S DIAERÉZOU"
+
+msgid "LATIN CAPITAL LETTER E WITH DOT ABOVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S BODKOU NAD HOROU"
+
+msgid "LATIN CAPITAL LETTER E WITH GRAVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S HROBOM"
+
+msgid "LATIN CAPITAL LETTER E WITH MACRON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S MACRONOM"
+
+msgid "LATIN CAPITAL LETTER E WITH OGONEK"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO E S OGONEK"
+
+msgid "LATIN CAPITAL LETTER ENG"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO ANG"
+
+msgid "LATIN CAPITAL LETTER ETH"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO ETH"
+
+msgid "LATIN CAPITAL LETTER F"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO F"
+
+msgid "LATIN CAPITAL LETTER G"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO G"
+
+msgid "LATIN CAPITAL LETTER G WITH BREVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO G S KRÁTKYM"
+
+msgid "LATIN CAPITAL LETTER G WITH CEDILLA"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO G S CEDILLOU"
+
+msgid "LATIN CAPITAL LETTER G WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO G S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER G WITH DOT ABOVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO G S BODKOU NAD HOROU"
+
+msgid "LATIN CAPITAL LETTER H"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO H"
+
+msgid "LATIN CAPITAL LETTER H WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO H S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER I"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I"
+
+msgid "LATIN CAPITAL LETTER I WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER I WITH BREVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S KREVETOM"
+
+msgid "LATIN CAPITAL LETTER I WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER I WITH DIAERESIS"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S DIAERÉZOU"
+
+msgid "LATIN CAPITAL LETTER I WITH DOT ABOVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S BODKOU NAD HOROU"
+
+msgid "LATIN CAPITAL LETTER I WITH GRAVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S HROBOM"
+
+msgid "LATIN CAPITAL LETTER I WITH MACRON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S MACRONOM"
+
+msgid "LATIN CAPITAL LETTER I WITH OGONEK"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S OGONEKOM"
+
+msgid "LATIN CAPITAL LETTER I WITH TILDE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO I S TILDOU"
+
+msgid "LATIN CAPITAL LETTER J"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO J"
+
+msgid "LATIN CAPITAL LETTER K"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO K"
+
+msgid "LATIN CAPITAL LETTER K WITH CEDILLA"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO K S CEDILLOU"
+
+msgid "LATIN CAPITAL LETTER L"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO L"
+
+msgid "LATIN CAPITAL LETTER L WITH CEDILLA"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO L S CEDILLOU"
+
+msgid "LATIN CAPITAL LETTER L WITH STROKE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO L S ČRTKOU"
+
+msgid "LATIN CAPITAL LETTER M"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO M"
+
+msgid "LATIN CAPITAL LETTER N"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO N"
+
+msgid "LATIN CAPITAL LETTER N WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO N S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER N WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO N S KARONOM"
+
+msgid "LATIN CAPITAL LETTER N WITH CEDILLA"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO N S CEDILLOU"
+
+msgid "LATIN CAPITAL LETTER N WITH TILDE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO N S TILDOU"
+
+msgid "LATIN CAPITAL LETTER O"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O"
+
+msgid "LATIN CAPITAL LETTER O WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER O WITH BREVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S KRÁTKYM"
+
+msgid "LATIN CAPITAL LETTER O WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER O WITH DIAERESIS"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S DIAERÉZOU"
+
+msgid "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S DVOJITÝM AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER O WITH GRAVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S HROBOM"
+
+msgid "LATIN CAPITAL LETTER O WITH MACRON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S MACRONOM"
+
+msgid "LATIN CAPITAL LETTER O WITH STROKE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S ŤAHOM"
+
+msgid "LATIN CAPITAL LETTER O WITH TILDE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO O S TILDOU"
+
+msgid "LATIN CAPITAL LETTER P"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO P"
+
+msgid "LATIN CAPITAL LETTER Q"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Q"
+
+msgid "LATIN CAPITAL LETTER R"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO R"
+
+msgid "LATIN CAPITAL LETTER R WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO R S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER R WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO R S KARONOM"
+
+msgid "LATIN CAPITAL LETTER S"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO S"
+
+msgid "LATIN CAPITAL LETTER S WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO S S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER S WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO S S KARONOM"
+
+msgid "LATIN CAPITAL LETTER S WITH CEDILLA"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO S S CEDILLOU"
+
+msgid "LATIN CAPITAL LETTER S WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO S S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER T"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO T"
+
+msgid "LATIN CAPITAL LETTER T WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO T S KARONOM"
+
+msgid "LATIN CAPITAL LETTER T WITH CEDILLA"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO T S CEDILLOU"
+
+msgid "LATIN CAPITAL LETTER T WITH STROKE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO T S ČRTKOU"
+
+msgid "LATIN CAPITAL LETTER THORN"
+msgstr "LATINSKÉ VEĽKÉ PÍSMENO TRN"
+
+msgid "LATIN CAPITAL LETTER U"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U"
+
+msgid "LATIN CAPITAL LETTER U WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER U WITH BREVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S KRÁTKYM"
+
+msgid "LATIN CAPITAL LETTER U WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER U WITH DIAERESIS"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S DIAERÉZOU"
+
+msgid "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S DVOJITÝM AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER U WITH GRAVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S HROBOM"
+
+msgid "LATIN CAPITAL LETTER U WITH MACRON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S MACRONOM"
+
+msgid "LATIN CAPITAL LETTER U WITH OGONEK"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S OGONEK"
+
+msgid "LATIN CAPITAL LETTER U WITH TILDE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO U S TILDOU"
+
+msgid "LATIN CAPITAL LETTER V"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO V"
+
+msgid "LATIN CAPITAL LETTER W"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO W"
+
+msgid "LATIN CAPITAL LETTER W WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO W S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER X"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO X"
+
+msgid "LATIN CAPITAL LETTER Y"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Y"
+
+msgid "LATIN CAPITAL LETTER Y WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Y S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Y S CIRKUMFLEXOM"
+
+msgid "LATIN CAPITAL LETTER Y WITH DIAERESIS"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Y S DIAERÉZOU"
+
+msgid "LATIN CAPITAL LETTER Z"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Z"
+
+msgid "LATIN CAPITAL LETTER Z WITH ACUTE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Z S AKÚTOM"
+
+msgid "LATIN CAPITAL LETTER Z WITH CARON"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Z S KARONOM"
+
+msgid "LATIN CAPITAL LETTER Z WITH DOT ABOVE"
+msgstr "VEĽKÉ LATINSKÉ PÍSMENO Z S BODKOU NAD HOROU"
+
+msgid "LATIN CAPITAL LIGATURE OE"
+msgstr "LATINSKÁ VEĽKÁ LIGÁTURA OE"
+
+msgid "Latin Extended-A"
+msgstr "Latin Extended-A"
+
+msgid "LATIN SMALL LETTER A"
+msgstr "LATINSKÉ MALÉ PÍSMENO A"
+
+msgid "LATIN SMALL LETTER A WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO A S AKÚTOM"
+
+msgid "LATIN SMALL LETTER A WITH BREVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO A S KRÁTKYM"
+
+msgid "LATIN SMALL LETTER A WITH CIRCUMFLEX"
+msgstr "LATINSKÉ MALÉ PÍSMENO A S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER A WITH DIAERESIS"
+msgstr "LATINSKÉ MALÉ PÍSMENO A S DIAERÉZOU"
+
+msgid "LATIN SMALL LETTER A WITH GRAVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO A S GRAVE"
+
+msgid "LATIN SMALL LETTER A WITH MACRON"
+msgstr "MALÉ LATINSKÉ PÍSMENO A S MACRONOM"
+
+msgid "LATIN SMALL LETTER A WITH OGONEK"
+msgstr "LATINSKÉ MALÉ PÍSMENO A S OGONEKOM"
+
+msgid "LATIN SMALL LETTER A WITH RING ABOVE"
+msgstr "MALÉ LATINSKÉ PÍSMENO A S KRÚŽKOM NAD HORE"
+
+msgid "LATIN SMALL LETTER A WITH TILDE"
+msgstr "LATINSKÉ MALÉ PÍSMENO A S TILDOU"
+
+msgid "LATIN SMALL LETTER AE"
+msgstr "LATINSKÉ MALÉ PÍSMENO AE"
+
+msgid "LATIN SMALL LETTER B"
+msgstr "LATINSKÉ MALÉ PÍSMENO B"
+
+msgid "LATIN SMALL LETTER C"
+msgstr "LATINSKÉ MALÉ PÍSMENO C"
+
+msgid "LATIN SMALL LETTER C WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO C S AKÚTOM"
+
+msgid "LATIN SMALL LETTER C WITH CARON"
+msgstr "MALÉ LATINSKÉ PÍSMENO C S KARONOM"
+
+msgid "LATIN SMALL LETTER C WITH CEDILLA"
+msgstr "MALÉ LATINSKÉ PÍSMENO C S CEDILLOU"
+
+msgid "LATIN SMALL LETTER C WITH CIRCUMFLEX"
+msgstr "MALÉ LATINSKÉ PÍSMENO C S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER C WITH DOT ABOVE"
+msgstr "MALÉ LATINSKÉ PÍSMENO C S BODKOU NAD HOROU"
+
+msgid "LATIN SMALL LETTER D"
+msgstr "LATINSKÉ MALÉ PÍSMENO D"
+
+msgid "LATIN SMALL LETTER D WITH CARON"
+msgstr "LATINSKÉ MALÉ PÍSMENO D S KARONOM"
+
+msgid "LATIN SMALL LETTER D WITH STROKE"
+msgstr "LATINSKÉ MALÉ PÍSMENO D S ŤAHOM"
+
+msgid "LATIN SMALL LETTER DOTLESS I"
+msgstr "LATINSKÉ MALÉ PÍSMENO BEZ BODKY I"
+
+msgid "LATIN SMALL LETTER E"
+msgstr "LATINSKÉ MALÉ PÍSMENO E"
+
+msgid "LATIN SMALL LETTER E WITH ACUTE"
+msgstr "MALÉ LATINSKÉ PÍSMENO E S AKÚTOM"
+
+msgid "LATIN SMALL LETTER E WITH BREVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO E S KRÁTKYM"
+
+msgid "LATIN SMALL LETTER E WITH CARON"
+msgstr "LATINSKÉ MALÉ PÍSMENO E S KARONOM"
+
+msgid "LATIN SMALL LETTER E WITH CIRCUMFLEX"
+msgstr "LATINSKÉ MALÉ PÍSMENO E S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER E WITH DIAERESIS"
+msgstr "MALÉ LATINSKÉ PÍSMENO E S DIAERÉZOU"
+
+msgid "LATIN SMALL LETTER E WITH DOT ABOVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO E S BODKOU NAD HOROU"
+
+msgid "LATIN SMALL LETTER E WITH GRAVE"
+msgstr "MALÉ LATINSKÉ PÍSMENO E S GRAVE"
+
+msgid "LATIN SMALL LETTER E WITH MACRON"
+msgstr "MALÉ LATINSKÉ PÍSMENO E S MACRONOM"
+
+msgid "LATIN SMALL LETTER E WITH OGONEK"
+msgstr "LATINSKÉ MALÉ PÍSMENO E S OGONEKOM"
+
+msgid "LATIN SMALL LETTER ENG"
+msgstr "LATINSKÉ MALÉ PÍSMENO ANG"
+
+msgid "LATIN SMALL LETTER ETH"
+msgstr "LATINSKÉ MALÉ PÍSMENO ETH"
+
+msgid "LATIN SMALL LETTER F"
+msgstr "LATINSKÉ MALÉ PÍSMENO F"
+
+msgid "LATIN SMALL LETTER G"
+msgstr "LATINSKÉ MALÉ PÍSMENO G"
+
+msgid "LATIN SMALL LETTER G WITH BREVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO G S KRÁTKYM"
+
+msgid "LATIN SMALL LETTER G WITH CEDILLA"
+msgstr "LATINSKÉ MALÉ PÍSMENO G S CEDILLOU"
+
+msgid "LATIN SMALL LETTER G WITH CIRCUMFLEX"
+msgstr "MALÉ LATINSKÉ PÍSMENO G S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER G WITH DOT ABOVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO G S BODKOU NAD HOROU"
+
+msgid "LATIN SMALL LETTER H"
+msgstr "LATINSKÉ MALÉ PÍSMENO H"
+
+msgid "LATIN SMALL LETTER H WITH CIRCUMFLEX"
+msgstr "MALÉ LATINSKÉ PÍSMENO H S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER I"
+msgstr "LATINSKÉ MALÉ PÍSMENO I"
+
+msgid "LATIN SMALL LETTER I WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO I S AKÚTOM"
+
+msgid "LATIN SMALL LETTER I WITH BREVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO I S KRÁTKYM"
+
+msgid "LATIN SMALL LETTER I WITH CIRCUMFLEX"
+msgstr "LATINSKÉ MALÉ PÍSMENO I S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER I WITH DIAERESIS"
+msgstr "LATINSKÉ MALÉ PÍSMENO I S DIAERÉZOU"
+
+msgid "LATIN SMALL LETTER I WITH GRAVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO I S HROBOM"
+
+msgid "LATIN SMALL LETTER I WITH MACRON"
+msgstr "MALÉ LATINSKÉ PÍSMENO I S MACRONOM"
+
+msgid "LATIN SMALL LETTER I WITH OGONEK"
+msgstr "LATINSKÉ MALÉ PÍSMENO I S OGONEKOM"
+
+msgid "LATIN SMALL LETTER I WITH TILDE"
+msgstr "LATINSKÉ MALÉ PÍSMENO I S TILDOU"
+
+msgid "LATIN SMALL LETTER J"
+msgstr "LATINSKÉ MALÉ PÍSMENO J"
+
+msgid "LATIN SMALL LETTER K"
+msgstr "LATINSKÉ MALÉ PÍSMENO K"
+
+msgid "LATIN SMALL LETTER K WITH CEDILLA"
+msgstr "LATINSKÉ MALÉ PÍSMENO K S CEDILLOU"
+
+msgid "LATIN SMALL LETTER L"
+msgstr "LATINSKÉ MALÉ PÍSMENO L"
+
+msgid "LATIN SMALL LETTER L WITH CEDILLA"
+msgstr "LATINSKÉ MALÉ PÍSMENO L S CEDILLOU"
+
+msgid "LATIN SMALL LETTER L WITH STROKE"
+msgstr "LATINSKÉ MALÉ PÍSMENO L S ŤAHOM"
+
+msgid "LATIN SMALL LETTER M"
+msgstr "MALÉ LATINSKÉ PÍSMENO M"
+
+msgid "LATIN SMALL LETTER N"
+msgstr "LATINSKÉ MALÉ PÍSMENO N"
+
+msgid "LATIN SMALL LETTER N WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO N S AKÚTOM"
+
+msgid "LATIN SMALL LETTER N WITH CARON"
+msgstr "MALÉ LATINSKÉ PÍSMENO N S KARONOM"
+
+msgid "LATIN SMALL LETTER N WITH CEDILLA"
+msgstr "LATINSKÉ MALÉ PÍSMENO N S CEDILLOU"
+
+msgid "LATIN SMALL LETTER N WITH TILDE"
+msgstr "MALÉ LATINSKÉ PÍSMENO N S TILDOU"
+
+msgid "LATIN SMALL LETTER O"
+msgstr "LATINSKÉ MALÉ PÍSMENO O"
+
+msgid "LATIN SMALL LETTER O WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S AKÚTOM"
+
+msgid "LATIN SMALL LETTER O WITH BREVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S KRÁTKYM"
+
+msgid "LATIN SMALL LETTER O WITH CIRCUMFLEX"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER O WITH DIAERESIS"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S DIAERÉZOU"
+
+msgid "LATIN SMALL LETTER O WITH DOUBLE ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S DVOJITÝM AKÚTOM"
+
+msgid "LATIN SMALL LETTER O WITH GRAVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S HROBOM"
+
+msgid "LATIN SMALL LETTER O WITH MACRON"
+msgstr "MALÉ LATINSKÉ PÍSMENO O S MACRONOM"
+
+msgid "LATIN SMALL LETTER O WITH STROKE"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S ŤAHOM"
+
+msgid "LATIN SMALL LETTER O WITH TILDE"
+msgstr "LATINSKÉ MALÉ PÍSMENO O S TILDOU"
+
+msgid "LATIN SMALL LETTER P"
+msgstr "LATINSKÉ MALÉ PÍSMENO P"
+
+msgid "LATIN SMALL LETTER Q"
+msgstr "LATINSKÉ MALÉ PÍSMENO Q"
+
+msgid "LATIN SMALL LETTER R"
+msgstr "LATINSKÉ MALÉ PÍSMENO R"
+
+msgid "LATIN SMALL LETTER R WITH ACUTE"
+msgstr "MALÉ LATINSKÉ PÍSMENO R S AKÚTOM"
+
+msgid "LATIN SMALL LETTER R WITH CARON"
+msgstr "MALÉ LATINSKÉ PÍSMENO R S KARONOM"
+
+msgid "LATIN SMALL LETTER S"
+msgstr "LATINSKÉ MALÉ PÍSMENO S"
+
+msgid "LATIN SMALL LETTER S WITH ACUTE"
+msgstr "MALÉ LATINSKÉ PÍSMENO S S AKÚTOM"
+
+msgid "LATIN SMALL LETTER S WITH CARON"
+msgstr "MALÉ LATINSKÉ PÍSMENO S S CARONOM"
+
+msgid "LATIN SMALL LETTER S WITH CEDILLA"
+msgstr "MALÉ LATINSKÉ PÍSMENO S S CEDILLOU"
+
+msgid "LATIN SMALL LETTER S WITH CIRCUMFLEX"
+msgstr "MALÉ LATINSKÉ PÍSMENO S S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER SHARP S"
+msgstr "LATINSKÉ MALÉ PÍSMENO SHARP S"
+
+msgid "LATIN SMALL LETTER T"
+msgstr "LATINSKÉ MALÉ PÍSMENO T"
+
+msgid "LATIN SMALL LETTER T WITH CARON"
+msgstr "MALÉ LATINSKÉ PÍSMENO T S KARONOM"
+
+msgid "LATIN SMALL LETTER T WITH CEDILLA"
+msgstr "LATINSKÉ MALÉ PÍSMENO T S CEDILLOU"
+
+msgid "LATIN SMALL LETTER T WITH STROKE"
+msgstr "LATINSKÉ MALÉ PÍSMENO T S ŤAHOM"
+
+msgid "LATIN SMALL LETTER THORN"
+msgstr "LATINSKÝ MALÝ TŔŇ"
+
+msgid "LATIN SMALL LETTER U"
+msgstr "LATINSKÉ MALÉ PÍSMENO U"
+
+msgid "LATIN SMALL LETTER U WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S AKÚTOM"
+
+msgid "LATIN SMALL LETTER U WITH BREVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S KRÁTKYM"
+
+msgid "LATIN SMALL LETTER U WITH CIRCUMFLEX"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER U WITH DIAERESIS"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S DIAERÉZOU"
+
+msgid "LATIN SMALL LETTER U WITH DOUBLE ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S DVOJITÝM AKÚTOM"
+
+msgid "LATIN SMALL LETTER U WITH GRAVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S HROBOM"
+
+msgid "LATIN SMALL LETTER U WITH MACRON"
+msgstr "MALÉ LATINSKÉ PÍSMENO U S MACRONOM"
+
+msgid "LATIN SMALL LETTER U WITH OGONEK"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S OGONEKOM"
+
+msgid "LATIN SMALL LETTER U WITH TILDE"
+msgstr "LATINSKÉ MALÉ PÍSMENO U S TILDOU"
+
+msgid "LATIN SMALL LETTER V"
+msgstr "LATINSKÉ MALÉ PÍSMENO V"
+
+msgid "LATIN SMALL LETTER W"
+msgstr "MALÉ LATINSKÉ PÍSMENO W"
+
+msgid "LATIN SMALL LETTER W WITH CIRCUMFLEX"
+msgstr "LATINSKÉ MALÉ PÍSMENO W S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER X"
+msgstr "MALÉ LATINSKÉ PÍSMENO X"
+
+msgid "LATIN SMALL LETTER Y"
+msgstr "LATINSKÉ MALÉ PÍSMENO Y"
+
+msgid "LATIN SMALL LETTER Y WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO Y S AKÚTOM"
+
+msgid "LATIN SMALL LETTER Y WITH CIRCUMFLEX"
+msgstr "MALÉ LATINSKÉ PÍSMENO Y S CIRKUMFLEXOM"
+
+msgid "LATIN SMALL LETTER Y WITH DIAERESIS"
+msgstr "LATINSKÉ MALÉ PÍSMENO Y S DIAERÉZOU"
+
+msgid "LATIN SMALL LETTER Z"
+msgstr "LATINSKÉ MALÉ PÍSMENO Z"
+
+msgid "LATIN SMALL LETTER Z WITH ACUTE"
+msgstr "LATINSKÉ MALÉ PÍSMENO Z S AKÚTOM"
+
+msgid "LATIN SMALL LETTER Z WITH CARON"
+msgstr "LATINSKÉ MALÉ PÍSMENO Z S KARONOM"
+
+msgid "LATIN SMALL LETTER Z WITH DOT ABOVE"
+msgstr "LATINSKÉ MALÉ PÍSMENO Z S BODKOU NAD HOROU"
+
+msgid "LATIN SMALL LIGATURE OE"
+msgstr "LATINSKÁ MALÁ LIGÁTURA OE"
+
+msgid "Latin-1 Supplement"
+msgstr "Dodatok Latin-1"
+
+msgid "Latvian"
+msgstr "Lotyština"
+
+msgid "Latvian (Latvia)"
+msgstr "Lotyština (Lotyšsko)"
+
+msgid "Leaving the test window is not allowed"
+msgstr "Opustenie testovacieho okna nie je povolené"
+
+msgid "LEFT CURLY BRACKET"
+msgstr "ĽAVÁ ZVITÁ ZÁTVORKA"
+
+msgid "LEFT DOUBLE QUOTATION MARK"
+msgstr "ĽAVÉ DVOJITÉ ÚVODZOVKY"
+
+msgid "LEFT PARENTHESIS"
+msgstr "ĽAVÁ ZÁTVARKA"
+
+msgid "LEFT RIGHT DOUBLE ARROW"
+msgstr "DVOJITÁ ŠÍPKA VĽAVO DOPRAVA"
+
+msgid "LEFT SINGLE QUOTATION MARK"
+msgstr "ĽAVÉ JEDNODUCHÉ ÚVODZOVKY"
+
+msgid "LEFT SQUARE BRACKET"
+msgstr "ĽAVÁ HRANATÁ ZÁTVORKA"
+
+msgid "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr "DVOJITÉ ÚVODZOVKY SMERUJÚCE DOĽAVA"
+
+msgid "LESS-THAN SIGN"
+msgstr "ZNAMENIE MENEJ AKO"
+
+msgid "Letterlike Symbols"
+msgstr "Symboly podobné písmenám"
+
+msgid "Line"
+msgstr "Čiara"
+
+msgid "Line Reader"
+msgstr "Čítačka riadkov"
+
+msgid "List available options."
+msgstr "Zoznam dostupných možností."
+
+msgid "Lithuanian"
+msgstr "Litovčina"
+
+msgid "Lithuanian (Lithuania)"
+msgstr "litovčina (Litva)"
+
+msgid "Look at the formula."
+msgstr "Pozrite sa na vzorec."
+
+msgid "LOW LINE"
+msgstr "NÍZKA ČIARA"
+
+msgid "M4A audio"
+msgstr "Zvuk M4A"
+
+msgid "Macedonian"
+msgstr "Macedónčina"
+
+msgid "Macedonian (North Macedonia)"
+msgstr "Macedónčina (Severné Macedónsko)"
+
+msgid "MACRON"
+msgstr "MACRON"
+
+msgid "Malay"
+msgstr "Malajčina"
+
+msgid "Malay (Malaysia)"
+msgstr "Malajčina (Malajzia)"
+
+msgid "Malayalam"
+msgstr "Malajálamčina"
+
+msgid "Malayalam (India)"
+msgstr "Malajálamčina (India)"
+
+msgid "Maltese"
+msgstr "Maltčina"
+
+msgid "Marathi"
+msgstr "Maráthčina"
+
+msgid "Marathi (India)"
+msgstr "Maráthčina (India)"
+
+msgid "MASCULINE ORDINAL INDICATOR"
+msgstr "MUŽSKÝ ORDINÁLNY INDIKÁTOR"
+
+msgid "Mathematical Operators"
+msgstr "Matematické operátory"
+
+msgid "Maximum choices already reached."
+msgstr "Maximálny počet možností je už dosiahnutý."
+
+msgid "Medium brush"
+msgstr "Stredný štetec"
+
+msgid "MICRO SIGN"
+msgstr "MIKRO ZNAČKA"
+
+msgid "Microsoft Excel"
+msgstr "Microsoft Excel"
+
+msgid "Microsoft Excel binary format"
+msgstr "Binárny formát programu Microsoft Excel"
+
+msgid "Microsoft Office Document Imaging"
+msgstr "Zobrazovanie dokumentov balíka Microsoft Office"
+
+msgid "Microsoft Powerpoint"
+msgstr "Microsoft PowerPoint"
+
+msgid "Microsoft Powerpoint slideshow"
+msgstr "Prezentácia v programe Microsoft PowerPoint"
+
+msgid "Microsoft Project file"
+msgstr "Súbor programu Microsoft Project"
+
+msgid "Microsoft Visio file"
+msgstr "Súbor programu Microsoft Visio"
+
+msgid "Microsoft Word"
+msgstr "Microsoft Word"
+
+msgid "Microsoft Word template"
+msgstr "Šablóna pre Microsoft Word"
+
+msgid "Microsoft Works file"
+msgstr "Súbor Microsoft Works"
+
+msgid "Microsoft XPS file"
+msgstr "Súbor Microsoft XPS"
+
+msgid "MIDDLE DOT"
+msgstr "STREDNÁ BODKA"
+
+msgid "MIME encapsulation of aggregate HTML documents"
+msgstr "MIME zapuzdrenie agregovaných HTML dokumentov"
+
+msgid "Mind mapping software application (free mind open source)"
+msgstr "Softvérová aplikácia na mapovanie mysle (bezplatná open source aplikácia)"
+
+msgid "Miscellaneous Symbols"
+msgstr "Rôzne symboly"
+
+msgid "Mongolian"
+msgstr "Mongolčina"
+
+msgid "Move away"
+msgstr "Odísť"
+
+msgid "MP4 video"
+msgstr "MP4 video"
+
+msgid "MPEG audio"
+msgstr "MPEG zvuk"
+
+msgid "MPEG video"
+msgstr "MPEG video"
+
+msgid "MPEG-4 audio file"
+msgstr "Zvukový súbor MPEG-4"
+
+msgid "MULTIPLICATION SIGN"
+msgstr "ZNAMENO NÁSOBENIA"
+
+msgid "Nepali"
+msgstr "Nepálčina"
+
+msgid "Nepali (Nepal)"
+msgstr "Nepálčina (Nepál)"
+
+msgid "No association."
+msgstr "Žiadna asociácia."
+
+msgid "Norwegian Bokmål"
+msgstr "Nórsky bokmål"
+
+msgid "Norwegian Bokmål (Norway)"
+msgstr "Nórsky bokmål (Nórsko)"
+
+msgid "Norwegian Nynorsk"
+msgstr "Nórsky nynorsk"
+
+msgid "Norwegian Nynorsk (Norway)"
+msgstr "Nórsky nynorsk (Nórsko)"
+
+msgid "Not completed."
+msgstr "Nedokončené."
+
+msgid "Not seen."
+msgstr "Nevidno."
+
+msgid "NOT SIGN"
+msgstr "NEPODPISOVAŤ"
+
+msgid "NUMBER SIGN"
+msgstr "ČÍSELNÝ ZNAK"
+
+msgid "Ogg Vorbis audio"
+msgstr "Zvuk Ogg Vorbis"
+
+msgid "Ogg Vorbis video"
+msgstr "Ogg Vorbis video"
+
+msgid "Ok"
+msgstr "Dobre"
+
+msgid "OK"
+msgstr "V poriadku"
+
+msgid "Open accessibility panel"
+msgstr "Otvoriť panel prístupnosti"
+
+msgid "OpenDocument Database"
+msgstr "Databáza OpenDocument"
+
+msgid "OpenDocument Presentation"
+msgstr "Prezentácia OpenDocument"
+
+msgid "OpenDocument spreadsheet document"
+msgstr "tabuľkový dokument OpenDocument"
+
+msgid "OpenDocument text document"
+msgstr "Textový dokument OpenDocument"
+
+msgid "OpenDocument Text Template"
+msgstr "Šablóna textu OpenDocument"
+
+msgid "option %d of %d"
+msgstr "možnosť %d z %d"
+
+msgid "option %d of %d."
+msgstr "možnosť %d z %d."
+
+msgid "option %s"
+msgstr "možnosť %s"
+
+msgid "Ordered hotspot %d has been unordered."
+msgstr "Zoradený hotspot %d bol zrušený."
+
+msgid "Ordered hotspot %d."
+msgstr "Objednaný hotspot %d."
+
+msgid "Oriya"
+msgstr "Oriya"
+
+msgid "Oval"
+msgstr "Oválny"
+
+msgid "Overview"
+msgstr "Prehľad"
+
+msgid "Part"
+msgstr "Časť"
+
+msgid "Partial."
+msgstr "Čiastočné."
+
+msgid "Pascal file"
+msgstr "Súbor v Pascale"
+
+msgid "Pashto (Afghanistan)"
+msgstr "Paštčina (Afganistan)"
+
+msgid "PDF file"
+msgstr "PDF súbor"
+
+msgid "PERCENT SIGN"
+msgstr "ZNAK PERCENTA"
+
+msgid "Persian"
+msgstr "Perzština"
+
+msgid "PILCROW SIGN"
+msgstr "Značka PILCROW"
+
+msgid "Plain text"
+msgstr "Obyčajný text"
+
+msgid "Please confirm you want to leave the test."
+msgstr "Potvrďte, prosím, že chcete opustiť test."
+
+msgid "Please launch your test again or contact your administrator."
+msgstr "Spustite test znova alebo kontaktujte svojho administrátora."
+
+msgid "Please provide a valid answer."
+msgstr "Prosím, uveďte platnú odpoveď."
+
+msgid "Please try again."
+msgstr "Skúste to znova."
+
+msgid "Please wait while booklet export is in progress"
+msgstr "Počkajte, prosím, kým prebieha export brožúry"
+
+msgid "PLUS SIGN"
+msgstr "ZNAMENIE PLUS"
+
+msgid "PNG image"
+msgstr "Obrázok PNG"
+
+msgid "Polish"
+msgstr "poľština"
+
+msgid "Polish (Poland)"
+msgstr "poľština (Poľsko)"
+
+msgid "Portuguese"
+msgstr "Portugalčina"
+
+msgid "Portuguese (Brazil)"
+msgstr "Portugalčina (Brazília)"
+
+msgid "Portuguese (Portugal)"
+msgstr "Portugalčina (Portugalsko)"
+
+msgid "Position %d."
+msgstr "Pozícia %d."
+
+msgid "POUND SIGN"
+msgstr "ZNAK LIBRY"
+
+msgid "press enter or space to deselect"
+msgstr "stlačte Enter alebo medzerník pre zrušenie výberu"
+
+msgid "Press enter or space to grab and browse the answer area."
+msgstr "Stlačením klávesu Enter alebo medzerníka si môžete vybrať a prehliadať oblasť s odpoveďami."
+
+msgid "Press enter or space to grab."
+msgstr "Stlačte Enter alebo medzerník pre uchopenie."
+
+msgid "Press enter or space to grab. To move to next available answer, use the arrow keys."
+msgstr "Stlačte kláves Enter alebo medzerník pre uchopenie. Ak chcete prejsť na ďalšiu dostupnú odpoveď, použite klávesy so šípkami."
+
+msgid "Press enter or space to order to position %d."
+msgstr "Stlačením klávesu Enter alebo medzerníka sa presuniete na pozíciu %d."
+
+msgid "Press enter or space to place down."
+msgstr "Stlačte Enter alebo medzerník pre umiestnenie."
+
+msgid "press enter or space to select"
+msgstr "stlačte Enter alebo medzerník pre výber"
+
+msgid "Press enter or space to unorder."
+msgstr "Stlačením klávesu Enter alebo medzerníka zrušíte poradie."
+
+msgid "Press escape to cancel."
+msgstr "Stlačením klávesu Escape zrušíte."
+
+msgid "Print"
+msgstr "Tlačiť"
+
+msgid "Punjabi"
+msgstr "Pandžábčina"
+
+msgid "Question %d"
+msgstr "Otázka %d"
+
+msgid "Question %d."
+msgstr "Otázka %d."
+
+msgid "QUESTION MARK"
+msgstr "OTÁZNIK"
+
+msgid "Quicktime video"
+msgstr "Quicktime video"
+
+msgid "QUOTATION MARK"
+msgstr "ÚVODZOVKY"
+
+msgid "RAR archive"
+msgstr "RAR archív"
+
+msgid "Read Aloud"
+msgstr "Čítať nahlas"
+
+msgid "Read aloud not available"
+msgstr "Čítanie nahlas nie je k dispozícii"
+
+msgid "Read aloud tool. To close, press enter or space"
+msgstr "Nástroj na čítanie nahlas. Ak ho chcete zatvoriť, stlačte kláves Enter alebo medzerník."
+
+msgid "Read aloud tool. To open, press enter or space"
+msgstr "Nástroj na čítanie nahlas. Ak ho chcete otvoriť, stlačte kláves Enter alebo medzerník."
+
+msgid "RealMedia file"
+msgstr "Súbor RealMedia"
+
+msgid "Rectangle"
+msgstr "Obdĺžnik"
+
+msgid "REGISTERED SIGN"
+msgstr "REGISTROVANÁ ZNAČKA"
+
+msgid "Restart now"
+msgstr "Reštartujte teraz"
+
+msgid "Return %s to the available options"
+msgstr "Vrátiť %s k dostupným možnostiam"
+
+msgid "Return %s to the available options."
+msgstr "Vráťte sa k dostupným možnostiam pomocou %s ."
+
+msgid "Review my answers"
+msgstr "Skontrolujte moje odpovede"
+
+msgid "Rich Text Format file"
+msgstr "Súbor vo formáte RTF"
+
+msgid "RIGHT CURLY BRACKET"
+msgstr "PRAVÁ ZVITÁ ZÁTVORKA"
+
+msgid "RIGHT DOUBLE QUOTATION MARK"
+msgstr "PRAVÉ DVOJITÉ ÚVODZOVKY"
+
+msgid "RIGHT PARENTHESIS"
+msgstr "PRAVÁ ZÁTVARKA"
+
+msgid "RIGHT SINGLE QUOTATION MARK"
+msgstr "PRAVÉ JEDNODUCHÉ ÚVODZOVKY"
+
+msgid "RIGHT SQUARE BRACKET"
+msgstr "PRAVÁ HRANOVÁ ZÁTVORKA"
+
+msgid "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr "DVOJITÉ ÚVODZOVKY SMERUJÚCE DOPRAVA"
+
+msgid "RIGHTWARDS ARROW"
+msgstr "ŠÍPKA DOPRAVA"
+
+msgid "RIGHTWARDS DOUBLE ARROW"
+msgstr "DVOJITÁ ŠÍPKA DOPRAVA"
+
+msgid "Romanian"
+msgstr "Rumunčina"
+
+msgid "Romanian (Romania)"
+msgstr "rumunčina (Rumunsko)"
+
+msgid "Russian"
+msgstr "Ruština"
+
+msgid "Russian (Russia)"
+msgstr "Ruština (Rusko)"
+
+msgid "Saving failed"
+msgstr "Uloženie zlyhalo"
+
+msgid "Scratchpad"
+msgstr "Zápisník"
+
+msgid "SECTION SIGN"
+msgstr "SEKCIOVÁ ZNAČKA"
+
+msgid "Seen."
+msgstr "Videné."
+
+msgid "Select"
+msgstr "Vyberte"
+
+msgid "selected toggle button"
+msgstr "vybrané prepínacie tlačidlo"
+
+msgid "SEMICOLON"
+msgstr "BODKOČIARKA"
+
+msgid "Serbian"
+msgstr "Srbčina"
+
+msgid "Serbian (Serbia)"
+msgstr "Srbčina (Srbsko)"
+
+msgid "Settings"
+msgstr "Nastavenia"
+
+msgid "Sibelius music notation"
+msgstr "Sibeliusova hudobná notácia"
+
+msgid "SINGLE HIGH-REVERSED-9 QUOTATION MARK"
+msgstr "JEDNODUCHÉ VYSOKÉ ÚVODZOVKY S OBRÁTENOU 9"
+
+msgid "SINGLE LOW-9 QUOTATION MARK"
+msgstr "JEDNODUCHÉ ÚVODZOVKY S NÍZKYMI 9"
+
+msgid "Sinhala"
+msgstr "Sinhálčina"
+
+msgid "Sinhala (Sri Lanka)"
+msgstr "Sinhálčina (Srí Lanka)"
+
+msgid "Skip the question"
+msgstr "Preskočiť otázku"
+
+msgid "Slovak"
+msgstr "Slovák"
+
+msgid "Slovak (Slovakia)"
+msgstr "slovenčina (Slovensko)"
+
+msgid "Slovenian"
+msgstr "slovinčina"
+
+msgid "Slovenian (Slovenia)"
+msgstr "slovinčina (Slovinsko)"
+
+msgid "Small brush"
+msgstr "Malý štetec"
+
+msgid "SOLIDUS"
+msgstr "SOLIDUS"
+
+msgid "Somali (Somalia)"
+msgstr "Somálčina (Somálsko)"
+
+msgid "Sorani (Iraq)"
+msgstr "Sorani (Irak)"
+
+msgid "Sorry, this item cannot be previewed. Please contact your administrator."
+msgstr "Prepáčte, túto položku nie je možné zobraziť v ukážke. Kontaktujte svojho administrátora."
+
+msgid "Sorry, this test cannot be previewed. Please contact your administrator."
+msgstr "Prepáčte, tento test nie je možné zobraziť v ukážke. Kontaktujte, prosím, svojho administrátora."
+
+msgid "Spanish"
+msgstr "španielčina"
+
+msgid "Spanish (Argentina)"
+msgstr "Španielčina (Argentína)"
+
+msgid "Spanish (Mexico)"
+msgstr "Španielčina (Mexiko)"
+
+msgid "Spanish (Spain)"
+msgstr "Španielčina (Španielsko)"
+
+msgid "Stay"
+msgstr "Zostaňte"
+
+msgid "Storing digital video data on a computer game"
+msgstr "Ukladanie digitálnych video dát v počítačovej hre"
+
+msgid "Submit and proceed"
+msgstr "Odoslať a pokračovať"
+
+msgid "Submit the Test"
+msgstr "Odošlite test"
+
+msgid "Submit this part"
+msgstr "Odošlite túto časť"
+
+msgid "SUPERSCRIPT ONE"
+msgstr "HORNÝ INDEX JEDNA"
+
+msgid "SUPERSCRIPT THREE"
+msgstr "HORNÝ INDEX TRI"
+
+msgid "SUPERSCRIPT TWO"
+msgstr "HORNÝ INDEX DVA"
+
+msgid "SVG image"
+msgstr "Obrázok SVG"
+
+msgid "Swahili"
+msgstr "Svahilčina"
+
+msgid "Swahili (Kenya)"
+msgstr "Svahilčina (Keňa)"
+
+msgid "Swedish"
+msgstr "Švédsky"
+
+msgid "Swedish (Sweden)"
+msgstr "Švédčina (Švédsko)"
+
+msgid "Tagalog (Philippines)"
+msgstr "Tagalčina (Filipíny)"
+
+msgid "Tagged image file"
+msgstr "Označený obrázkový súbor"
+
+msgid "Tamil"
+msgstr "Tamilčina"
+
+msgid "Tamil (India)"
+msgstr "Tamilčina (India)"
+
+#, tao-public
+msgid "taoTestPreviewUILoader"
+msgstr "taoTestPreviewUILoader"
+
+msgid "Telugu"
+msgstr "Telugčina"
+
+msgid "Telugu (India)"
+msgstr "Telugčina (India)"
+
+#, tao-public
+msgid "Template"
+msgstr "Šablóna"
+
+msgid "Test Configuration"
+msgstr "Testovacia konfigurácia"
+
+msgid "Test Navigation"
+msgstr "Testovacia navigácia"
+
+msgid "Test paused"
+msgstr "Test pozastavený"
+
+msgid "Test terminated"
+msgstr "Test ukončený"
+
+msgid "TeX file"
+msgstr "TeX súbor"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text document file format (Staroffice)"
+msgstr "Formát súboru textového dokumentu (Staroffice)"
+
+msgid "Thai"
+msgstr "Thajčina"
+
+msgid "Thai (Thailand)"
+msgstr "Thajčina (Thajsko)"
+
+msgid "The administrator reset your test, you need to start again."
+msgstr "Administrátor resetoval váš test, musíte začať odznova."
+
+msgid "The association between %s and %s has been deleted."
+msgstr "Prepojenie medzi %s a %s bolo odstránené."
+
+msgid "the overview of all %d questions"
+msgstr "prehľad všetkých otázok %d"
+
+msgid "The server has sent an empty response"
+msgstr "Server odoslal prázdnu odpoveď"
+
+msgid "The time limit for the test has been reached."
+msgstr "Časový limit pre test bol dosiahnutý."
+
+msgid "The time limit for this item has been reached."
+msgstr "Časový limit pre túto položku bol dosiahnutý."
+
+msgid "The time limit for this part has been reached."
+msgstr "Časový limit pre túto časť bol dosiahnutý."
+
+msgid "The time limit for this section has been reached."
+msgstr "Časový limit pre túto sekciu bol dosiahnutý."
+
+msgid "There is no item %s in the testMap!"
+msgstr "V testovacej mape (testMap) nie je žiadna položka %s !"
+
+msgid "This test needs to be taken in full screen mode"
+msgstr "Tento test je potrebné absolvovať v režime celej obrazovky"
+
+msgid "Tigrinya (Eritrea)"
+msgstr "Tigriňa (Eritrea)"
+
+msgid "TILDE"
+msgstr "VLNKA"
+
+msgid "Time has run out for this question"
+msgstr "Čas na túto otázku vypršal"
+
+msgid "Time has run out for this question's section"
+msgstr "Čas na túto časť otázky vypršal"
+
+msgid "Timed out."
+msgstr "Časový limit vypršal."
+
+msgid "To browse other groups use the arrow keys."
+msgstr "Na prehliadanie ďalších skupín použite klávesy so šípkami."
+
+msgid "To move to next available answer, use the arrow keys."
+msgstr "Ak chcete prejsť na ďalšiu dostupnú odpoveď, použite klávesy so šípkami."
+
+msgid "To move to next available hotspot, use the arrow keys."
+msgstr "Ak chcete prejsť na ďalší dostupný hotspot, použite klávesy so šípkami."
+
+msgid "to move to next available option, use the arrow keys"
+msgstr "Ak chcete prejsť na ďalšiu dostupnú možnosť, použite klávesy so šípkami"
+
+msgid "To move to next available option, use the arrow keys."
+msgstr "Ak chcete prejsť na ďalšiu dostupnú možnosť, použite klávesy so šípkami."
+
+msgid "Toggle button."
+msgstr "Prepínacie tlačidlo."
+
+msgid "Toolbox & Configuration"
+msgstr "Nástroje a konfigurácia"
+
+msgid "TRADE MARK SIGN"
+msgstr "OCHRANNÁ ZNÁMKA"
+
+msgid "Turkish"
+msgstr "Turecký"
+
+msgid "Turkish (Turkey)"
+msgstr "turečtina (Turecko)"
+
+msgid "Ukrainian"
+msgstr "Ukrajinčina"
+
+msgid "Ukrainian (Ukraine)"
+msgstr "Ukrajinčina (Ukrajina)"
+
+msgid "unanswered"
+msgstr "nezodpovedaný"
+
+msgid "UNIX Compressed Archive File"
+msgstr "Komprimovaný archívny súbor UNIX"
+
+msgid "Unordered hotspot %d."
+msgstr "Neusporiadaný hotspot %d."
+
+msgid "unselected toggle button"
+msgstr "nevybrané prepínacie tlačidlo"
+
+msgid "Uploaded image"
+msgstr "Nahraný obrázok"
+
+msgid "Urdu"
+msgstr "Urdčina"
+
+msgid "Urdu (India)"
+msgstr "Urdčina (India)"
+
+msgid "Urdu (Pakistan)"
+msgstr "Urdčina (Pakistan)"
+
+msgid "Uyghur (China)"
+msgstr "Ujgurčina (Čína)"
+
+msgid "Uzbek"
+msgstr "Uzbečtina"
+
+msgid "VERTICAL LINE"
+msgstr "ZVISLÁ ČIARA"
+
+msgid "Vietnamese"
+msgstr "Vietnamčina"
+
+msgid "Vietnamese (Vietnam)"
+msgstr "Vietnamčina (Vietnam)"
+
+msgid "VULGAR FRACTION ONE HALF"
+msgstr "VULGÁRNY ZLOMOK JEDNA POLOVICA"
+
+msgid "VULGAR FRACTION ONE QUARTER"
+msgstr "VULGÁRNY ZLOMOK JEDNA ŠTVRŤ"
+
+msgid "VULGAR FRACTION THREE QUARTERS"
+msgstr "VULGÁRNY ZLOMOK TRI ŠTVRTINY"
+
+msgid "WAV audio"
+msgstr "Zvuk vo formáte WAV"
+
+msgid "WebM audio"
+msgstr "Zvuk WebM"
+
+msgid "WebM video"
+msgstr "Video WebM"
+
+msgid "Welsh"
+msgstr "Waleština"
+
+msgid "Welsh (United Kingdom)"
+msgstr "Waleština (Spojené kráľovstvo)"
+
+msgid "White On Black"
+msgstr "Biela na čiernom"
+
+msgid "White On Blue"
+msgstr "Biela na modrej"
+
+msgid "Windows help file"
+msgstr "Súbor pomocníka systému Windows"
+
+msgid "Windows Media audio"
+msgstr "Zvuk vo Windows Media"
+
+msgid "Windows Media file (metafile)"
+msgstr "Súbor Windows Media (metasúbor)"
+
+msgid "Windows Media video"
+msgstr "Video vo Windows Media"
+
+msgid "Write Document"
+msgstr "Napísať dokument"
+
+msgid "XML file"
+msgstr "XML súbor"
+
+msgid "Yellow On Black"
+msgstr "Žltá na čiernej"
+
+msgid "Yellow On Blue"
+msgstr "Žltá na modrej"
+
+msgid "YEN SIGN"
+msgstr "ZNAMENIE JENU"
+
+msgid "You can place up to %d answers"
+msgstr "Môžete umiestniť maximálne %d odpovedí"
+
+msgid "You can select up to %d choices"
+msgstr "Môžete vybrať maximálne %d možností"
+
+msgid "You have %d attempts left for this question"
+msgstr "Na túto otázku máte ešte %d pokusov"
+
+msgid "You have %s left to finish the test"
+msgstr "Na dokončenie testu vám zostáva %s"
+
+msgid "You have changed your answer since your last attempt."
+msgstr "Od tvojho posledného pokusu si zmenil/a svoju odpoveď."
+
+msgid "You have not made any attempt yet with your answer."
+msgstr "Zatiaľ si sa o nič nepokúsil so svojou odpoveďou."
+
+msgid "You have reached the end of the test. Are you sure you want to submit the test for scoring?"
+msgstr "Dosiahli ste koniec testu. Naozaj chcete odoslať test na vyhodnotenie?"
+
+msgid "You must make a maximum of %d associations"
+msgstr "Musíte vytvoriť maximálne %d asociácií"
+
+msgid "You must make a maximum of 1 association"
+msgstr "Môžete vytvoriť maximálne 1 asociáciu"
+
+msgid "You must make at least %d associations"
+msgstr "Musíte vytvoriť aspoň %d asociácií"
+
+msgid "You must make at least 1 association"
+msgstr "Musíte vytvoriť aspoň 1 asociáciu"
+
+msgid "You must make at least 1 association and a maximum of %d"
+msgstr "Musíte vytvoriť aspoň 1 asociáciu a maximálne %d"
+
+msgid "You must make exactly %d associations"
+msgstr "Musíte vytvoriť presne %d asociácií"
+
+msgid "You must make exactly 1 association"
+msgstr "Musíte vytvoriť presne 1 asociáciu"
+
+msgid "You must pick a maximum of %d choices"
+msgstr "Musíte vybrať maximálne %d možností"
+
+msgid "You must pick a maximum of 1 choice"
+msgstr "Musíte vybrať maximálne 1 možnosť"
+
+msgid "You must pick at least %d choices"
+msgstr "Musíte vybrať aspoň %d možností"
+
+msgid "You must pick at least %d choices and a maximum of %d"
+msgstr "Musíte vybrať aspoň %d možností a maximálne %d"
+
+msgid "You must pick at least 1 choice"
+msgstr "Musíte vybrať aspoň 1 možnosť"
+
+msgid "You must pick at least 1 choice and a maximum of %d"
+msgstr "Musíte vybrať aspoň 1 možnosť a maximálne %d"
+
+msgid "You must pick exactly %d choices"
+msgstr "Musíte vybrať presne %d možností"
+
+msgid "You must pick exactly 1 choice"
+msgstr "Musíte vybrať presne 1 možnosť"
+
+msgid "You need to place %d answers"
+msgstr "Musíte umiestniť %d odpovedí"
+
+msgid "You need to place at least %d answers"
+msgstr "Musíte umiestniť aspoň %d odpovedí"
+
+msgid "You need to place from %d to %d answers"
+msgstr "Musíte umiestniť odpovede od %d do %d"
+
+msgid "You need to restart the test"
+msgstr "Musíte reštartovať test"
+
+msgid "You need to select %d choices"
+msgstr "Musíte vybrať %d možností"
+
+msgid "You need to select at least %d choices"
+msgstr "Musíte vybrať aspoň %d možností"
+
+msgid "You need to select from %d to %d choices"
+msgstr "Musíte si vybrať z možností %d až %d"
+
+msgid "You will be able to navigate away once you answer the question."
+msgstr "Po zodpovedaní otázky budete môcť odísť."
+
+msgid "You won't be able to go back to review or change your answers after submission."
+msgstr "Po odoslaní sa už nebudete môcť vrátiť k svojim odpovediam, aby ste ich skontrolovali alebo zmenili."
+
+msgid "Your answer is not valid."
+msgstr "Vaša odpoveď nie je platná."
+
+msgid "Your answer or parts of it are not valid."
+msgstr "Vaša odpoveď alebo jej časti nie sú platné."
+
+msgid "Your test and its timer have been paused by proctor."
+msgstr "Váš test a jeho časovač boli pozastavené kontrolórom."
+
+msgid "Your test has been paused by the proctor."
+msgstr "Váš test bol pozastavený dozorcom."
+
+msgid "Your test has been terminated by the proctor and your answers have been submitted."
+msgstr "Váš test bol ukončený dozorcom a vaše odpovede boli odoslané."
+
+msgid "ZIP archive"
+msgstr "ZIP archív"
+
+msgid "Zulu"
+msgstr "Zulu"
+
+msgid "Zulu (South Africa)"
+msgstr "Zulu (Južná Afrika)"
+

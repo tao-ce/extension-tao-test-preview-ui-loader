@@ -1,0 +1,2365 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: tao-open-source\n"
+"PO-Revision-Date: 2026-02-10 02:29\n"
+"Last-Translator: TAO Translation Team <translation@tao.lu>\n"
+"MIME-Version: 1.0\n"
+"Language: ja\n"
+"sourceLanguage: en-US\n"
+"targetLanguage: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../../\n"
+"X-Poedit-KeywordsList: __\n"
+"X-Poedit-SearchPath-0: .\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: tao-open-source\n"
+"X-Crowdin-Project-ID: 590867\n"
+"X-Crowdin-Language: ja\n"
+"X-Crowdin-File: /[oat-sa.extension-tao-test-preview-ui-loader] develop/locales/en-US/messages.po\n"
+"X-Crowdin-File-ID: 1263\n"
+"Language-Team: Japanese\n"
+
+msgid "%d days"
+msgstr "%d日"
+
+msgid "%d hours"
+msgstr "%d 時間"
+
+msgid "%d minutes"
+msgstr "%d 分"
+
+msgid "%d second"
+msgstr "%d 秒"
+
+msgid "%d seconds"
+msgstr "%d 秒"
+
+msgid "%dd"
+msgstr "%d日"
+
+msgid "%dh"
+msgstr "%dh"
+
+msgid "%dmin"
+msgstr "%d分"
+
+msgid "%ds"
+msgstr "%ds"
+
+msgid "%s gap %d, filled with %s"
+msgstr ""
+
+msgid "%s gap %d. Empty"
+msgstr ""
+
+msgid "%s gap %d. Partially filled"
+msgstr ""
+
+msgid "%s has been placed in %s (group %d)."
+msgstr "%s は %s (グループ %d )に配置されました。"
+
+msgid "%s has been removed from %s."
+msgstr "%s は %s から削除されました。"
+
+msgid "%s has been returned to available options"
+msgstr "%s は利用可能なオプションに戻りました"
+
+msgid "%s has been returned to the available options."
+msgstr "%s は利用可能なオプションに戻されました。"
+
+msgid "%s has not been placed."
+msgstr "%s は設置されていません。"
+
+msgid "%s of extra time granted"
+msgstr "%s 余分な時間が与えられました"
+
+msgid "%s option %d"
+msgstr "%s オプション %d"
+
+msgid "%s option %d has not been placed."
+msgstr "%s オプション「 %d 」は設定されていません。"
+
+msgid "%s. Max associations reached. %s"
+msgstr "%s. 最大の関連性に達しました。 %s"
+
+msgid "1 day"
+msgstr "1日"
+
+msgid "1 hour"
+msgstr "1 時間"
+
+msgid "1 minute"
+msgstr "1分"
+
+msgid "7-zip archive"
+msgstr "7-zipアーカイブ"
+
+msgid "AAC audio"
+msgstr "AACオーディオ"
+
+msgid "ACUTE ACCENT"
+msgstr "アクセス権"
+
+msgid "Adobe Flash file"
+msgstr "Adobe Flashファイル"
+
+msgid "Afrikaans"
+msgstr "アフリカーンス語"
+
+msgid "Afrikaans (Suid-Afrika)"
+msgstr "Afrikaans (Suid-Afrika)"
+
+msgid "Albanian"
+msgstr "アルバニア語"
+
+msgid "Albanian (Albania)"
+msgstr "アルバニア語(アルバニア語)"
+
+msgid "All attempts have been used for this question"
+msgstr "すべての答案がこの質問に使用されています"
+
+msgid "all audios"
+msgstr "全ての音声"
+
+msgid "all images"
+msgstr "全ての画像"
+
+msgid "all videos"
+msgstr "全ての動画"
+
+msgid "ALMOST EQUAL TO"
+msgstr "常に均等に"
+
+msgid "Amharic"
+msgstr "Amharic"
+
+msgid "Amharic (Ethiopia)"
+msgstr "Amharic (Ethiopia)"
+
+msgid "AMPERSAND"
+msgstr "AMPERSAND"
+
+msgid "An answer is required"
+msgstr "回答が必要です"
+
+msgid "An answer is required before leaving this question."
+msgstr "この質問を終了する前に回答が必要です。"
+
+msgid "An error occurred!"
+msgstr "エラーが発生しました!"
+
+msgid "Answer area is full. To move to the answer area press Tab"
+msgstr "回答エリアがいっぱいです。回答エリアに移動するには、format@@0キーを押します"
+
+msgid "Answer area is full. To move to the answer area press tab."
+msgstr "回答領域がいっぱいです。回答領域に移動するには、タブを押します。"
+
+msgid "Answer area is full. To return an answer use the arrow keys."
+msgstr "回答領域がいっぱいです。回答を返すには、矢印キーを使用します。"
+
+msgid "answered"
+msgstr "回答済み"
+
+msgid "APOSTROPHE"
+msgstr "APOSTROPHE"
+
+msgid "Arabic"
+msgstr "アラビア文字"
+
+msgid "Arabic (Saudi Arabia)"
+msgstr "アラビア語(サウジアラビア)"
+
+msgid "Arabic (UAE)"
+msgstr "アラビア語(UAE)"
+
+msgid "Are you sure you want to skip this question?"
+msgstr "この質問をスキップしてもよろしいですか？"
+
+msgid "Are you sure you want to submit this part and proceed to the next one?"
+msgstr "このパートを提出し、次のパートに進みますか？"
+
+msgid "Armenian"
+msgstr "アルメニア語"
+
+msgid "Arrows"
+msgstr "矢印"
+
+msgid "Associated with %s."
+msgstr "%s に関連付けられています。"
+
+msgid "Association between %s and %s created."
+msgstr "%s と %s の関連付けを作成しました。"
+
+msgid "ASTERISK"
+msgstr "ASTERISK"
+
+msgid "Attachments"
+msgstr "添付ファイル"
+
+msgid "Audio Video Interleave"
+msgstr "オーディオ・ビデオ・インターリーブ"
+
+msgid "available %d times."
+msgstr "%d 回利用できます。"
+
+msgid "Awaiting manual scoring."
+msgstr "マニュアルスコアを待っています。"
+
+msgid "Azerbaijani"
+msgstr "アゼルバイジャン語"
+
+msgid "Azerbaijani (Azerbaijan)"
+msgstr "アゼルバイジャン語(アゼルバイジャン語)"
+
+msgid "Basic Latin"
+msgstr "Basic Latin"
+
+msgid "Basque"
+msgstr "バスク語"
+
+msgid "Belarusian"
+msgstr "ベラルーシ語"
+
+msgid "Belarusian (Belarus)"
+msgstr "ベラルーシ語(ベラルーシ)"
+
+msgid "Bengali"
+msgstr "ベンガル語"
+
+msgid "Bengali (Bangladesh)"
+msgstr "ベンガル語 (バングラデシュ)"
+
+msgid "Bengali (India)"
+msgstr "ベンガル語 (インド)"
+
+msgid "Bitmap image"
+msgstr "ビットマップ画像"
+
+msgid "BLACK DIAMOND SUIT"
+msgstr "ブラックダイヤモンのスーツ"
+
+msgid "Black On Blue"
+msgstr "Black On Blue"
+
+msgid "Black On Cream"
+msgstr "Black On Cream"
+
+msgid "Black On Magenta"
+msgstr "Black On Magenta"
+
+msgid "BLACK RIGHT-POINTING POINTER"
+msgstr "黒い右のポイントポイント"
+
+msgid "Blue On Yellow"
+msgstr "黄色で青"
+
+msgid "Bookmarked Question %d."
+msgstr "ブックマークされた質問 %d."
+
+msgid "Bosnian"
+msgstr "ボスニア語"
+
+msgid "Bosnian (Bosnia and Herzegovina)"
+msgstr "ボスニア語(ボスニア・ヘルツェゴビナ)"
+
+msgid "BROKEN BAR"
+msgstr "ブロケンバー"
+
+msgid "Brush"
+msgstr "ブラシ"
+
+msgid "Bulgarian"
+msgstr "ブルガリア語"
+
+msgid "Bulgarian (Bulgaria)"
+msgstr "ブルガリア語"
+
+msgid "BULLET"
+msgstr "ブルート"
+
+msgid "Burmese (Myanmar)"
+msgstr "Burmese (Myanmar)"
+
+msgid "Button draggable."
+msgstr "ボタンをドラッグ可能。"
+
+msgid "Button."
+msgstr "ボタン。"
+
+msgid "C file"
+msgstr "Cファイル"
+
+msgid "C++ file"
+msgstr "C++ ファイル"
+
+msgid "Calc speadsheet (Staroffice)"
+msgstr "スプレッドシート (Staroffice)"
+
+msgid "Calculator"
+msgstr "電卓"
+
+msgid "cancelled"
+msgstr "キャンセル済み"
+
+msgid "Cascading Style Sheets"
+msgstr "CSS"
+
+msgid "Catalan"
+msgstr "カタロニア語"
+
+msgid "Catalan (Spain)"
+msgstr "カタロニア語"
+
+msgid "CEDILLA"
+msgstr "CEDILLA"
+
+msgid "CENT SIGN"
+msgstr "CENT SIGN"
+
+msgid "Chinese"
+msgstr "中国語"
+
+msgid "Chinese (China)"
+msgstr "中国語 (中国)"
+
+msgid "Chinese (Taiwan)"
+msgstr "中国語 (台湾)"
+
+msgid "CIRCUMFLEX ACCENT"
+msgstr "CIRCUMFLEXACCESS"
+
+msgid "COLON"
+msgstr "COLON"
+
+msgid "COMMERCIAL AT"
+msgstr "商用で"
+
+msgid "Completed."
+msgstr "完了"
+
+msgid "Compressed tar file"
+msgstr "圧縮tarファイル"
+
+msgid "Continue"
+msgstr "続行"
+
+msgid "COPYRIGHT SIGN"
+msgstr "右のサインをコピー"
+
+msgid "Correct."
+msgstr "正解です"
+
+msgid "Croatian"
+msgstr "クロアチア語"
+
+msgid "Croatian (Croatia)"
+msgstr "クロアチア語(クロアチア)"
+
+msgid "CSV file"
+msgstr "CSVファイル"
+
+msgid "CURRENCY SIGN"
+msgstr "現在のサイン"
+
+msgid "Currency Symbols"
+msgstr "通貨記号"
+
+msgid "Currently %d"
+msgstr "現在： %d"
+
+msgid "Czech"
+msgstr "チェコ語"
+
+msgid "Czech (Czech Republic)"
+msgstr "チェコ(チェコ)"
+
+msgid "Danish"
+msgstr "デンマーク語"
+
+msgid "Danish (Denmark)"
+msgstr "デンマーク語 (デンマーク)"
+
+msgid "Dari (Afghanistan)"
+msgstr "Dari (Afghanistan)"
+
+msgid "Database file"
+msgstr "データベースファイル"
+
+msgid "Default"
+msgstr "デフォルト"
+
+msgid "DEGREE SIGN"
+msgstr "DEGREE SIGN"
+
+msgid "Delete association between %s and %s."
+msgstr "%s と %s 間の関連を削除します。"
+
+msgid "Deletion failed"
+msgstr "削除に失敗しました"
+
+msgid "DIAERESIS"
+msgstr "DIAERESIS"
+
+msgid "DIGIT EIGHT"
+msgstr "目を向けよう"
+
+msgid "DIGIT FIVE"
+msgstr "DIGIT FIVE"
+
+msgid "DIGIT FOUR"
+msgstr "4つの大きさ"
+
+msgid "DIGIT NINE"
+msgstr "DIGIT NINE"
+
+msgid "DIGIT ONE"
+msgstr "1つを変更する"
+
+msgid "DIGIT SEVEN"
+msgstr "DIGIT SEVEN"
+
+msgid "DIGIT SIX"
+msgstr "デジタル SIX"
+
+msgid "DIGIT THREE"
+msgstr "3つの値を変更する"
+
+msgid "DIGIT TWO"
+msgstr "2つをデジタル化する"
+
+msgid "DIGIT ZERO"
+msgstr "DIGIT ZERO"
+
+msgid "Disabled hotspot %d."
+msgstr "ホットスポット %d を無効にしました。"
+
+msgid "disabled toggle button"
+msgstr "無効な切り替えボタン"
+
+msgid "Disabled. To move to next available option, use the arrow keys."
+msgstr "無効。次の利用可能なオプションに移動するには、矢印キーを使用します。"
+
+msgid "Divehi"
+msgstr "Divehi"
+
+msgid "DIVISION SIGN"
+msgstr "Division SIGN"
+
+msgid "Document templates (Staroffice)"
+msgstr "ドキュメントテンプレート(Staroffice)"
+
+msgid "DOLLAR SIGN"
+msgstr "DOLLAR SIGN"
+
+msgid "DOUBLE LOW-9 QUOTATION MARK"
+msgstr "ダブルLOW-9 クォーテーションマーク"
+
+msgid "Dutch"
+msgstr "オランダ語"
+
+msgid "Dutch (Netherlands)"
+msgstr "オランダ語（オランダ）"
+
+msgid "EM DASH"
+msgstr "EM DASH"
+
+msgid "EN DASH"
+msgstr "EN Dash"
+
+msgid "English"
+msgstr "日本語"
+
+msgid "English (Australia)"
+msgstr "英語 (オーストラリア)"
+
+msgid "English (India)"
+msgstr "英語 (インド)"
+
+msgid "English (United Kingdom)"
+msgstr "英語 (イギリス)"
+
+msgid "English (United States)"
+msgstr "英語 (アメリカ合衆国)"
+
+msgid "Enhanced metafile"
+msgstr "拡張メタファイル"
+
+msgid "EQUALS SIGN"
+msgstr "EQUALS SIGN"
+
+msgid "Eraser"
+msgstr "Eraser"
+
+msgid "Estonian"
+msgstr "エストニア語"
+
+msgid "Estonian (Estonia)"
+msgstr "エストニア語"
+
+msgid "EURO SIGN"
+msgstr "ユーロサイン"
+
+msgid "EXCLAMATION MARK"
+msgstr "除外マーク"
+
+msgid "Exit full screen"
+msgstr "全画面表示を終了"
+
+msgid "exporting item %d of %d"
+msgstr "%d の %d 項目をエクスポート中"
+
+msgid "Extra time has been removed"
+msgstr "追加時間が削除されました"
+
+msgid "Extra time limit adjusted to %s"
+msgstr "%sに調整された追加時間制限"
+
+msgid "Faroese"
+msgstr "Faroese"
+
+msgid "Farsi (Iran)"
+msgstr "Farsi (Iran)"
+
+msgid "FEMININE ORDINAL INDICATOR"
+msgstr "繊維管束指示器"
+
+msgid "Filipino"
+msgstr "フィリピノ語"
+
+msgid "Finish the test"
+msgstr "テストを終了する"
+
+msgid "Finnish"
+msgstr "フィンランド語"
+
+msgid "Finnish (Finland)"
+msgstr "フィンランド語(フィンランド語)"
+
+msgid "Flash video"
+msgstr "Flash動画"
+
+msgid "Flowchart-based programming environment & TI Interactive Workbook"
+msgstr "フローチャートベースのプログラミング環境とTIインタラクティブ・ワークブック"
+
+msgid "French"
+msgstr "フランス語"
+
+msgid "French (Canada)"
+msgstr "French (Canada)"
+
+msgid "French (France)"
+msgstr "フランス語（フランス）"
+
+msgid "Full screen"
+msgstr "全画面"
+
+msgid "FULL STOP"
+msgstr "完全停止"
+
+msgid "Galician"
+msgstr "ガリシア語"
+
+msgid "Galician (Spain)"
+msgstr "ガリシア語 (スペイン)"
+
+msgid "General Punctuation"
+msgstr "一般的な句読点"
+
+msgid "Geogebra data file"
+msgstr "Geogebraデータファイル"
+
+msgid "Geometric Shapes"
+msgstr "幾何学的形状"
+
+msgid "Georgian"
+msgstr "グルジア語"
+
+msgid "Georgian (Georgia)"
+msgstr "グルジア語(グルジア)"
+
+msgid "German"
+msgstr "ドイツ語"
+
+msgid "German (Austria)"
+msgstr "ドイツ語(オーストリア)"
+
+msgid "German (Germany)"
+msgstr "ドイツ語（ドイツ語）"
+
+msgid "German (Switzerland)"
+msgstr "ドイツ語（スイス）"
+
+msgid "GIF image"
+msgstr "GIF画像"
+
+msgid "GRAVE ACCENT"
+msgstr "アクセス権を与える"
+
+msgid "GREATER-THAN SIGN"
+msgstr "SIGN より大きい"
+
+msgid "Greek"
+msgstr "ギリシア語"
+
+msgid "Greek (Greece)"
+msgstr "ギリシャ語(ギリシャ)"
+
+msgid "Greek and Coptic"
+msgstr "ギリシャ語とコプト語"
+
+msgid "GREEK CAPITAL LETTER OMEGA"
+msgstr "グリーク・キャピタル・レッタル・オメガ（GREEKキャピタル・レタル・オメガ）"
+
+msgid "Grey On Green"
+msgstr "緑の上にグレーがあります"
+
+msgid "group %d."
+msgstr "グループ %d."
+
+msgid "grouped in %s."
+msgstr "%s にグループ化されています。"
+
+msgid "Gujarati"
+msgstr "Gujarati"
+
+msgid "Gujarati (India)"
+msgstr "グジャラート語 (インド)"
+
+msgid "GZip Compressed Archive"
+msgstr "GZip圧縮アーカイブ"
+
+msgid "Header file with extensionsLabels"
+msgstr "拡張子を含むヘッダーファイルLabels"
+
+msgid "Hebrew"
+msgstr "ヘブライ文字"
+
+msgid "Hebrew (Israel)"
+msgstr "ヘブライ語(イスラエル)"
+
+msgid "Hello World"
+msgstr "Hello World"
+
+msgid "Highlighter"
+msgstr "ラインマーカー"
+
+msgid "Hindi"
+msgstr "ヒンディー語"
+
+msgid "Hindi (India)"
+msgstr "ヒンディー語（インド）"
+
+msgid "HORIZONTAL ELLIPSIS"
+msgstr "水平楕円型"
+
+msgid "Hotspot %d has been ordered to position %d."
+msgstr "Hotspot %d has been ordered to position %d."
+
+msgid "Hungarian"
+msgstr "ハンガリー語"
+
+msgid "Hungarian (Hungary)"
+msgstr "ハンガリー語（ハンガリー）"
+
+msgid "Hypertext markup language"
+msgstr "ハイパーテキストマークアップ言語"
+
+msgid "HYPHEN-MINUS"
+msgstr "HYPHEN-MINUS"
+
+msgid "I understand"
+msgstr "了解しました"
+
+msgid "Icelandic"
+msgstr "Icelandic"
+
+msgid "If you move away your last answer will be lost when you come back."
+msgstr "あなたが戻ってくると、最後の答えは失われます。"
+
+msgid "Inactive. To move to next available option, use the arrow keys."
+msgstr "非アクティブです。次の利用可能なオプションに移動するには、矢印キーを使用します。"
+
+msgid "Incorrect."
+msgstr "不正解"
+
+msgid "Indonesian"
+msgstr "インドネシア語"
+
+msgid "Indonesian (Indonesia)"
+msgstr "インドネシア語(インドネシア)"
+
+msgid "Informational Item."
+msgstr "情報項目。"
+
+msgid "Interaction %s is not supported in test runner."
+msgstr "テストランナーではインタラクション %s はサポートされていません。"
+
+msgid "INVERTED EXCLAMATION MARK"
+msgstr "逆引き除外マーク"
+
+msgid "INVERTED QUESTION MARK"
+msgstr "インバーションクエストマーク"
+
+msgid "Issue with preview item \"%s\": %s"
+msgstr "プレビュー項目 \"%s\" の問題: %s"
+
+msgid "Italian"
+msgstr "イタリア語"
+
+msgid "Italian (Italy)"
+msgstr "イタリア語(イタリア)"
+
+msgid "Item attachment"
+msgstr "アイテムの添付ファイル"
+
+msgid "Japanese"
+msgstr "日本語"
+
+msgid "Japanese (Japan)"
+msgstr "日本語"
+
+msgid "Javascript code"
+msgstr "Javascriptコード"
+
+msgid "JPEG image"
+msgstr "JPEG画像"
+
+msgid "Kannada"
+msgstr "Kannada"
+
+msgid "Kazakh"
+msgstr "Kazakh"
+
+msgid "Kazakh (Kazakhstan)"
+msgstr "Kazakh (Kazakhstan)"
+
+msgid "Keep answering"
+msgstr "回答を続ける"
+
+msgid "Keep attempting"
+msgstr "続けてみましょう"
+
+msgid "Khmer"
+msgstr "Khmer"
+
+msgid "Korean"
+msgstr "Korean"
+
+msgid "Korean (South Korea)"
+msgstr "韓国語（韓国）"
+
+msgid "Kyrgyz"
+msgstr "Kyrgyz"
+
+msgid "Lao"
+msgstr "Lao"
+
+msgid "Large brush"
+msgstr "大きいブラシ"
+
+msgid "LATIN CAPITAL LETTER A"
+msgstr "ラチン大文字A文字"
+
+msgid "LATIN CAPITAL LETTER A WITH ACUTE"
+msgstr "ACUTE付きラチン大文字A型"
+
+msgid "LATIN CAPITAL LETTER A WITH BREVE"
+msgstr "ブレーブ付きラチン大文字A型"
+
+msgid "LATIN CAPITAL LETTER A WITH CIRCUMFLEX"
+msgstr "円筒形のラチン大文字A型"
+
+msgid "LATIN CAPITAL LETTER A WITH DIAERESIS"
+msgstr "DIAERESIS LATIN CAPITAL LETTER A"
+
+msgid "LATIN CAPITAL LETTER A WITH GRAVE"
+msgstr "グレーブ付きラチン大文字A型"
+
+msgid "LATIN CAPITAL LETTER A WITH MACRON"
+msgstr "MACRON付きラチン大文字A型"
+
+msgid "LATIN CAPITAL LETTER A WITH OGONEK"
+msgstr "OGONEK付きラチン大文字A型"
+
+msgid "LATIN CAPITAL LETTER A WITH RING ABOVE"
+msgstr "Ringを使用したラチン大文字Aを上回ります"
+
+msgid "LATIN CAPITAL LETTER A WITH TILDE"
+msgstr "タイル付きラチン大文字A型"
+
+msgid "LATIN CAPITAL LETTER AE"
+msgstr "ラティン・キャピタル・レッター・アエ"
+
+msgid "LATIN CAPITAL LETTER B"
+msgstr "ラチン大文字B"
+
+msgid "LATIN CAPITAL LETTER C"
+msgstr "ラチン大文字のレッター C"
+
+msgid "LATIN CAPITAL LETTER C WITH ACUTE"
+msgstr "ACUTE付きラチン大文字C文字"
+
+msgid "LATIN CAPITAL LETTER C WITH CARON"
+msgstr "カロン付きラチン大文字C文字"
+
+msgid "LATIN CAPITAL LETTER C WITH CEDILLA"
+msgstr "セディラ付きラチン大文字C文字"
+
+msgid "LATIN CAPITAL LETTER C WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラチン大文字C文字"
+
+msgid "LATIN CAPITAL LETTER C WITH DOT ABOVE"
+msgstr "上記のドット付きラチン大文字Cを使用"
+
+msgid "LATIN CAPITAL LETTER D"
+msgstr "LATIN CAPITAL LETTER D"
+
+msgid "LATIN CAPITAL LETTER D WITH CARON"
+msgstr "カロン付きラチン大文字D値"
+
+msgid "LATIN CAPITAL LETTER D WITH STROKE"
+msgstr "ストローク付きラチン大文字D値"
+
+msgid "LATIN CAPITAL LETTER E"
+msgstr "ラチン大文字のレターE"
+
+msgid "LATIN CAPITAL LETTER E WITH ACUTE"
+msgstr "ACUTE付きラティン・キャピタル・レターE"
+
+msgid "LATIN CAPITAL LETTER E WITH BREVE"
+msgstr "BREVE付きラチン大文字Eを使用"
+
+msgid "LATIN CAPITAL LETTER E WITH CARON"
+msgstr "カロン付ラチン大文字Eformat@@0"
+
+msgid "LATIN CAPITAL LETTER E WITH CIRCUMFLEX"
+msgstr "円筒形でラチン大文字Eを表示"
+
+msgid "LATIN CAPITAL LETTER E WITH DIAERESIS"
+msgstr "DIAERESISのラティン・キャピタル・レターE"
+
+msgid "LATIN CAPITAL LETTER E WITH DOT ABOVE"
+msgstr "上記のドット付きラチン大文字Eを使用"
+
+msgid "LATIN CAPITAL LETTER E WITH GRAVE"
+msgstr "グレーブ付きラチン大文字のLETTER E"
+
+msgid "LATIN CAPITAL LETTER E WITH MACRON"
+msgstr "MACRONのラチン大文字Eformat@@0"
+
+msgid "LATIN CAPITAL LETTER E WITH OGONEK"
+msgstr "OGONEKとラティン・キャピタル・レターE"
+
+msgid "LATIN CAPITAL LETTER ENG"
+msgstr "ラティン・キャピタル・レターENG（LATIN大文字）"
+
+msgid "LATIN CAPITAL LETTER ETH"
+msgstr "ラチン大文字ETH"
+
+msgid "LATIN CAPITAL LETTER F"
+msgstr "ラティン・キャピタル・レターF"
+
+msgid "LATIN CAPITAL LETTER G"
+msgstr "ラチン大文字のLETTER G"
+
+msgid "LATIN CAPITAL LETTER G WITH BREVE"
+msgstr "ブレーブ付きラチン大文字のレターG"
+
+msgid "LATIN CAPITAL LETTER G WITH CEDILLA"
+msgstr "セディラのラチン大文字G"
+
+msgid "LATIN CAPITAL LETTER G WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラチン大文字Gです"
+
+msgid "LATIN CAPITAL LETTER G WITH DOT ABOVE"
+msgstr "上記のDOTを持つラチン大文字Gです"
+
+msgid "LATIN CAPITAL LETTER H"
+msgstr "ラチン大文字の文字H"
+
+msgid "LATIN CAPITAL LETTER H WITH CIRCUMFLEX"
+msgstr "円筒形のラチン大文字H値"
+
+msgid "LATIN CAPITAL LETTER I"
+msgstr "ラットン大文字I"
+
+msgid "LATIN CAPITAL LETTER I WITH ACUTE"
+msgstr "LATIN Capital LETTER I with ACUTE"
+
+msgid "LATIN CAPITAL LETTER I WITH BREVE"
+msgstr "ブレブ付ラチン大文字I"
+
+msgid "LATIN CAPITAL LETTER I WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラチン大文字I"
+
+msgid "LATIN CAPITAL LETTER I WITH DIAERESIS"
+msgstr "DIAERESIS付きラチン大文字I"
+
+msgid "LATIN CAPITAL LETTER I WITH DOT ABOVE"
+msgstr "上記のDOTを持つラチン大文字I"
+
+msgid "LATIN CAPITAL LETTER I WITH GRAVE"
+msgstr "グレーブ付きラチン大文字I"
+
+msgid "LATIN CAPITAL LETTER I WITH MACRON"
+msgstr "MACRON付きラチン大文字I"
+
+msgid "LATIN CAPITAL LETTER I WITH OGONEK"
+msgstr "ラティン・キャピタル・レターI with Ogonek"
+
+msgid "LATIN CAPITAL LETTER I WITH TILDE"
+msgstr "LATIN大文字I with TILDE"
+
+msgid "LATIN CAPITAL LETTER J"
+msgstr "LATIN CAPITAL LETTER J"
+
+msgid "LATIN CAPITAL LETTER K"
+msgstr "ラティン・キャピタル・レターK"
+
+msgid "LATIN CAPITAL LETTER K WITH CEDILLA"
+msgstr "セディラ付きラチン大文字K"
+
+msgid "LATIN CAPITAL LETTER L"
+msgstr "ラチン大文字のレターL"
+
+msgid "LATIN CAPITAL LETTER L WITH CEDILLA"
+msgstr "セディラのラチン大文字L字型"
+
+msgid "LATIN CAPITAL LETTER L WITH STROKE"
+msgstr "ストローク付きラチン大文字Lです"
+
+msgid "LATIN CAPITAL LETTER M"
+msgstr "ラティン・キャピタル・レターM"
+
+msgid "LATIN CAPITAL LETTER N"
+msgstr "ラティン・キャピタル・レターN"
+
+msgid "LATIN CAPITAL LETTER N WITH ACUTE"
+msgstr "LATIN Capital LETTER N With ACUTE"
+
+msgid "LATIN CAPITAL LETTER N WITH CARON"
+msgstr "カロン付ラチン大文字として表示"
+
+msgid "LATIN CAPITAL LETTER N WITH CEDILLA"
+msgstr "セディラとラチン大文字のレッテルN"
+
+msgid "LATIN CAPITAL LETTER N WITH TILDE"
+msgstr "LATIN大文字とTILDE"
+
+msgid "LATIN CAPITAL LETTER O"
+msgstr "ラティン・キャピタル・レターO"
+
+msgid "LATIN CAPITAL LETTER O WITH ACUTE"
+msgstr "ACUTE付きのラチン大文字のレッタ"
+
+msgid "LATIN CAPITAL LETTER O WITH BREVE"
+msgstr "ブレーブ付きラチン大文字を表示"
+
+msgid "LATIN CAPITAL LETTER O WITH CIRCUMFLEX"
+msgstr "円筒形でラチン大文字を描きます"
+
+msgid "LATIN CAPITAL LETTER O WITH DIAERESIS"
+msgstr "DIAERESISでラチン大文字を表示"
+
+msgid "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE"
+msgstr "ダブルACUTEでラティン・キャピタル・レターO"
+
+msgid "LATIN CAPITAL LETTER O WITH GRAVE"
+msgstr "グレーブ付きラチン大文字文字O"
+
+msgid "LATIN CAPITAL LETTER O WITH MACRON"
+msgstr "MACRON付きラチン大文字のレッタ"
+
+msgid "LATIN CAPITAL LETTER O WITH STROKE"
+msgstr "ストロークのラチン大文字O"
+
+msgid "LATIN CAPITAL LETTER O WITH TILDE"
+msgstr "TILDEでラチン大文字を入力"
+
+msgid "LATIN CAPITAL LETTER P"
+msgstr "ラチン大文字のレターP"
+
+msgid "LATIN CAPITAL LETTER Q"
+msgstr "ラチン大文字LETTER Q"
+
+msgid "LATIN CAPITAL LETTER R"
+msgstr "ラチン大文字のレターR"
+
+msgid "LATIN CAPITAL LETTER R WITH ACUTE"
+msgstr "LATIN CAPITAL LETTER R with ACUTE"
+
+msgid "LATIN CAPITAL LETTER R WITH CARON"
+msgstr "カロン付きラチン大文字のレッターR"
+
+msgid "LATIN CAPITAL LETTER S"
+msgstr "LATIN CAPITAL LETTER S"
+
+msgid "LATIN CAPITAL LETTER S WITH ACUTE"
+msgstr "LATIN大文字の左側にACUTE"
+
+msgid "LATIN CAPITAL LETTER S WITH CARON"
+msgstr "カロンのラチン大文字S"
+
+msgid "LATIN CAPITAL LETTER S WITH CEDILLA"
+msgstr "セディラのラチン大文字S"
+
+msgid "LATIN CAPITAL LETTER S WITH CIRCUMFLEX"
+msgstr "円筒状のラチン大文字S"
+
+msgid "LATIN CAPITAL LETTER T"
+msgstr "ラチン大文字のレターT"
+
+msgid "LATIN CAPITAL LETTER T WITH CARON"
+msgstr "カロン付きラチン大文字T"
+
+msgid "LATIN CAPITAL LETTER T WITH CEDILLA"
+msgstr "セディラのラチン大文字T"
+
+msgid "LATIN CAPITAL LETTER T WITH STROKE"
+msgstr "ストローク付きラチン大文字T"
+
+msgid "LATIN CAPITAL LETTER THORN"
+msgstr "ラチン大文字レタートーン"
+
+msgid "LATIN CAPITAL LETTER U"
+msgstr "ラティン・キャピタル・レターU"
+
+msgid "LATIN CAPITAL LETTER U WITH ACUTE"
+msgstr "LATIN大文字U、ACUTE"
+
+msgid "LATIN CAPITAL LETTER U WITH BREVE"
+msgstr "BREVEのラチン大文字U値"
+
+msgid "LATIN CAPITAL LETTER U WITH CIRCUMFLEX"
+msgstr "円筒形のラチン大文字U字形"
+
+msgid "LATIN CAPITAL LETTER U WITH DIAERESIS"
+msgstr "DIAERESISのラティン・キャピタル・レターU"
+
+msgid "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE"
+msgstr "ダブルACUTEでラティン・キャピタル・LETTER U"
+
+msgid "LATIN CAPITAL LETTER U WITH GRAVE"
+msgstr "グレーブ付きラティン大文字Uを使用してください"
+
+msgid "LATIN CAPITAL LETTER U WITH MACRON"
+msgstr "MACRONのラチン大文字U値"
+
+msgid "LATIN CAPITAL LETTER U WITH OGONEK"
+msgstr "OGONEKとのラティン・キャピタル・レターU"
+
+msgid "LATIN CAPITAL LETTER U WITH TILDE"
+msgstr "TILDEのラチン大文字U値"
+
+msgid "LATIN CAPITAL LETTER V"
+msgstr "ラティン・キャピタル・レターV"
+
+msgid "LATIN CAPITAL LETTER W"
+msgstr "ラチン大文字の左方向へ"
+
+msgid "LATIN CAPITAL LETTER W WITH CIRCUMFLEX"
+msgstr "円筒状のラチン大文字Wを使用"
+
+msgid "LATIN CAPITAL LETTER X"
+msgstr "ラチン大文字の図X（ラチン大文字）"
+
+msgid "LATIN CAPITAL LETTER Y"
+msgstr "LATIN大文字Y文字"
+
+msgid "LATIN CAPITAL LETTER Y WITH ACUTE"
+msgstr "LATIN大文字YとACUTE"
+
+msgid "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX"
+msgstr "円筒形のラチン大文字Y文字"
+
+msgid "LATIN CAPITAL LETTER Y WITH DIAERESIS"
+msgstr "DIAERESISのラチン大文字Y文字"
+
+msgid "LATIN CAPITAL LETTER Z"
+msgstr "ラチン大文字の左方向Z"
+
+msgid "LATIN CAPITAL LETTER Z WITH ACUTE"
+msgstr "LATIN大文字ZとACUTE付き"
+
+msgid "LATIN CAPITAL LETTER Z WITH CARON"
+msgstr "カロン付きラチン大文字Z文字"
+
+msgid "LATIN CAPITAL LETTER Z WITH DOT ABOVE"
+msgstr "上記のドット付きラチン大文字Zを使用"
+
+msgid "LATIN CAPITAL LIGATURE OE"
+msgstr "ラティン・キャピタル・ライガトゥール・OE(LATINCAPIAL LIGATURE OE)"
+
+msgid "Latin Extended-A"
+msgstr "ラテン文字拡張A"
+
+msgid "LATIN SMALL LETTER A"
+msgstr "ラティン・スモールレッテルA"
+
+msgid "LATIN SMALL LETTER A WITH ACUTE"
+msgstr "LATIN SMALL LETTER A With ACUTE"
+
+msgid "LATIN SMALL LETTER A WITH BREVE"
+msgstr "ブレーブ付きラティン・レターA"
+
+msgid "LATIN SMALL LETTER A WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラティン・レターA"
+
+msgid "LATIN SMALL LETTER A WITH DIAERESIS"
+msgstr "DIAERESISのラティン・レテア"
+
+msgid "LATIN SMALL LETTER A WITH GRAVE"
+msgstr "グレーブ付きラティン・レターA"
+
+msgid "LATIN SMALL LETTER A WITH MACRON"
+msgstr "MACRON付きラティン・レテア"
+
+msgid "LATIN SMALL LETTER A WITH OGONEK"
+msgstr "OGONEK付きラティン・レテア"
+
+msgid "LATIN SMALL LETTER A WITH RING ABOVE"
+msgstr "Ringを使ったラティン・レターA"
+
+msgid "LATIN SMALL LETTER A WITH TILDE"
+msgstr "タイル付きラティン・レテア"
+
+msgid "LATIN SMALL LETTER AE"
+msgstr "ラティン・スモールレッテルAE(自動)"
+
+msgid "LATIN SMALL LETTER B"
+msgstr "ラティン・スモールレターB"
+
+msgid "LATIN SMALL LETTER C"
+msgstr "ラティン・スモールレターC"
+
+msgid "LATIN SMALL LETTER C WITH ACUTE"
+msgstr "LATIN SMALL LETTER C with ACUTE"
+
+msgid "LATIN SMALL LETTER C WITH CARON"
+msgstr "カロン付きラティン・スモールレッテルC"
+
+msgid "LATIN SMALL LETTER C WITH CEDILLA"
+msgstr "セディラ付きラチンSMALL LETTER C"
+
+msgid "LATIN SMALL LETTER C WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラティン・スモールレターC"
+
+msgid "LATIN SMALL LETTER C WITH DOT ABOVE"
+msgstr "上記のDOTを備えたラチン小型レッターC"
+
+msgid "LATIN SMALL LETTER D"
+msgstr "LATIN SMALL LETTER D"
+
+msgid "LATIN SMALL LETTER D WITH CARON"
+msgstr "カロン付きラティン・レターD"
+
+msgid "LATIN SMALL LETTER D WITH STROKE"
+msgstr "ストローク付きラティン・レターD"
+
+msgid "LATIN SMALL LETTER DOTLESS I"
+msgstr "LATINSMALL LETTER DOTLELESS I"
+
+msgid "LATIN SMALL LETTER E"
+msgstr "ラティン・スモールレターE"
+
+msgid "LATIN SMALL LETTER E WITH ACUTE"
+msgstr "LATIN SMALL LETTER E With ACUTE"
+
+msgid "LATIN SMALL LETTER E WITH BREVE"
+msgstr "ブレーブ付きラティン・レターE"
+
+msgid "LATIN SMALL LETTER E WITH CARON"
+msgstr "カロンとのラティン・レターE"
+
+msgid "LATIN SMALL LETTER E WITH CIRCUMFLEX"
+msgstr "円状のレターE（LATINSMALL LETTER）"
+
+msgid "LATIN SMALL LETTER E WITH DIAERESIS"
+msgstr "DIAERESISのラティン・レターE"
+
+msgid "LATIN SMALL LETTER E WITH DOT ABOVE"
+msgstr "上記のDOTを持つラティン・レターE"
+
+msgid "LATIN SMALL LETTER E WITH GRAVE"
+msgstr "グレーブ付きラティン・レターE"
+
+msgid "LATIN SMALL LETTER E WITH MACRON"
+msgstr "MACRONのラティン・レターE"
+
+msgid "LATIN SMALL LETTER E WITH OGONEK"
+msgstr "OGONEKとラティン・レターE"
+
+msgid "LATIN SMALL LETTER ENG"
+msgstr "ラティン・スモールレッテルENG（LATINSMALL LETTERENG）"
+
+msgid "LATIN SMALL LETTER ETH"
+msgstr "ラティン・スモールレターETH"
+
+msgid "LATIN SMALL LETTER F"
+msgstr "ラティン・スモールレターF"
+
+msgid "LATIN SMALL LETTER G"
+msgstr "ラティン・スモールレターG"
+
+msgid "LATIN SMALL LETTER G WITH BREVE"
+msgstr "ブレーブ付きラティン・スモールレターG"
+
+msgid "LATIN SMALL LETTER G WITH CEDILLA"
+msgstr "セディラ付きラチンSMALL LETTER G"
+
+msgid "LATIN SMALL LETTER G WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラティン・スモールレターG"
+
+msgid "LATIN SMALL LETTER G WITH DOT ABOVE"
+msgstr "上記のDOTを備えたラティン・スモールレターG"
+
+msgid "LATIN SMALL LETTER H"
+msgstr "ラティン・スモールレターH"
+
+msgid "LATIN SMALL LETTER H WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラティン・レターH"
+
+msgid "LATIN SMALL LETTER I"
+msgstr "ラティン・スモールレッター I"
+
+msgid "LATIN SMALL LETTER I WITH ACUTE"
+msgstr "LATIN SMALL LETTER I with ACUTE"
+
+msgid "LATIN SMALL LETTER I WITH BREVE"
+msgstr "ブレブ付きラティン・スモールレッテルI"
+
+msgid "LATIN SMALL LETTER I WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラチンスモールレッテルI"
+
+msgid "LATIN SMALL LETTER I WITH DIAERESIS"
+msgstr "DIAERESIS付きラティン・スモールレッテルI"
+
+msgid "LATIN SMALL LETTER I WITH GRAVE"
+msgstr "グレーブ付きラティン・スモールレッテルI"
+
+msgid "LATIN SMALL LETTER I WITH MACRON"
+msgstr "マックロン付きラティン・スモールレッテルI"
+
+msgid "LATIN SMALL LETTER I WITH OGONEK"
+msgstr "ラティン・スモールレッテルI with Ogonek"
+
+msgid "LATIN SMALL LETTER I WITH TILDE"
+msgstr "LATIN SMALL LETTER I with TILDE"
+
+msgid "LATIN SMALL LETTER J"
+msgstr "LATIN SMALL LETTER J"
+
+msgid "LATIN SMALL LETTER K"
+msgstr "ラティン・スモールレターK"
+
+msgid "LATIN SMALL LETTER K WITH CEDILLA"
+msgstr "セディラ付きラチンSMALL LETTER K"
+
+msgid "LATIN SMALL LETTER L"
+msgstr "LATIN SMALL LETTER L"
+
+msgid "LATIN SMALL LETTER L WITH CEDILLA"
+msgstr "セディラとのラティン・スモールレターL"
+
+msgid "LATIN SMALL LETTER L WITH STROKE"
+msgstr "ストローク付きラティン・レターL"
+
+msgid "LATIN SMALL LETTER M"
+msgstr "ラティン・スモールレターM"
+
+msgid "LATIN SMALL LETTER N"
+msgstr "LATINスモールレターN"
+
+msgid "LATIN SMALL LETTER N WITH ACUTE"
+msgstr "LATINは少しずつ動作します。"
+
+msgid "LATIN SMALL LETTER N WITH CARON"
+msgstr "カロン付きラティン・レターN"
+
+msgid "LATIN SMALL LETTER N WITH CEDILLA"
+msgstr "セディラと一緒にラティン・レテールN"
+
+msgid "LATIN SMALL LETTER N WITH TILDE"
+msgstr "LATINはTILDEで少しずつ待機してください"
+
+msgid "LATIN SMALL LETTER O"
+msgstr "ラティン・スモール・レッテルO"
+
+msgid "LATIN SMALL LETTER O WITH ACUTE"
+msgstr "LATIN SMALL LETTER O With ACUTE"
+
+msgid "LATIN SMALL LETTER O WITH BREVE"
+msgstr "ブレーブ付きラティン・レター（左右）"
+
+msgid "LATIN SMALL LETTER O WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEXのラティン・レテールO"
+
+msgid "LATIN SMALL LETTER O WITH DIAERESIS"
+msgstr "DIAERESISとラティン・レテール（左右）"
+
+msgid "LATIN SMALL LETTER O WITH DOUBLE ACUTE"
+msgstr "ダブルACUTEでLATIN SMALL LETTER O"
+
+msgid "LATIN SMALL LETTER O WITH GRAVE"
+msgstr "グレーブ付きラティン・レテア"
+
+msgid "LATIN SMALL LETTER O WITH MACRON"
+msgstr "MACRONでラティン・レテア"
+
+msgid "LATIN SMALL LETTER O WITH STROKE"
+msgstr "ストロークとラティン・レテールO"
+
+msgid "LATIN SMALL LETTER O WITH TILDE"
+msgstr "TILDEのLATIN SMALL LETTER O"
+
+msgid "LATIN SMALL LETTER P"
+msgstr "LATIN SMALL LETTER P"
+
+msgid "LATIN SMALL LETTER Q"
+msgstr "ラティン・スモールレターQ"
+
+msgid "LATIN SMALL LETTER R"
+msgstr "ラティン・スモールレッター R"
+
+msgid "LATIN SMALL LETTER R WITH ACUTE"
+msgstr "LATIN SMALL LETTER R with ACUTE"
+
+msgid "LATIN SMALL LETTER R WITH CARON"
+msgstr "カロン付きラチンスモールレッテルR"
+
+msgid "LATIN SMALL LETTER S"
+msgstr "LATIN SMALL LETTER S"
+
+msgid "LATIN SMALL LETTER S WITH ACUTE"
+msgstr "LATIN SMALL LETTER S With ACUTE"
+
+msgid "LATIN SMALL LETTER S WITH CARON"
+msgstr "カロンのラティン・レターS"
+
+msgid "LATIN SMALL LETTER S WITH CEDILLA"
+msgstr "セディラとのラティン・スモールレターS"
+
+msgid "LATIN SMALL LETTER S WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラティン・レターS"
+
+msgid "LATIN SMALL LETTER SHARP S"
+msgstr "LATIN SMALL LETTER SHARP S"
+
+msgid "LATIN SMALL LETTER T"
+msgstr "LATIN SMALL LETTER T"
+
+msgid "LATIN SMALL LETTER T WITH CARON"
+msgstr "カロン付きラティン・レターT"
+
+msgid "LATIN SMALL LETTER T WITH CEDILLA"
+msgstr "セディラとラチンSMALL LETTER T"
+
+msgid "LATIN SMALL LETTER T WITH STROKE"
+msgstr "ストローク付きラティン・レターT"
+
+msgid "LATIN SMALL LETTER THORN"
+msgstr "ラティン・スモールレッター・ソーン（LATINSMALL LETTERTHORN）"
+
+msgid "LATIN SMALL LETTER U"
+msgstr "LATIN SMALL LETTER U"
+
+msgid "LATIN SMALL LETTER U WITH ACUTE"
+msgstr "LATIN SMALL LETTER U"
+
+msgid "LATIN SMALL LETTER U WITH BREVE"
+msgstr "ブレーブ付きラティン・レター（LATINSMALL LETERU）"
+
+msgid "LATIN SMALL LETTER U WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEXを使用したラティン・レテター"
+
+msgid "LATIN SMALL LETTER U WITH DIAERESIS"
+msgstr "DIAERESISのラティン・レテザー"
+
+msgid "LATIN SMALL LETTER U WITH DOUBLE ACUTE"
+msgstr "ダブル電源付きラティン・レテッターU"
+
+msgid "LATIN SMALL LETTER U WITH GRAVE"
+msgstr "グレーブ付きラティン・スモールレターU"
+
+msgid "LATIN SMALL LETTER U WITH MACRON"
+msgstr "MACRON付きのラティン・レティター"
+
+msgid "LATIN SMALL LETTER U WITH OGONEK"
+msgstr "OGONEKとのラティン・レティター"
+
+msgid "LATIN SMALL LETTER U WITH TILDE"
+msgstr "TILDEのLATIN SMALL LETTER U"
+
+msgid "LATIN SMALL LETTER V"
+msgstr "ラティン・スモールレターV"
+
+msgid "LATIN SMALL LETTER W"
+msgstr "LATIN SMALL LETTER W"
+
+msgid "LATIN SMALL LETTER W WITH CIRCUMFLEX"
+msgstr "CIRCUMFLEX付きラティン・レターW"
+
+msgid "LATIN SMALL LETTER X"
+msgstr "ラティン・スモールレターX"
+
+msgid "LATIN SMALL LETTER Y"
+msgstr "LATIN SMALL LETTER Y"
+
+msgid "LATIN SMALL LETTER Y WITH ACUTE"
+msgstr "LATIN SMALL LETTER Y AND ACUTE"
+
+msgid "LATIN SMALL LETTER Y WITH CIRCUMFLEX"
+msgstr "円筒状のLATIN SMALL LETTER Y"
+
+msgid "LATIN SMALL LETTER Y WITH DIAERESIS"
+msgstr "DIAERESISのラティン・レティター"
+
+msgid "LATIN SMALL LETTER Z"
+msgstr "ラティン・スモールレターZ"
+
+msgid "LATIN SMALL LETTER Z WITH ACUTE"
+msgstr "LATIN SMALL LETTER Z with ACUTE"
+
+msgid "LATIN SMALL LETTER Z WITH CARON"
+msgstr "カロン付きラティン・スモールレターZ"
+
+msgid "LATIN SMALL LETTER Z WITH DOT ABOVE"
+msgstr "DOTを持つラティンスモールレターZ以上"
+
+msgid "LATIN SMALL LIGATURE OE"
+msgstr "ラティン・スモールライトOEformat@@0"
+
+msgid "Latin-1 Supplement"
+msgstr "ラテン-1サプリメント"
+
+msgid "Latvian"
+msgstr "ラトビア語"
+
+msgid "Latvian (Latvia)"
+msgstr "ラトビア語 (ラトビア)"
+
+msgid "Leaving the test window is not allowed"
+msgstr "テストウィンドウを離れることは許可されていません"
+
+msgid "LEFT CURLY BRACKET"
+msgstr "左クレディのブラケットを作成"
+
+msgid "LEFT DOUBLE QUOTATION MARK"
+msgstr "ダブルクォーテーションマーク"
+
+msgid "LEFT PARENTHESIS"
+msgstr "残りの部"
+
+msgid "LEFT RIGHT DOUBLE ARROW"
+msgstr "右向き矢印を左"
+
+msgid "LEFT SINGLE QUOTATION MARK"
+msgstr "シングルクォーテーションマーク"
+
+msgid "LEFT SQUARE BRACKET"
+msgstr "レフト・スクウェア・ブラケット（左）"
+
+msgid "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr "左右の角度のダブルクォーテーションマーク"
+
+msgid "LESS-THAN SIGN"
+msgstr "SIGN 以上"
+
+msgid "Letterlike Symbols"
+msgstr "Letterlike Symbols"
+
+msgid "Line"
+msgstr "線"
+
+msgid "Line Reader"
+msgstr "リーディングトラッカー"
+
+msgid "List available options."
+msgstr "利用可能なオプションの一覧です。"
+
+msgid "Lithuanian"
+msgstr "リトアニア語"
+
+msgid "Lithuanian (Lithuania)"
+msgstr "リトアニア語"
+
+msgid "Look at the formula."
+msgstr "式を見てください"
+
+msgid "LOW LINE"
+msgstr "行数を下げる"
+
+msgid "M4A audio"
+msgstr "M4A音声"
+
+msgid "Macedonian"
+msgstr "マケドニア語"
+
+msgid "Macedonian (North Macedonia)"
+msgstr "マケドニア語 (北マケドニア)"
+
+msgid "MACRON"
+msgstr "マクロ"
+
+msgid "Malay"
+msgstr "マレー語"
+
+msgid "Malay (Malaysia)"
+msgstr "マレーシア(マレーシア)"
+
+msgid "Malayalam"
+msgstr "マラヤラム語"
+
+msgid "Malayalam (India)"
+msgstr "Malayalam (インド)"
+
+msgid "Maltese"
+msgstr "Maltese"
+
+msgid "Marathi"
+msgstr "Marathi"
+
+msgid "Marathi (India)"
+msgstr "Marathi (India)"
+
+msgid "MASCULINE ORDINAL INDICATOR"
+msgstr "MASCULINE ORDINDICATER"
+
+msgid "Mathematical Operators"
+msgstr "数学演算子"
+
+msgid "Maximum choices already reached."
+msgstr "これ以上選択できません。"
+
+msgid "Medium brush"
+msgstr "中型ブラシ"
+
+msgid "MICRO SIGN"
+msgstr "MICRO SIGN"
+
+msgid "Microsoft Excel"
+msgstr "Microsoft Excel"
+
+msgid "Microsoft Excel binary format"
+msgstr "Microsoft Excel バイナリ形式"
+
+msgid "Microsoft Office Document Imaging"
+msgstr "Microsoft Officeドキュメントイメージング"
+
+msgid "Microsoft Powerpoint"
+msgstr "Microsoft Powerpoint"
+
+msgid "Microsoft Powerpoint slideshow"
+msgstr "Microsoft Powerpointスライドショウ"
+
+msgid "Microsoft Project file"
+msgstr "Microsoft Projectファイル"
+
+msgid "Microsoft Visio file"
+msgstr "Microsoft Visioファイル"
+
+msgid "Microsoft Word"
+msgstr "Microsoft Word"
+
+msgid "Microsoft Word template"
+msgstr "Microsoft Wordテンプレート"
+
+msgid "Microsoft Works file"
+msgstr "Microsoft Wordファイル"
+
+msgid "Microsoft XPS file"
+msgstr "Microsoft XPSファイル"
+
+msgid "MIDDLE DOT"
+msgstr "MIDDLE DOT"
+
+msgid "MIME encapsulation of aggregate HTML documents"
+msgstr "HTML文書の集合体のMIMEカプセル化"
+
+msgid "Mind mapping software application (free mind open source)"
+msgstr "マインドマップ・アプリ (free mind open source)"
+
+msgid "Miscellaneous Symbols"
+msgstr "その他の記号"
+
+msgid "Mongolian"
+msgstr "モンゴル語"
+
+msgid "Move away"
+msgstr "離れて移動"
+
+msgid "MP4 video"
+msgstr "MP4動画"
+
+msgid "MPEG audio"
+msgstr "MPEG音声"
+
+msgid "MPEG video"
+msgstr "MPEG動画"
+
+msgid "MPEG-4 audio file"
+msgstr "MPEG-4音声ファイル"
+
+msgid "MULTIPLICATION SIGN"
+msgstr "マルチライセンスの署名"
+
+msgid "Nepali"
+msgstr "Nepali"
+
+msgid "Nepali (Nepal)"
+msgstr "Nepali (Nepal)"
+
+msgid "No association."
+msgstr "関連付けはありません。"
+
+msgid "Norwegian Bokmål"
+msgstr "Norwegian Bokma<unk>"
+
+msgid "Norwegian Bokmål (Norway)"
+msgstr "Norwegian Bokmaphel (Norway)"
+
+msgid "Norwegian Nynorsk"
+msgstr "Norwegian Nynorsk"
+
+msgid "Norwegian Nynorsk (Norway)"
+msgstr "ノルウェー語ニノルスク (ノルウェー)"
+
+msgid "Not completed."
+msgstr "未完了"
+
+msgid "Not seen."
+msgstr "見えません。"
+
+msgid "NOT SIGN"
+msgstr "NOT SIGN"
+
+msgid "NUMBER SIGN"
+msgstr "番号の表示"
+
+msgid "Ogg Vorbis audio"
+msgstr "Ogg Vorbis音声"
+
+msgid "Ogg Vorbis video"
+msgstr "Ogg Vorbis動画"
+
+msgid "Ok"
+msgstr "OK"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Open accessibility panel"
+msgstr "ユーザー補助パネルを開く"
+
+msgid "OpenDocument Database"
+msgstr "OpenDocumentデータベース"
+
+msgid "OpenDocument Presentation"
+msgstr "OpenDocumentプレゼンテーション"
+
+msgid "OpenDocument spreadsheet document"
+msgstr "OpenDocument スプレッドシート"
+
+msgid "OpenDocument text document"
+msgstr "OpenDocument テキスト文書"
+
+msgid "OpenDocument Text Template"
+msgstr "OpenDocument Text テンプレート"
+
+msgid "option %d of %d"
+msgstr ""
+
+msgid "option %d of %d."
+msgstr "オプション %d の %d です。"
+
+msgid "option %s"
+msgstr "オプション %s"
+
+msgid "Ordered hotspot %d has been unordered."
+msgstr "注文されたホットスポット %d は注文されていません。"
+
+msgid "Ordered hotspot %d."
+msgstr "注文されたホットスポット %d."
+
+msgid "Oriya"
+msgstr "Oriya"
+
+msgid "Oval"
+msgstr "Oval"
+
+msgid "Overview"
+msgstr "概要"
+
+msgid "Part"
+msgstr "パート"
+
+msgid "Partial."
+msgstr "部分的に。"
+
+msgid "Pascal file"
+msgstr "Pascalファイル"
+
+msgid "Pashto (Afghanistan)"
+msgstr "Pashto (アフガニスタン)"
+
+msgid "PDF file"
+msgstr "PDFファイル"
+
+msgid "PERCENT SIGN"
+msgstr "PERCENT SIGN"
+
+msgid "Persian"
+msgstr "ペルシャ語"
+
+msgid "PILCROW SIGN"
+msgstr "ピルクロウのサイン"
+
+msgid "Plain text"
+msgstr "テキスト"
+
+msgid "Please confirm you want to leave the test."
+msgstr "テストを終了してよろしいですか？"
+
+msgid "Please launch your test again or contact your administrator."
+msgstr "テストを再度起動するか、管理者に問い合わせてください。"
+
+msgid "Please provide a valid answer."
+msgstr "正しい回答を入力してください。"
+
+msgid "Please try again."
+msgstr "もう一度やり直してください。"
+
+msgid "Please wait while booklet export is in progress"
+msgstr "ブックレットのエクスポートが進行中です。しばらくお待ちください"
+
+msgid "PLUS SIGN"
+msgstr "プラスのサイン"
+
+msgid "PNG image"
+msgstr "PNG画僧"
+
+msgid "Polish"
+msgstr "ポーランド語"
+
+msgid "Polish (Poland)"
+msgstr "ポーランド語（ポーランド）"
+
+msgid "Portuguese"
+msgstr "ポルトガル語"
+
+msgid "Portuguese (Brazil)"
+msgstr "ポルトガル語 (ブラジル)"
+
+msgid "Portuguese (Portugal)"
+msgstr "ポルトガル語 (ポルトガル)"
+
+msgid "Position %d."
+msgstr "%d を配置します。"
+
+msgid "POUND SIGN"
+msgstr "POUND SIGN"
+
+msgid "press enter or space to deselect"
+msgstr "Enterかスペースを押して選択を解除します"
+
+msgid "Press enter or space to grab and browse the answer area."
+msgstr "Enterキーまたはスペースを押して、回答領域をつかみ、閲覧します。"
+
+msgid "Press enter or space to grab."
+msgstr "Enterキーまたはスペースを押して取得します。"
+
+msgid "Press enter or space to grab. To move to next available answer, use the arrow keys."
+msgstr "Enterまたはスペースを押して取得します。次の回答に移動するには、矢印キーを使用します。"
+
+msgid "Press enter or space to order to position %d."
+msgstr "%d を配置するにはEnterまたはスペースを押します。"
+
+msgid "Press enter or space to place down."
+msgstr "Enter キーまたはスペースを押して下に配置します。"
+
+msgid "press enter or space to select"
+msgstr "Enter キーまたはスペースを押して選択"
+
+msgid "Press enter or space to unorder."
+msgstr "Enter キーまたはスペースを押して順序を外します。"
+
+msgid "Press escape to cancel."
+msgstr "エスケープを押してキャンセルします。"
+
+msgid "Print"
+msgstr "印刷"
+
+msgid "Punjabi"
+msgstr "Punjabi"
+
+msgid "Question %d"
+msgstr "Question %d"
+
+msgid "Question %d."
+msgstr "Question %d."
+
+msgid "QUESTION MARK"
+msgstr "クエスチョンマーク"
+
+msgid "Quicktime video"
+msgstr "Quicktimeビデオ"
+
+msgid "QUOTATION MARK"
+msgstr "見積もりマーク"
+
+msgid "RAR archive"
+msgstr "RARアーカイブ"
+
+msgid "Read Aloud"
+msgstr "音声読み上げ"
+
+msgid "Read aloud not available"
+msgstr "音声読み上げは利用できません"
+
+msgid "Read aloud tool. To close, press enter or space"
+msgstr "読み上げツールです。閉じるには、Enterまたはスペースを押します"
+
+msgid "Read aloud tool. To open, press enter or space"
+msgstr "読み上げツール。開くには、Enter キーまたはスペースを押します。"
+
+msgid "RealMedia file"
+msgstr "RealMediaファイル"
+
+msgid "Rectangle"
+msgstr "矩形"
+
+msgid "REGISTERED SIGN"
+msgstr "登録済みのサイン"
+
+msgid "Restart now"
+msgstr "今すぐ再起動"
+
+msgid "Return %s to the available options"
+msgstr "%s を利用可能なオプションに戻す"
+
+msgid "Return %s to the available options."
+msgstr "%s を利用可能なオプションに戻します。"
+
+msgid "Review my answers"
+msgstr "私の回答を確認する"
+
+msgid "Rich Text Format file"
+msgstr "リッチテキストファイル"
+
+msgid "RIGHT CURLY BRACKET"
+msgstr "右のクロッキーのブレスレット"
+
+msgid "RIGHT DOUBLE QUOTATION MARK"
+msgstr "右ダブルクォーテーションマーク"
+
+msgid "RIGHT PARENTHESIS"
+msgstr "右揃え"
+
+msgid "RIGHT SINGLE QUOTATION MARK"
+msgstr "右のシングルクォーテーションマーク"
+
+msgid "RIGHT SQUARE BRACKET"
+msgstr "右側のスクエアブラケットformat@@0"
+
+msgid "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr "右点ダブル角度クォーテーションマーク"
+
+msgid "RIGHTWARDS ARROW"
+msgstr "右向きの矢印キー"
+
+msgid "RIGHTWARDS DOUBLE ARROW"
+msgstr "右向きの矢印を表示"
+
+msgid "Romanian"
+msgstr "ルーマニア語"
+
+msgid "Romanian (Romania)"
+msgstr "ルーマニア語（ルーマニア語）"
+
+msgid "Russian"
+msgstr "ロシア語"
+
+msgid "Russian (Russia)"
+msgstr "ロシア語（ロシア）"
+
+msgid "Saving failed"
+msgstr "保存に失敗しました"
+
+msgid "Scratchpad"
+msgstr "スクラッチパッド"
+
+msgid "SECTION SIGN"
+msgstr "SECTION SIGN"
+
+msgid "Seen."
+msgstr "見られた"
+
+msgid "Select"
+msgstr "選択"
+
+msgid "selected toggle button"
+msgstr "選択した切り替えボタン"
+
+msgid "SEMICOLON"
+msgstr "SEMICOLON"
+
+msgid "Serbian"
+msgstr "セルビア語"
+
+msgid "Serbian (Serbia)"
+msgstr "Serbian (Serbia)"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Sibelius music notation"
+msgstr "Sibelius楽譜の表示"
+
+msgid "SINGLE HIGH-REVERSED-9 QUOTATION MARK"
+msgstr "シングルハイライト-9クォーテーションマーク"
+
+msgid "SINGLE LOW-9 QUOTATION MARK"
+msgstr "シングルLOW-9 クォテーションマーク"
+
+msgid "Sinhala"
+msgstr "シンハラ語"
+
+msgid "Sinhala (Sri Lanka)"
+msgstr "Sinhala (Sri Lanka)"
+
+msgid "Skip the question"
+msgstr "質問をスキップ"
+
+msgid "Slovak"
+msgstr "スロバキア語"
+
+msgid "Slovak (Slovakia)"
+msgstr "Slovak (Slovakia)"
+
+msgid "Slovenian"
+msgstr "Slovenian"
+
+msgid "Slovenian (Slovenia)"
+msgstr "Slovenian (Slovenia)"
+
+msgid "Small brush"
+msgstr "小さなブラシ"
+
+msgid "SOLIDUS"
+msgstr "ソリドゥス"
+
+msgid "Somali (Somalia)"
+msgstr "Somali (Somalia)"
+
+msgid "Sorani (Iraq)"
+msgstr "Sorani(イラク)"
+
+msgid "Sorry, this item cannot be previewed. Please contact your administrator."
+msgstr "申し訳ありませんが、このアイテムはプレビューできません。管理者に問い合わせてください。"
+
+msgid "Sorry, this test cannot be previewed. Please contact your administrator."
+msgstr "申し訳ありませんが、このテストはプレビューできません。管理者に問い合わせてください。"
+
+msgid "Spanish"
+msgstr "スペイン語"
+
+msgid "Spanish (Argentina)"
+msgstr "スペイン語(アルゼンチン)"
+
+msgid "Spanish (Mexico)"
+msgstr "スペイン語（メキシコ）"
+
+msgid "Spanish (Spain)"
+msgstr "スペイン語（スペイン）"
+
+msgid "Stay"
+msgstr "Stay"
+
+msgid "Storing digital video data on a computer game"
+msgstr "ビデオデータをコンピュータゲームに保存する"
+
+msgid "Submit and proceed"
+msgstr "提出して続ける"
+
+msgid "Submit the Test"
+msgstr "テストを送信"
+
+msgid "Submit this part"
+msgstr "このパートを送信"
+
+msgid "SUPERSCRIPT ONE"
+msgstr "サブスクリプション1"
+
+msgid "SUPERSCRIPT THREE"
+msgstr "3つのスーパースクリップ"
+
+msgid "SUPERSCRIPT TWO"
+msgstr "スーパースクリップ 2"
+
+msgid "SVG image"
+msgstr "SVG画像"
+
+msgid "Swahili"
+msgstr "スワヒリ語"
+
+msgid "Swahili (Kenya)"
+msgstr "スワヒリ語(ケニア)"
+
+msgid "Swedish"
+msgstr "スウェーデン語"
+
+msgid "Swedish (Sweden)"
+msgstr "スウェーデン語 (スウェーデン)"
+
+msgid "Tagalog (Philippines)"
+msgstr "Tagalog (Philippines)"
+
+msgid "Tagged image file"
+msgstr "タグ付き画像"
+
+msgid "Tamil"
+msgstr "Tamil"
+
+msgid "Tamil (India)"
+msgstr "タミル語(インド)"
+
+#, tao-public
+msgid "taoTestPreviewUILoader"
+msgstr "taoTestPreviewUILoader"
+
+msgid "Telugu"
+msgstr "Telugu"
+
+msgid "Telugu (India)"
+msgstr "テルグ語（インド）"
+
+#, tao-public
+msgid "Template"
+msgstr "テンプレート"
+
+msgid "Test Configuration"
+msgstr "テストの構成"
+
+msgid "Test Navigation"
+msgstr "テストナビゲーション"
+
+msgid "Test paused"
+msgstr "テストを一時停止しました"
+
+msgid "Test terminated"
+msgstr "テスト終了"
+
+msgid "TeX file"
+msgstr "TeXファイル"
+
+msgid "Text"
+msgstr "テキスト"
+
+msgid "Text document file format (Staroffice)"
+msgstr "テキストファイル (Staroffice)"
+
+msgid "Thai"
+msgstr "タイ語"
+
+msgid "Thai (Thailand)"
+msgstr "タイ (タイ)"
+
+msgid "The administrator reset your test, you need to start again."
+msgstr "管理者がテストをリセットしました。再度開始する必要があります。"
+
+msgid "The association between %s and %s has been deleted."
+msgstr "%s と %s の関連付けが削除されました。"
+
+msgid "the overview of all %d questions"
+msgstr "すべての %d 質問の概要"
+
+msgid "The server has sent an empty response"
+msgstr "サーバは空のレスポンスを送信しました。"
+
+msgid "The time limit for the test has been reached."
+msgstr "テストの時間制限に達しました。"
+
+msgid "The time limit for this item has been reached."
+msgstr "このアイテムの制限時間に達しました。"
+
+msgid "The time limit for this part has been reached."
+msgstr "このパーツの制限時間に達しました。"
+
+msgid "The time limit for this section has been reached."
+msgstr "このセクションの制限時間に達しました。"
+
+msgid "There is no item %s in the testMap!"
+msgstr "テストマップに %s アイテムはありません！"
+
+msgid "This test needs to be taken in full screen mode"
+msgstr "このテストはフルスクリーンモードで受けてください"
+
+msgid "Tigrinya (Eritrea)"
+msgstr "Tigrinya (Eritrea)"
+
+msgid "TILDE"
+msgstr "TIL"
+
+msgid "Time has run out for this question"
+msgstr "この質問の時間がなくなりました"
+
+msgid "Time has run out for this question's section"
+msgstr "この質問のセクションの時間切れです"
+
+msgid "Timed out."
+msgstr "タイムアウトしました。"
+
+msgid "To browse other groups use the arrow keys."
+msgstr "他のグループを閲覧するには、矢印キーを使用します。"
+
+msgid "To move to next available answer, use the arrow keys."
+msgstr "次の回答に移動するには、矢印キーを使用します。"
+
+msgid "To move to next available hotspot, use the arrow keys."
+msgstr "次の利用可能なホットスポットに移動するには、矢印キーを使用します。"
+
+msgid "to move to next available option, use the arrow keys"
+msgstr "次のオプションに移動するには、矢印キーを使用します。"
+
+msgid "To move to next available option, use the arrow keys."
+msgstr "次の利用可能なオプションに移動するには、矢印キーを使用します。"
+
+msgid "Toggle button."
+msgstr "切り替えボタン。"
+
+msgid "Toolbox & Configuration"
+msgstr "ツールボックスと設定"
+
+msgid "TRADE MARK SIGN"
+msgstr "トレードマークのサイン"
+
+msgid "Turkish"
+msgstr "トルコ語"
+
+msgid "Turkish (Turkey)"
+msgstr "トルコ語 (トルコ)"
+
+msgid "Ukrainian"
+msgstr "ウクライナ語"
+
+msgid "Ukrainian (Ukraine)"
+msgstr "ウクライナ語 (ウクライナ)"
+
+msgid "unanswered"
+msgstr "未回答"
+
+msgid "UNIX Compressed Archive File"
+msgstr "UNIX圧縮アーカイブファイル"
+
+msgid "Unordered hotspot %d."
+msgstr "注文されていないホットスポット %d."
+
+msgid "unselected toggle button"
+msgstr "選択されていない切り替えボタン"
+
+msgid "Uploaded image"
+msgstr "アップロードされた画像"
+
+msgid "Urdu"
+msgstr "ウルドゥー語"
+
+msgid "Urdu (India)"
+msgstr "ウルドゥー語（インド）"
+
+msgid "Urdu (Pakistan)"
+msgstr "Urdu (パキスタン)"
+
+msgid "Uyghur (China)"
+msgstr "ウイグル語 (中国)"
+
+msgid "Uzbek"
+msgstr "Uzbek"
+
+msgid "VERTICAL LINE"
+msgstr "垂直ライン"
+
+msgid "Vietnamese"
+msgstr "Vietnamese"
+
+msgid "Vietnamese (Vietnam)"
+msgstr "Vietnamese (Vietnam)"
+
+msgid "VULGAR FRACTION ONE HALF"
+msgstr "Vulgar fraction one half"
+
+msgid "VULGAR FRACTION ONE QUARTER"
+msgstr "Vulgar fraction one quarter"
+
+msgid "VULGAR FRACTION THREE QUARTERS"
+msgstr "3次四角形のヴルガー"
+
+msgid "WAV audio"
+msgstr "WAVオーディオ"
+
+msgid "WebM audio"
+msgstr "WebMオーディオ"
+
+msgid "WebM video"
+msgstr "WebMビデオ"
+
+msgid "Welsh"
+msgstr "ウェールズ語"
+
+msgid "Welsh (United Kingdom)"
+msgstr "ウェールズ（イギリス）"
+
+msgid "White On Black"
+msgstr "白色オンブラック"
+
+msgid "White On Blue"
+msgstr "青色の白"
+
+msgid "Windows help file"
+msgstr "Windows helpファイル"
+
+msgid "Windows Media audio"
+msgstr "Windows Mediaオーディア"
+
+msgid "Windows Media file (metafile)"
+msgstr "Windows Mediaファイル (metafile)"
+
+msgid "Windows Media video"
+msgstr "Windows Mediaビデオ"
+
+msgid "Write Document"
+msgstr "文書を書く"
+
+msgid "XML file"
+msgstr "XMLファイル"
+
+msgid "Yellow On Black"
+msgstr "黄色のオンブラック"
+
+msgid "Yellow On Blue"
+msgstr "黄色の青色"
+
+msgid "YEN SIGN"
+msgstr "YEN SIGN"
+
+msgid "You can place up to %d answers"
+msgstr "%d 回答まで配置できます"
+
+msgid "You can select up to %d choices"
+msgstr "%d の選択肢まで選択できます"
+
+msgid "You have %d attempts left for this question"
+msgstr "この質問には、 %d 回の試行が残っています。"
+
+msgid "You have %s left to finish the test"
+msgstr "テスト終了まで残り  %s  です"
+
+msgid "You have changed your answer since your last attempt."
+msgstr "最後の試行から回答を変更しました。"
+
+msgid "You have not made any attempt yet with your answer."
+msgstr "あなたはまだあなたの答えを試みていません。"
+
+msgid "You have reached the end of the test. Are you sure you want to submit the test for scoring?"
+msgstr "テストが終了しました。スコアのためにテストを送信してもよろしいですか？"
+
+msgid "You must make a maximum of %d associations"
+msgstr "選択できる組み合わせは最大 %d つまでです。"
+
+msgid "You must make a maximum of 1 association"
+msgstr "選択できる組み合わせは1つのみです。"
+
+msgid "You must make at least %d associations"
+msgstr "少なくとも %d の関連付けを作成する必要があります"
+
+msgid "You must make at least 1 association"
+msgstr "少なくとも 1 つの関連付けを作成する必要があります。"
+
+msgid "You must make at least 1 association and a maximum of %d"
+msgstr "組み合わせを1つ以上、%d つ以下で選択してください。"
+
+msgid "You must make exactly %d associations"
+msgstr "%d の関連付けを正確に行う必要があります"
+
+msgid "You must make exactly 1 association"
+msgstr "1 つの関連付けを作成する必要があります。"
+
+msgid "You must pick a maximum of %d choices"
+msgstr "最大 %d つまで選択できます。"
+
+msgid "You must pick a maximum of 1 choice"
+msgstr "1つのみ選択してください。"
+
+msgid "You must pick at least %d choices"
+msgstr "少なくとも %d の選択肢を選択する必要があります"
+
+msgid "You must pick at least %d choices and a maximum of %d"
+msgstr "%d つ以上、%d つ以下で選択してください。"
+
+msgid "You must pick at least 1 choice"
+msgstr "少なくとも 1 つの選択肢を選択する必要があります"
+
+msgid "You must pick at least 1 choice and a maximum of %d"
+msgstr "1つ以上、%d つ以下で選択してください。"
+
+msgid "You must pick exactly %d choices"
+msgstr "%d の選択肢を正確に選択する必要があります"
+
+msgid "You must pick exactly 1 choice"
+msgstr "あなたはちょうど1つの選択肢を選択する必要があります"
+
+msgid "You need to place %d answers"
+msgstr ""
+
+msgid "You need to place at least %d answers"
+msgstr "少なくとも %d 回答を入力する必要があります"
+
+msgid "You need to place from %d to %d answers"
+msgstr "%d から %d Answers に配置する必要があります"
+
+msgid "You need to restart the test"
+msgstr "テストを再起動する必要があります"
+
+msgid "You need to select %d choices"
+msgstr "%d の選択肢を選択する必要があります"
+
+msgid "You need to select at least %d choices"
+msgstr "少なくとも %d の選択肢を選択する必要があります"
+
+msgid "You need to select from %d to %d choices"
+msgstr "%d から %d の選択肢から選択する必要があります"
+
+msgid "You will be able to navigate away once you answer the question."
+msgstr "あなたが質問に答えると、あなたは離れてナビゲートすることができます。"
+
+msgid "You won't be able to go back to review or change your answers after submission."
+msgstr "提出後に回答を確認したり変更したりすることはできません。"
+
+msgid "Your answer is not valid."
+msgstr "あなたの回答は無効です。"
+
+msgid "Your answer or parts of it are not valid."
+msgstr "回答またはその一部が無効です。"
+
+msgid "Your test and its timer have been paused by proctor."
+msgstr "テストとタイマーはプロクターによって一時停止されました。"
+
+msgid "Your test has been paused by the proctor."
+msgstr "あなたのテストはプロクターによって一時停止されました。"
+
+msgid "Your test has been terminated by the proctor and your answers have been submitted."
+msgstr "あなたのテストはプロクターによって終了し、あなたの答えが提出されました。"
+
+msgid "ZIP archive"
+msgstr "ZIPアーカイブ"
+
+msgid "Zulu"
+msgstr "Zulu"
+
+msgid "Zulu (South Africa)"
+msgstr "ズールー（南アフリカ）"
+

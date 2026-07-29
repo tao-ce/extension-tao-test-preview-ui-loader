@@ -1,0 +1,2347 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: TAO 2026.02 LTS\n"
+"PO-Revision-Date: 2026-02-03T15:36:29\n"
+"Last-Translator: TAO Translation Team <translation@tao.lu>\n"
+"MIME-Version: 1.0\n"
+"Language: fi-FI\n"
+"sourceLanguage: en-US\n"
+"targetLanguage: fi-FI\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../../\n"
+"X-Poedit-KeywordsList: __\n"
+"X-Poedit-SearchPath-0: .\n"
+
+msgid "%d days"
+msgstr ""
+
+msgid "%d hours"
+msgstr ""
+
+msgid "%d minutes"
+msgstr ""
+
+msgid "%d second"
+msgstr ""
+
+msgid "%d seconds"
+msgstr ""
+
+msgid "%dd"
+msgstr ""
+
+msgid "%dh"
+msgstr ""
+
+msgid "%dmin"
+msgstr ""
+
+msgid "%ds"
+msgstr ""
+
+msgid "%s gap %d, filled with %s"
+msgstr ""
+
+msgid "%s gap %d. Empty"
+msgstr ""
+
+msgid "%s gap %d. Partially filled"
+msgstr ""
+
+msgid "%s has been placed in %s (group %d)."
+msgstr ""
+
+msgid "%s has been removed from %s."
+msgstr ""
+
+msgid "%s has been returned to available options"
+msgstr ""
+
+msgid "%s has been returned to the available options."
+msgstr ""
+
+msgid "%s has not been placed."
+msgstr ""
+
+msgid "%s of extra time granted"
+msgstr ""
+
+msgid "%s option %d"
+msgstr ""
+
+msgid "%s option %d has not been placed."
+msgstr ""
+
+msgid "%s. Max associations reached. %s"
+msgstr ""
+
+msgid "1 day"
+msgstr ""
+
+msgid "1 hour"
+msgstr ""
+
+msgid "1 minute"
+msgstr ""
+
+msgid "7-zip archive"
+msgstr ""
+
+msgid "AAC audio"
+msgstr ""
+
+msgid "ACUTE ACCENT"
+msgstr ""
+
+msgid "Adobe Flash file"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
+msgid "Afrikaans (Suid-Afrika)"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
+
+msgid "Albanian (Albania)"
+msgstr ""
+
+msgid "All attempts have been used for this question"
+msgstr ""
+
+msgid "all audios"
+msgstr ""
+
+msgid "all images"
+msgstr ""
+
+msgid "all videos"
+msgstr ""
+
+msgid "ALMOST EQUAL TO"
+msgstr ""
+
+msgid "Amharic"
+msgstr ""
+
+msgid "Amharic (Ethiopia)"
+msgstr ""
+
+msgid "AMPERSAND"
+msgstr ""
+
+msgid "An answer is required"
+msgstr ""
+
+msgid "An answer is required before leaving this question."
+msgstr ""
+
+msgid "An error occurred!"
+msgstr ""
+
+msgid "Answer area is full. To move to the answer area press Tab"
+msgstr ""
+
+msgid "Answer area is full. To move to the answer area press tab."
+msgstr ""
+
+msgid "Answer area is full. To return an answer use the arrow keys."
+msgstr ""
+
+msgid "answered"
+msgstr ""
+
+msgid "APOSTROPHE"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Arabic (Saudi Arabia)"
+msgstr ""
+
+msgid "Arabic (UAE)"
+msgstr ""
+
+msgid "Are you sure you want to skip this question?"
+msgstr ""
+
+msgid "Are you sure you want to submit this part and proceed to the next one?"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
+msgid "Arrows"
+msgstr ""
+
+msgid "Associated with %s."
+msgstr ""
+
+msgid "Association between %s and %s created."
+msgstr ""
+
+msgid "ASTERISK"
+msgstr ""
+
+msgid "Attachments"
+msgstr ""
+
+msgid "Audio Video Interleave"
+msgstr ""
+
+msgid "available %d times."
+msgstr ""
+
+msgid "Awaiting manual scoring."
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Azerbaijani (Azerbaijan)"
+msgstr ""
+
+msgid "Basic Latin"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Belarusian (Belarus)"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bengali (Bangladesh)"
+msgstr ""
+
+msgid "Bengali (India)"
+msgstr ""
+
+msgid "Bitmap image"
+msgstr ""
+
+msgid "BLACK DIAMOND SUIT"
+msgstr ""
+
+msgid "Black On Blue"
+msgstr ""
+
+msgid "Black On Cream"
+msgstr ""
+
+msgid "Black On Magenta"
+msgstr ""
+
+msgid "BLACK RIGHT-POINTING POINTER"
+msgstr ""
+
+msgid "Blue On Yellow"
+msgstr ""
+
+msgid "Bookmarked Question %d."
+msgstr ""
+
+msgid "Bosnian"
+msgstr ""
+
+msgid "Bosnian (Bosnia and Herzegovina)"
+msgstr ""
+
+msgid "BROKEN BAR"
+msgstr ""
+
+msgid "Brush"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Bulgarian (Bulgaria)"
+msgstr ""
+
+msgid "BULLET"
+msgstr ""
+
+msgid "Burmese (Myanmar)"
+msgstr ""
+
+msgid "Button draggable."
+msgstr ""
+
+msgid "Button."
+msgstr ""
+
+msgid "C file"
+msgstr ""
+
+msgid "C++ file"
+msgstr ""
+
+msgid "Calc speadsheet (Staroffice)"
+msgstr ""
+
+msgid "Calculator"
+msgstr ""
+
+msgid "cancelled"
+msgstr ""
+
+msgid "Cascading Style Sheets"
+msgstr ""
+
+msgid "Catalan"
+msgstr ""
+
+msgid "Catalan (Spain)"
+msgstr ""
+
+msgid "CEDILLA"
+msgstr ""
+
+msgid "CENT SIGN"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
+
+msgid "Chinese (China)"
+msgstr ""
+
+msgid "Chinese (Taiwan)"
+msgstr ""
+
+msgid "CIRCUMFLEX ACCENT"
+msgstr ""
+
+msgid "COLON"
+msgstr ""
+
+msgid "COMMERCIAL AT"
+msgstr ""
+
+msgid "Completed."
+msgstr ""
+
+msgid "Compressed tar file"
+msgstr ""
+
+msgid "Continue"
+msgstr ""
+
+msgid "COPYRIGHT SIGN"
+msgstr ""
+
+msgid "Correct."
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
+msgid "Croatian (Croatia)"
+msgstr ""
+
+msgid "CSV file"
+msgstr ""
+
+msgid "CURRENCY SIGN"
+msgstr ""
+
+msgid "Currency Symbols"
+msgstr ""
+
+msgid "Currently %d"
+msgstr ""
+
+msgid "Czech"
+msgstr ""
+
+msgid "Czech (Czech Republic)"
+msgstr ""
+
+msgid "Danish"
+msgstr ""
+
+msgid "Danish (Denmark)"
+msgstr ""
+
+msgid "Dari (Afghanistan)"
+msgstr ""
+
+msgid "Database file"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "DEGREE SIGN"
+msgstr ""
+
+msgid "Delete association between %s and %s."
+msgstr ""
+
+msgid "Deletion failed"
+msgstr ""
+
+msgid "DIAERESIS"
+msgstr ""
+
+msgid "DIGIT EIGHT"
+msgstr ""
+
+msgid "DIGIT FIVE"
+msgstr ""
+
+msgid "DIGIT FOUR"
+msgstr ""
+
+msgid "DIGIT NINE"
+msgstr ""
+
+msgid "DIGIT ONE"
+msgstr ""
+
+msgid "DIGIT SEVEN"
+msgstr ""
+
+msgid "DIGIT SIX"
+msgstr ""
+
+msgid "DIGIT THREE"
+msgstr ""
+
+msgid "DIGIT TWO"
+msgstr ""
+
+msgid "DIGIT ZERO"
+msgstr ""
+
+msgid "Disabled hotspot %d."
+msgstr ""
+
+msgid "disabled toggle button"
+msgstr ""
+
+msgid "Disabled. To move to next available option, use the arrow keys."
+msgstr ""
+
+msgid "Divehi"
+msgstr ""
+
+msgid "DIVISION SIGN"
+msgstr ""
+
+msgid "Document templates (Staroffice)"
+msgstr ""
+
+msgid "DOLLAR SIGN"
+msgstr ""
+
+msgid "DOUBLE LOW-9 QUOTATION MARK"
+msgstr ""
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dutch (Netherlands)"
+msgstr ""
+
+msgid "EM DASH"
+msgstr ""
+
+msgid "EN DASH"
+msgstr ""
+
+msgid "English"
+msgstr ""
+
+msgid "English (Australia)"
+msgstr ""
+
+msgid "English (India)"
+msgstr ""
+
+msgid "English (United Kingdom)"
+msgstr ""
+
+msgid "English (United States)"
+msgstr ""
+
+msgid "Enhanced metafile"
+msgstr ""
+
+msgid "EQUALS SIGN"
+msgstr ""
+
+msgid "Eraser"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Estonian (Estonia)"
+msgstr ""
+
+msgid "EURO SIGN"
+msgstr ""
+
+msgid "EXCLAMATION MARK"
+msgstr ""
+
+msgid "Exit full screen"
+msgstr ""
+
+msgid "exporting item %d of %d"
+msgstr ""
+
+msgid "Extra time has been removed"
+msgstr ""
+
+msgid "Extra time limit adjusted to %s"
+msgstr ""
+
+msgid "Faroese"
+msgstr ""
+
+msgid "Farsi (Iran)"
+msgstr ""
+
+msgid "FEMININE ORDINAL INDICATOR"
+msgstr ""
+
+msgid "Filipino"
+msgstr ""
+
+msgid "Finish the test"
+msgstr ""
+
+msgid "Finnish"
+msgstr ""
+
+msgid "Finnish (Finland)"
+msgstr ""
+
+msgid "Flash video"
+msgstr ""
+
+msgid "Flowchart-based programming environment & TI Interactive Workbook"
+msgstr ""
+
+msgid "French"
+msgstr ""
+
+msgid "French (Canada)"
+msgstr ""
+
+msgid "French (France)"
+msgstr ""
+
+msgid "Full screen"
+msgstr ""
+
+msgid "FULL STOP"
+msgstr ""
+
+msgid "Galician"
+msgstr ""
+
+msgid "Galician (Spain)"
+msgstr ""
+
+msgid "General Punctuation"
+msgstr ""
+
+msgid "Geogebra data file"
+msgstr ""
+
+msgid "Geometric Shapes"
+msgstr ""
+
+msgid "Georgian"
+msgstr ""
+
+msgid "Georgian (Georgia)"
+msgstr ""
+
+msgid "German"
+msgstr ""
+
+msgid "German (Austria)"
+msgstr ""
+
+msgid "German (Germany)"
+msgstr ""
+
+msgid "German (Switzerland)"
+msgstr ""
+
+msgid "GIF image"
+msgstr ""
+
+msgid "GRAVE ACCENT"
+msgstr ""
+
+msgid "GREATER-THAN SIGN"
+msgstr ""
+
+msgid "Greek"
+msgstr ""
+
+msgid "Greek (Greece)"
+msgstr ""
+
+msgid "Greek and Coptic"
+msgstr ""
+
+msgid "GREEK CAPITAL LETTER OMEGA"
+msgstr ""
+
+msgid "Grey On Green"
+msgstr ""
+
+msgid "group %d."
+msgstr ""
+
+msgid "grouped in %s."
+msgstr ""
+
+msgid "Gujarati"
+msgstr ""
+
+msgid "Gujarati (India)"
+msgstr ""
+
+msgid "GZip Compressed Archive"
+msgstr ""
+
+msgid "Header file with extensionsLabels"
+msgstr ""
+
+msgid "Hebrew"
+msgstr ""
+
+msgid "Hebrew (Israel)"
+msgstr ""
+
+msgid "Highlighter"
+msgstr ""
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hindi (India)"
+msgstr ""
+
+msgid "HORIZONTAL ELLIPSIS"
+msgstr ""
+
+msgid "Hotspot %d has been ordered to position %d."
+msgstr ""
+
+msgid "Hungarian"
+msgstr ""
+
+msgid "Hungarian (Hungary)"
+msgstr ""
+
+msgid "Hypertext markup language"
+msgstr ""
+
+msgid "HYPHEN-MINUS"
+msgstr ""
+
+msgid "I understand"
+msgstr ""
+
+msgid "Icelandic"
+msgstr ""
+
+msgid "If you move away your last answer will be lost when you come back."
+msgstr ""
+
+msgid "Inactive. To move to next available option, use the arrow keys."
+msgstr ""
+
+msgid "Incorrect."
+msgstr ""
+
+msgid "Indonesian"
+msgstr ""
+
+msgid "Indonesian (Indonesia)"
+msgstr ""
+
+msgid "Informational Item."
+msgstr ""
+
+msgid "Interaction %s is not supported in test runner."
+msgstr ""
+
+msgid "INVERTED EXCLAMATION MARK"
+msgstr ""
+
+msgid "INVERTED QUESTION MARK"
+msgstr ""
+
+msgid "Issue with preview item \"%s\": %s"
+msgstr ""
+
+msgid "Italian"
+msgstr ""
+
+msgid "Italian (Italy)"
+msgstr ""
+
+msgid "Item attachment"
+msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Japanese (Japan)"
+msgstr ""
+
+msgid "Javascript code"
+msgstr ""
+
+msgid "JPEG image"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid "Kazakh (Kazakhstan)"
+msgstr ""
+
+msgid "Keep answering"
+msgstr ""
+
+msgid "Keep attempting"
+msgstr ""
+
+msgid "Khmer"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Korean (South Korea)"
+msgstr ""
+
+msgid "Kyrgyz"
+msgstr ""
+
+msgid "Lao"
+msgstr ""
+
+msgid "Large brush"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH BREVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH GRAVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH MACRON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH OGONEK"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH RING ABOVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER A WITH TILDE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER AE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER B"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER C"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER C WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER C WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER C WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER C WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER C WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER D"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER D WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER D WITH STROKE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH BREVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH GRAVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH MACRON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER E WITH OGONEK"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER ENG"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER ETH"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER F"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER G"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER G WITH BREVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER G WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER G WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER G WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER H"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER H WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH BREVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH GRAVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH MACRON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH OGONEK"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER I WITH TILDE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER J"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER K"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER K WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER L"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER L WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER L WITH STROKE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER M"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER N"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER N WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER N WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER N WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER N WITH TILDE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH BREVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH GRAVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH MACRON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH STROKE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER O WITH TILDE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER P"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Q"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER R"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER R WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER R WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER S"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER S WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER S WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER S WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER S WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER T"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER T WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER T WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER T WITH STROKE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER THORN"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH BREVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH GRAVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH MACRON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH OGONEK"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER U WITH TILDE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER V"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER W"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER W WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER X"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Y"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Y WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Y WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Z"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Z WITH ACUTE"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Z WITH CARON"
+msgstr ""
+
+msgid "LATIN CAPITAL LETTER Z WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN CAPITAL LIGATURE OE"
+msgstr ""
+
+msgid "Latin Extended-A"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH BREVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH GRAVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH MACRON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH OGONEK"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH RING ABOVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER A WITH TILDE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER AE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER B"
+msgstr ""
+
+msgid "LATIN SMALL LETTER C"
+msgstr ""
+
+msgid "LATIN SMALL LETTER C WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER C WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER C WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN SMALL LETTER C WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER C WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER D"
+msgstr ""
+
+msgid "LATIN SMALL LETTER D WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER D WITH STROKE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER DOTLESS I"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH BREVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH GRAVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH MACRON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER E WITH OGONEK"
+msgstr ""
+
+msgid "LATIN SMALL LETTER ENG"
+msgstr ""
+
+msgid "LATIN SMALL LETTER ETH"
+msgstr ""
+
+msgid "LATIN SMALL LETTER F"
+msgstr ""
+
+msgid "LATIN SMALL LETTER G"
+msgstr ""
+
+msgid "LATIN SMALL LETTER G WITH BREVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER G WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN SMALL LETTER G WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER G WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER H"
+msgstr ""
+
+msgid "LATIN SMALL LETTER H WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH BREVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH GRAVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH MACRON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH OGONEK"
+msgstr ""
+
+msgid "LATIN SMALL LETTER I WITH TILDE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER J"
+msgstr ""
+
+msgid "LATIN SMALL LETTER K"
+msgstr ""
+
+msgid "LATIN SMALL LETTER K WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN SMALL LETTER L"
+msgstr ""
+
+msgid "LATIN SMALL LETTER L WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN SMALL LETTER L WITH STROKE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER M"
+msgstr ""
+
+msgid "LATIN SMALL LETTER N"
+msgstr ""
+
+msgid "LATIN SMALL LETTER N WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER N WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER N WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN SMALL LETTER N WITH TILDE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH BREVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH DOUBLE ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH GRAVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH MACRON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH STROKE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER O WITH TILDE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER P"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Q"
+msgstr ""
+
+msgid "LATIN SMALL LETTER R"
+msgstr ""
+
+msgid "LATIN SMALL LETTER R WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER R WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER S"
+msgstr ""
+
+msgid "LATIN SMALL LETTER S WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER S WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER S WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN SMALL LETTER S WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER SHARP S"
+msgstr ""
+
+msgid "LATIN SMALL LETTER T"
+msgstr ""
+
+msgid "LATIN SMALL LETTER T WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER T WITH CEDILLA"
+msgstr ""
+
+msgid "LATIN SMALL LETTER T WITH STROKE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER THORN"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH BREVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH DOUBLE ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH GRAVE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH MACRON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH OGONEK"
+msgstr ""
+
+msgid "LATIN SMALL LETTER U WITH TILDE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER V"
+msgstr ""
+
+msgid "LATIN SMALL LETTER W"
+msgstr ""
+
+msgid "LATIN SMALL LETTER W WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER X"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Y"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Y WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Y WITH CIRCUMFLEX"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Y WITH DIAERESIS"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Z"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Z WITH ACUTE"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Z WITH CARON"
+msgstr ""
+
+msgid "LATIN SMALL LETTER Z WITH DOT ABOVE"
+msgstr ""
+
+msgid "LATIN SMALL LIGATURE OE"
+msgstr ""
+
+msgid "Latin-1 Supplement"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
+msgid "Latvian (Latvia)"
+msgstr ""
+
+msgid "Leaving the test window is not allowed"
+msgstr ""
+
+msgid "LEFT CURLY BRACKET"
+msgstr ""
+
+msgid "LEFT DOUBLE QUOTATION MARK"
+msgstr ""
+
+msgid "LEFT PARENTHESIS"
+msgstr ""
+
+msgid "LEFT RIGHT DOUBLE ARROW"
+msgstr ""
+
+msgid "LEFT SINGLE QUOTATION MARK"
+msgstr ""
+
+msgid "LEFT SQUARE BRACKET"
+msgstr ""
+
+msgid "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr ""
+
+msgid "LESS-THAN SIGN"
+msgstr ""
+
+msgid "Letterlike Symbols"
+msgstr ""
+
+msgid "Line"
+msgstr ""
+
+msgid "Line Reader"
+msgstr ""
+
+msgid "List available options."
+msgstr ""
+
+msgid "Lithuanian"
+msgstr ""
+
+msgid "Lithuanian (Lithuania)"
+msgstr ""
+
+msgid "Look at the formula."
+msgstr ""
+
+msgid "LOW LINE"
+msgstr ""
+
+msgid "M4A audio"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Macedonian (North Macedonia)"
+msgstr ""
+
+msgid "MACRON"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malay (Malaysia)"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Malayalam (India)"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
+
+msgid "Marathi (India)"
+msgstr ""
+
+msgid "MASCULINE ORDINAL INDICATOR"
+msgstr ""
+
+msgid "Mathematical Operators"
+msgstr ""
+
+msgid "Maximum choices already reached."
+msgstr ""
+
+msgid "Medium brush"
+msgstr ""
+
+msgid "MICRO SIGN"
+msgstr ""
+
+msgid "Microsoft Excel"
+msgstr ""
+
+msgid "Microsoft Excel binary format"
+msgstr ""
+
+msgid "Microsoft Office Document Imaging"
+msgstr ""
+
+msgid "Microsoft Powerpoint"
+msgstr ""
+
+msgid "Microsoft Powerpoint slideshow"
+msgstr ""
+
+msgid "Microsoft Project file"
+msgstr ""
+
+msgid "Microsoft Visio file"
+msgstr ""
+
+msgid "Microsoft Word"
+msgstr ""
+
+msgid "Microsoft Word template"
+msgstr ""
+
+msgid "Microsoft Works file"
+msgstr ""
+
+msgid "Microsoft XPS file"
+msgstr ""
+
+msgid "MIDDLE DOT"
+msgstr ""
+
+msgid "MIME encapsulation of aggregate HTML documents"
+msgstr ""
+
+msgid "Mind mapping software application (free mind open source)"
+msgstr ""
+
+msgid "Miscellaneous Symbols"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
+
+msgid "Move away"
+msgstr ""
+
+msgid "MP4 video"
+msgstr ""
+
+msgid "MPEG audio"
+msgstr ""
+
+msgid "MPEG video"
+msgstr ""
+
+msgid "MPEG-4 audio file"
+msgstr ""
+
+msgid "MULTIPLICATION SIGN"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+msgid "Nepali (Nepal)"
+msgstr ""
+
+msgid "No association."
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Bokmål (Norway)"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
+msgid "Norwegian Nynorsk (Norway)"
+msgstr ""
+
+msgid "Not completed."
+msgstr ""
+
+msgid "Not seen."
+msgstr ""
+
+msgid "NOT SIGN"
+msgstr ""
+
+msgid "NUMBER SIGN"
+msgstr ""
+
+msgid "Ogg Vorbis audio"
+msgstr ""
+
+msgid "Ogg Vorbis video"
+msgstr ""
+
+msgid "Ok"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "Open accessibility panel"
+msgstr ""
+
+msgid "OpenDocument Database"
+msgstr ""
+
+msgid "OpenDocument Presentation"
+msgstr ""
+
+msgid "OpenDocument spreadsheet document"
+msgstr ""
+
+msgid "OpenDocument text document"
+msgstr ""
+
+msgid "OpenDocument Text Template"
+msgstr ""
+
+msgid "option %d of %d"
+msgstr ""
+
+msgid "option %d of %d."
+msgstr ""
+
+msgid "option %s"
+msgstr ""
+
+msgid "Ordered hotspot %d has been unordered."
+msgstr ""
+
+msgid "Ordered hotspot %d."
+msgstr ""
+
+msgid "Oriya"
+msgstr ""
+
+msgid "Oval"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Part"
+msgstr ""
+
+msgid "Partial."
+msgstr ""
+
+msgid "Pascal file"
+msgstr ""
+
+msgid "Pashto (Afghanistan)"
+msgstr ""
+
+msgid "PDF file"
+msgstr ""
+
+msgid "PERCENT SIGN"
+msgstr ""
+
+msgid "Persian"
+msgstr ""
+
+msgid "PILCROW SIGN"
+msgstr ""
+
+msgid "Plain text"
+msgstr ""
+
+msgid "Please confirm you want to leave the test."
+msgstr ""
+
+msgid "Please launch your test again or contact your administrator."
+msgstr ""
+
+msgid "Please provide a valid answer."
+msgstr ""
+
+msgid "Please try again."
+msgstr ""
+
+msgid "Please wait while booklet export is in progress"
+msgstr ""
+
+msgid "PLUS SIGN"
+msgstr ""
+
+msgid "PNG image"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
+msgid "Polish (Poland)"
+msgstr ""
+
+msgid "Portuguese"
+msgstr ""
+
+msgid "Portuguese (Brazil)"
+msgstr ""
+
+msgid "Portuguese (Portugal)"
+msgstr ""
+
+msgid "Position %d."
+msgstr ""
+
+msgid "POUND SIGN"
+msgstr ""
+
+msgid "press enter or space to deselect"
+msgstr ""
+
+msgid "Press enter or space to grab and browse the answer area."
+msgstr ""
+
+msgid "Press enter or space to grab."
+msgstr ""
+
+msgid "Press enter or space to grab. To move to next available answer, use the arrow keys."
+msgstr ""
+
+msgid "Press enter or space to order to position %d."
+msgstr ""
+
+msgid "Press enter or space to place down."
+msgstr ""
+
+msgid "press enter or space to select"
+msgstr ""
+
+msgid "Press enter or space to unorder."
+msgstr ""
+
+msgid "Press escape to cancel."
+msgstr ""
+
+msgid "Print"
+msgstr ""
+
+msgid "Punjabi"
+msgstr ""
+
+msgid "Question %d"
+msgstr ""
+
+msgid "Question %d."
+msgstr ""
+
+msgid "QUESTION MARK"
+msgstr ""
+
+msgid "Quicktime video"
+msgstr ""
+
+msgid "QUOTATION MARK"
+msgstr ""
+
+msgid "RAR archive"
+msgstr ""
+
+msgid "Read Aloud"
+msgstr ""
+
+msgid "Read aloud not available"
+msgstr ""
+
+msgid "Read aloud tool. To close, press enter or space"
+msgstr ""
+
+msgid "Read aloud tool. To open, press enter or space"
+msgstr ""
+
+msgid "RealMedia file"
+msgstr ""
+
+msgid "Rectangle"
+msgstr ""
+
+msgid "REGISTERED SIGN"
+msgstr ""
+
+msgid "Restart now"
+msgstr ""
+
+msgid "Return %s to the available options"
+msgstr ""
+
+msgid "Return %s to the available options."
+msgstr ""
+
+msgid "Review my answers"
+msgstr ""
+
+msgid "Rich Text Format file"
+msgstr ""
+
+msgid "RIGHT CURLY BRACKET"
+msgstr ""
+
+msgid "RIGHT DOUBLE QUOTATION MARK"
+msgstr ""
+
+msgid "RIGHT PARENTHESIS"
+msgstr ""
+
+msgid "RIGHT SINGLE QUOTATION MARK"
+msgstr ""
+
+msgid "RIGHT SQUARE BRACKET"
+msgstr ""
+
+msgid "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr ""
+
+msgid "RIGHTWARDS ARROW"
+msgstr ""
+
+msgid "RIGHTWARDS DOUBLE ARROW"
+msgstr ""
+
+msgid "Romanian"
+msgstr ""
+
+msgid "Romanian (Romania)"
+msgstr ""
+
+msgid "Russian"
+msgstr ""
+
+msgid "Russian (Russia)"
+msgstr ""
+
+msgid "Saving failed"
+msgstr ""
+
+msgid "Scratchpad"
+msgstr ""
+
+msgid "SECTION SIGN"
+msgstr ""
+
+msgid "Seen."
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "selected toggle button"
+msgstr ""
+
+msgid "SEMICOLON"
+msgstr ""
+
+msgid "Serbian"
+msgstr ""
+
+msgid "Serbian (Serbia)"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Sibelius music notation"
+msgstr ""
+
+msgid "SINGLE HIGH-REVERSED-9 QUOTATION MARK"
+msgstr ""
+
+msgid "SINGLE LOW-9 QUOTATION MARK"
+msgstr ""
+
+msgid "Sinhala"
+msgstr ""
+
+msgid "Sinhala (Sri Lanka)"
+msgstr ""
+
+msgid "Skip the question"
+msgstr ""
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovak (Slovakia)"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Slovenian (Slovenia)"
+msgstr ""
+
+msgid "Small brush"
+msgstr ""
+
+msgid "SOLIDUS"
+msgstr ""
+
+msgid "Somali (Somalia)"
+msgstr ""
+
+msgid "Sorani (Iraq)"
+msgstr ""
+
+msgid "Sorry, this item cannot be previewed. Please contact your administrator."
+msgstr ""
+
+msgid "Sorry, this test cannot be previewed. Please contact your administrator."
+msgstr ""
+
+msgid "Spanish"
+msgstr ""
+
+msgid "Spanish (Argentina)"
+msgstr ""
+
+msgid "Spanish (Mexico)"
+msgstr ""
+
+msgid "Spanish (Spain)"
+msgstr ""
+
+msgid "Stay"
+msgstr ""
+
+msgid "Storing digital video data on a computer game"
+msgstr ""
+
+msgid "Submit and proceed"
+msgstr ""
+
+msgid "Submit the Test"
+msgstr ""
+
+msgid "Submit this part"
+msgstr ""
+
+msgid "SUPERSCRIPT ONE"
+msgstr ""
+
+msgid "SUPERSCRIPT THREE"
+msgstr ""
+
+msgid "SUPERSCRIPT TWO"
+msgstr ""
+
+msgid "SVG image"
+msgstr ""
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swahili (Kenya)"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
+
+msgid "Swedish (Sweden)"
+msgstr ""
+
+msgid "Tagalog (Philippines)"
+msgstr ""
+
+msgid "Tagged image file"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tamil (India)"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
+msgid "Telugu (India)"
+msgstr ""
+
+msgid "Test Configuration"
+msgstr ""
+
+msgid "Test Navigation"
+msgstr ""
+
+msgid "Test paused"
+msgstr ""
+
+msgid "Test terminated"
+msgstr ""
+
+msgid "TeX file"
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "Text document file format (Staroffice)"
+msgstr ""
+
+msgid "Thai"
+msgstr ""
+
+msgid "Thai (Thailand)"
+msgstr ""
+
+msgid "The administrator reset your test, you need to start again."
+msgstr ""
+
+msgid "The association between %s and %s has been deleted."
+msgstr ""
+
+msgid "the overview of all %d questions"
+msgstr ""
+
+msgid "The server has sent an empty response"
+msgstr ""
+
+msgid "The time limit for the test has been reached."
+msgstr ""
+
+msgid "The time limit for this item has been reached."
+msgstr ""
+
+msgid "The time limit for this part has been reached."
+msgstr ""
+
+msgid "The time limit for this section has been reached."
+msgstr ""
+
+msgid "There is no item %s in the testMap!"
+msgstr ""
+
+msgid "This test needs to be taken in full screen mode"
+msgstr ""
+
+msgid "Tigrinya (Eritrea)"
+msgstr ""
+
+msgid "TILDE"
+msgstr ""
+
+msgid "Time has run out for this question"
+msgstr ""
+
+msgid "Time has run out for this question's section"
+msgstr ""
+
+msgid "Timed out."
+msgstr ""
+
+msgid "To browse other groups use the arrow keys."
+msgstr ""
+
+msgid "To move to next available answer, use the arrow keys."
+msgstr ""
+
+msgid "To move to next available hotspot, use the arrow keys."
+msgstr ""
+
+msgid "to move to next available option, use the arrow keys"
+msgstr ""
+
+msgid "To move to next available option, use the arrow keys."
+msgstr ""
+
+msgid "Toggle button."
+msgstr ""
+
+msgid "Toolbox & Configuration"
+msgstr ""
+
+msgid "TRADE MARK SIGN"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkish (Turkey)"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Ukrainian (Ukraine)"
+msgstr ""
+
+msgid "unanswered"
+msgstr ""
+
+msgid "UNIX Compressed Archive File"
+msgstr ""
+
+msgid "Unordered hotspot %d."
+msgstr ""
+
+msgid "unselected toggle button"
+msgstr ""
+
+msgid "Uploaded image"
+msgstr ""
+
+msgid "Urdu"
+msgstr ""
+
+msgid "Urdu (India)"
+msgstr ""
+
+msgid "Urdu (Pakistan)"
+msgstr ""
+
+msgid "Uyghur (China)"
+msgstr ""
+
+msgid "Uzbek"
+msgstr ""
+
+msgid "VERTICAL LINE"
+msgstr ""
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Vietnamese (Vietnam)"
+msgstr ""
+
+msgid "VULGAR FRACTION ONE HALF"
+msgstr ""
+
+msgid "VULGAR FRACTION ONE QUARTER"
+msgstr ""
+
+msgid "VULGAR FRACTION THREE QUARTERS"
+msgstr ""
+
+msgid "WAV audio"
+msgstr ""
+
+msgid "WebM audio"
+msgstr ""
+
+msgid "WebM video"
+msgstr ""
+
+msgid "Welsh"
+msgstr ""
+
+msgid "Welsh (United Kingdom)"
+msgstr ""
+
+msgid "White On Black"
+msgstr ""
+
+msgid "White On Blue"
+msgstr ""
+
+msgid "Windows help file"
+msgstr ""
+
+msgid "Windows Media audio"
+msgstr ""
+
+msgid "Windows Media file (metafile)"
+msgstr ""
+
+msgid "Windows Media video"
+msgstr ""
+
+msgid "Write Document"
+msgstr ""
+
+msgid "XML file"
+msgstr ""
+
+msgid "Yellow On Black"
+msgstr ""
+
+msgid "Yellow On Blue"
+msgstr ""
+
+msgid "YEN SIGN"
+msgstr ""
+
+msgid "You can place up to %d answers"
+msgstr ""
+
+msgid "You can select up to %d choices"
+msgstr ""
+
+msgid "You have %d attempts left for this question"
+msgstr ""
+
+msgid "You have %s left to finish the test"
+msgstr ""
+
+msgid "You have changed your answer since your last attempt."
+msgstr ""
+
+msgid "You have not made any attempt yet with your answer."
+msgstr ""
+
+msgid "You have reached the end of the test. Are you sure you want to submit the test for scoring?"
+msgstr ""
+
+msgid "You must make a maximum of %d associations"
+msgstr ""
+
+msgid "You must make a maximum of 1 association"
+msgstr ""
+
+msgid "You must make at least %d associations"
+msgstr ""
+
+msgid "You must make at least 1 association"
+msgstr ""
+
+msgid "You must make at least 1 association and a maximum of %d"
+msgstr ""
+
+msgid "You must make exactly %d associations"
+msgstr ""
+
+msgid "You must make exactly 1 association"
+msgstr ""
+
+msgid "You must pick a maximum of %d choices"
+msgstr ""
+
+msgid "You must pick a maximum of 1 choice"
+msgstr ""
+
+msgid "You must pick at least %d choices"
+msgstr ""
+
+msgid "You must pick at least %d choices and a maximum of %d"
+msgstr ""
+
+msgid "You must pick at least 1 choice"
+msgstr ""
+
+msgid "You must pick at least 1 choice and a maximum of %d"
+msgstr ""
+
+msgid "You must pick exactly %d choices"
+msgstr ""
+
+msgid "You must pick exactly 1 choice"
+msgstr ""
+
+msgid "You need to place %d answers"
+msgstr ""
+
+msgid "You need to place at least %d answers"
+msgstr ""
+
+msgid "You need to place from %d to %d answers"
+msgstr ""
+
+msgid "You need to restart the test"
+msgstr ""
+
+msgid "You need to select %d choices"
+msgstr ""
+
+msgid "You need to select at least %d choices"
+msgstr ""
+
+msgid "You need to select from %d to %d choices"
+msgstr ""
+
+msgid "You will be able to navigate away once you answer the question."
+msgstr ""
+
+msgid "You won't be able to go back to review or change your answers after submission."
+msgstr ""
+
+msgid "Your answer is not valid."
+msgstr ""
+
+msgid "Your answer or parts of it are not valid."
+msgstr ""
+
+msgid "Your test and its timer have been paused by proctor."
+msgstr ""
+
+msgid "Your test has been paused by the proctor."
+msgstr ""
+
+msgid "Your test has been terminated by the proctor and your answers have been submitted."
+msgstr ""
+
+msgid "ZIP archive"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
+msgid "Zulu (South Africa)"
+msgstr ""
+

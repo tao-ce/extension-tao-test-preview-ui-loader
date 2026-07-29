@@ -63,33 +63,43 @@ define([
 
                     // initialize scale plugin if this is test preview
                     if (resourceType === 'test') {
-                      const areaBroker = runner.getAreaBroker();
-                      const scale = scalePlugin(runner, {
-                        wrapper: areaBroker.getContainer(),
-                        container: areaBroker.getTestRunnerArea()
-                      });
-                      scale.init();
-                      scale.render();
+                        const areaBroker = runner.getAreaBroker();
+                        const scale = scalePlugin(runner, {
+                            wrapper: areaBroker.getContainer(),
+                            container: areaBroker.getTestRunnerArea()
+                        });
+                        scale.init();
+                        scale.render();
 
-                      topBlock = topBlockFactory(window.document.body, {
-                          isTest: resourceType === 'test',
-                          title,
-                          onClose: () => {
-                              runner.finish ? runner.finish() : $(document).trigger('nuipreviewclose');
-                          }
-                      });
+                        topBlock = topBlockFactory(window.document.body, {
+                            isTest: resourceType === 'test',
+                            title,
+                            onClose: () => {
+                                runner.finish ? runner.finish() : $(document).trigger('nuipreviewclose');
+                            }
+                        });
                     }
 
                     // initialize scale plugin if this is item preview
                     if (resourceType === 'item') {
-                      const scale = scalePlugin(runner, {
-                        wrapper: runner.container,
-                        container: $(runner.container).children().first()
-                      });
-                      scale.init();
-                      scale.render();
-                      // Trigger 'enablenav' to make sure the scale plugin API is enabled properly
-                      runner.trigger('enablenav');
+                        const $runnerContainer = $(runner.container);
+                        const $scaleTarget = $runnerContainer.children().first();
+
+                        if (!$scaleTarget.length) {
+                            return;
+                        }
+
+                        if (runner.scalePluginInstance) {
+                            runner.scalePluginInstance.destroy();
+                        }
+                        runner.scalePluginInstance = scalePlugin(runner, {
+                            wrapper: runner.container,
+                            container: $scaleTarget
+                        });
+                        runner.scalePluginInstance.init();
+                        runner.scalePluginInstance.render();
+                        // Trigger 'enablenav' to make sure the scale plugin API is enabled properly
+                        runner.trigger('enablenav');
                     }
                 });
             $(document)

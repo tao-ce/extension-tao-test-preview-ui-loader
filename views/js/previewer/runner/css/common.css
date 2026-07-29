@@ -4,6 +4,6 @@
  * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
  */
 
-.qti-choiceInteraction .selectable-choice-container{display:table;width:100%}.qti-orderInteraction .lists-container:not(.order-single) .height-keeper,.qti-orderInteraction .lists-container:not(.order-single) .sortable-list:not(.orientation-horizontal){display:table}.qti-gapMatchInteraction .qti-flow-container .answer-area{display:table}.player.mode-video{display:table}.qti-item.interacting:not(.writing-mode-vertical-rl){height:fit-content}.qti-item.interacting:not(.writing-mode-vertical-rl)[data-layouts=dualColumnLayout]{height:auto}
+.qti-choiceInteraction .selectable-choice-container{display:table;width:100%}.qti-orderInteraction .lists-container:not(.order-single) .height-keeper,.qti-orderInteraction .lists-container:not(.order-single) .sortable-list:not(.orientation-horizontal){display:table}.qti-gapMatchInteraction .qti-flow-container .answer-area{display:table}.player.mode-video{display:table}.qti-item.interacting:not(.writing-mode-vertical-rl),.qti-item.modalFeedback:not(.writing-mode-vertical-rl){height:fit-content}.qti-item.interacting:not(.writing-mode-vertical-rl)[data-layouts=dualColumnLayout],.qti-item.modalFeedback:not(.writing-mode-vertical-rl)[data-layouts=dualColumnLayout]{height:auto}
 
 /*# sourceMappingURL=common.css.map */

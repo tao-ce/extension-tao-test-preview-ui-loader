@@ -16,7 +16,7 @@ return [
     'name'           => 'taoTestPreviewUILoader',
     'label'          => 'extension-tao-test-preview-ui-loader',
     'description'    => 'Extension that provides test previewer',
-    'license'        => 'GPL-2.0',
+    'license'        => 'AGPL-3.0-only OR LicenseRef-TAO-Commercial-License',
     'author'         => 'Open Assessment Technologies SA',
     'managementRole' => 'http://www.tao.lu/Ontologies/generis.rdf#taoTestPreviewUILoaderManager',
     'acl'            => [

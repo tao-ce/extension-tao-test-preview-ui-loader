@@ -1,0 +1,2365 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: tao-open-source\n"
+"PO-Revision-Date: 2026-02-04 15:55\n"
+"Last-Translator: TAO Translation Team <translation@tao.lu>\n"
+"MIME-Version: 1.0\n"
+"Language: hu\n"
+"sourceLanguage: en-US\n"
+"targetLanguage: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../../\n"
+"X-Poedit-KeywordsList: __\n"
+"X-Poedit-SearchPath-0: .\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: tao-open-source\n"
+"X-Crowdin-Project-ID: 590867\n"
+"X-Crowdin-Language: hu\n"
+"X-Crowdin-File: /[oat-sa.extension-tao-test-preview-ui-loader] develop/locales/en-US/messages.po\n"
+"X-Crowdin-File-ID: 1263\n"
+"Language-Team: Hungarian\n"
+
+msgid "%d days"
+msgstr "%d nap"
+
+msgid "%d hours"
+msgstr "%d óra"
+
+msgid "%d minutes"
+msgstr "%d perc"
+
+msgid "%d second"
+msgstr "%d másodperc"
+
+msgid "%d seconds"
+msgstr "%d másodperc"
+
+msgid "%dd"
+msgstr "%dd"
+
+msgid "%dh"
+msgstr "%dó"
+
+msgid "%dmin"
+msgstr "%dperc"
+
+msgid "%ds"
+msgstr "%ds"
+
+msgid "%s gap %d, filled with %s"
+msgstr "%s rés %d, kitöltve %s-tal"
+
+msgid "%s gap %d. Empty"
+msgstr "%s rés %d. Üres"
+
+msgid "%s gap %d. Partially filled"
+msgstr "%s rés %d. Részben kitöltve"
+
+msgid "%s has been placed in %s (group %d)."
+msgstr "A %s elemet a %s csoportba ( %dcsoport) helyezték el."
+
+msgid "%s has been removed from %s."
+msgstr "%s eltávolításra került a %soldalról."
+
+msgid "%s has been returned to available options"
+msgstr "A %s visszakerült az elérhető opciók közé"
+
+msgid "%s has been returned to the available options."
+msgstr "A %s visszakerült az elérhető opciók közé."
+
+msgid "%s has not been placed."
+msgstr "%s elemet nem helyezték el."
+
+msgid "%s of extra time granted"
+msgstr "%s hosszabbítást kapott"
+
+msgid "%s option %d"
+msgstr "%s opció %d"
+
+msgid "%s option %d has not been placed."
+msgstr "%s A %d opciót nem helyezték el."
+
+msgid "%s. Max associations reached. %s"
+msgstr "%s. Elérte a maximális társítások számát. %s"
+
+msgid "1 day"
+msgstr "1 nap"
+
+msgid "1 hour"
+msgstr "1 óra"
+
+msgid "1 minute"
+msgstr "1 perc"
+
+msgid "7-zip archive"
+msgstr "7 zip archívum"
+
+msgid "AAC audio"
+msgstr "AAC hang"
+
+msgid "ACUTE ACCENT"
+msgstr "ÉLES HANGSÚLY"
+
+msgid "Adobe Flash file"
+msgstr "Adobe Flash fájl"
+
+msgid "Afrikaans"
+msgstr "afrikaans"
+
+msgid "Afrikaans (Suid-Afrika)"
+msgstr "afrikaans (Suid-Afrika)"
+
+msgid "Albanian"
+msgstr "albán"
+
+msgid "Albanian (Albania)"
+msgstr "albán (Albánia)"
+
+msgid "All attempts have been used for this question"
+msgstr "Minden kísérletet felhasználtunk erre a kérdésre"
+
+msgid "all audios"
+msgstr "minden hanganyag"
+
+msgid "all images"
+msgstr "minden kép"
+
+msgid "all videos"
+msgstr "minden videó"
+
+msgid "ALMOST EQUAL TO"
+msgstr "MAJDNEM EGYENLŐ"
+
+msgid "Amharic"
+msgstr "amhara"
+
+msgid "Amharic (Ethiopia)"
+msgstr "amhara (Etiópia)"
+
+msgid "AMPERSAND"
+msgstr "ÁTERJEL"
+
+msgid "An answer is required"
+msgstr "Válasz szükséges"
+
+msgid "An answer is required before leaving this question."
+msgstr "Válasz szükséges a kérdés elhagyása előtt."
+
+msgid "An error occurred!"
+msgstr "Hiba történt!"
+
+msgid "Answer area is full. To move to the answer area press Tab"
+msgstr "A választerület megtelt. A választerületre lépéshez nyomja meg a Tab billentyűt."
+
+msgid "Answer area is full. To move to the answer area press tab."
+msgstr "A választerület megtelt. A választerületre lépéshez nyomja meg a Tab billentyűt."
+
+msgid "Answer area is full. To return an answer use the arrow keys."
+msgstr "A válasz mező megtelt. A válasz visszaküldéséhez használja a nyílbillentyűket."
+
+msgid "answered"
+msgstr "válaszolt"
+
+msgid "APOSTROPHE"
+msgstr "APOSZTRÓF"
+
+msgid "Arabic"
+msgstr "arab"
+
+msgid "Arabic (Saudi Arabia)"
+msgstr "arab (Szaúd-Arábia)"
+
+msgid "Arabic (UAE)"
+msgstr "arab (Egyesült Arab Emírségek)"
+
+msgid "Are you sure you want to skip this question?"
+msgstr "Biztosan kihagyod ezt a kérdést?"
+
+msgid "Are you sure you want to submit this part and proceed to the next one?"
+msgstr "Biztosan beküldi ezt a részt, és folytatja a következővel?"
+
+msgid "Armenian"
+msgstr "örmény"
+
+msgid "Arrows"
+msgstr "Nyilak"
+
+msgid "Associated with %s."
+msgstr "%s-hoz társítva."
+
+msgid "Association between %s and %s created."
+msgstr "%s és %s közötti kapcsolat létrehozva."
+
+msgid "ASTERISK"
+msgstr "CSILLAG"
+
+msgid "Attachments"
+msgstr "Mellékletek"
+
+msgid "Audio Video Interleave"
+msgstr "Audio- és videointerleave"
+
+msgid "available %d times."
+msgstr "elérhető %d alkalommal."
+
+msgid "Awaiting manual scoring."
+msgstr "Manuális pontozásra vár."
+
+msgid "Azerbaijani"
+msgstr "azerbajdzsáni"
+
+msgid "Azerbaijani (Azerbaijan)"
+msgstr "Azerbajdzsán (Azerbajdzsán)"
+
+msgid "Basic Latin"
+msgstr "Alapvető latin"
+
+msgid "Basque"
+msgstr "baszk"
+
+msgid "Belarusian"
+msgstr "fehérorosz"
+
+msgid "Belarusian (Belarus)"
+msgstr "Belarusz (Fehéroroszország)"
+
+msgid "Bengali"
+msgstr "bengáli"
+
+msgid "Bengali (Bangladesh)"
+msgstr "bengáli (Banglades)"
+
+msgid "Bengali (India)"
+msgstr "bengáli (India)"
+
+msgid "Bitmap image"
+msgstr "Bittérképes kép"
+
+msgid "BLACK DIAMOND SUIT"
+msgstr "FEKETE GYÉMÁNT ÖLTÖNY"
+
+msgid "Black On Blue"
+msgstr "Fekete a kéken"
+
+msgid "Black On Cream"
+msgstr "Fekete krémen"
+
+msgid "Black On Magenta"
+msgstr "Fekete a bíborvörösen"
+
+msgid "BLACK RIGHT-POINTING POINTER"
+msgstr "FEKETE JOBBRA MUTATÓ MUTATÓ"
+
+msgid "Blue On Yellow"
+msgstr "Kék a sárgán"
+
+msgid "Bookmarked Question %d."
+msgstr "Könyvjelzővel ellátott kérdés %d."
+
+msgid "Bosnian"
+msgstr "bosnyák"
+
+msgid "Bosnian (Bosnia and Herzegovina)"
+msgstr "bosnyák (Bosznia-Hercegovina)"
+
+msgid "BROKEN BAR"
+msgstr "TÖRÖTT BÁR"
+
+msgid "Brush"
+msgstr "Kefe"
+
+msgid "Bulgarian"
+msgstr "bolgár"
+
+msgid "Bulgarian (Bulgaria)"
+msgstr "bolgár (Bulgária)"
+
+msgid "BULLET"
+msgstr "GOLYÓ"
+
+msgid "Burmese (Myanmar)"
+msgstr "burmai (Mianmar)"
+
+msgid "Button draggable."
+msgstr "Húzható gomb."
+
+msgid "Button."
+msgstr "Gomb."
+
+msgid "C file"
+msgstr "C-fájl"
+
+msgid "C++ file"
+msgstr "C++ fájl"
+
+msgid "Calc speadsheet (Staroffice)"
+msgstr "Calc táblázat (Staroffice)"
+
+msgid "Calculator"
+msgstr "Számológép"
+
+msgid "cancelled"
+msgstr "lemondott"
+
+msgid "Cascading Style Sheets"
+msgstr "Kaszkádos stíluslapok"
+
+msgid "Catalan"
+msgstr "katalán"
+
+msgid "Catalan (Spain)"
+msgstr "katalán (Spanyolország)"
+
+msgid "CEDILLA"
+msgstr "CÉDILLE"
+
+msgid "CENT SIGN"
+msgstr "CENT JEL"
+
+msgid "Chinese"
+msgstr "kínai"
+
+msgid "Chinese (China)"
+msgstr "kínai (Kína)"
+
+msgid "Chinese (Taiwan)"
+msgstr "kínai (Tajvan)"
+
+msgid "CIRCUMFLEX ACCENT"
+msgstr "CIRCUMFLEX ACCENT"
+
+msgid "COLON"
+msgstr "VASTAGBÉL"
+
+msgid "COMMERCIAL AT"
+msgstr "KERESKEDELMI"
+
+msgid "Completed."
+msgstr "Befejezve."
+
+msgid "Compressed tar file"
+msgstr "Tömörített tar fájl"
+
+msgid "Continue"
+msgstr "Folytatás"
+
+msgid "COPYRIGHT SIGN"
+msgstr "SZERZŐI JOG JELZÉS"
+
+msgid "Correct."
+msgstr "Helyes."
+
+msgid "Croatian"
+msgstr "horvát"
+
+msgid "Croatian (Croatia)"
+msgstr "horvát (Horvátország)"
+
+msgid "CSV file"
+msgstr "CSV-fájl"
+
+msgid "CURRENCY SIGN"
+msgstr "VALUTAJEL"
+
+msgid "Currency Symbols"
+msgstr "Valutaszimbólumok"
+
+msgid "Currently %d"
+msgstr "Jelenleg %d"
+
+msgid "Czech"
+msgstr "cseh"
+
+msgid "Czech (Czech Republic)"
+msgstr "cseh (Cseh Köztársaság)"
+
+msgid "Danish"
+msgstr "dán"
+
+msgid "Danish (Denmark)"
+msgstr "dán (Dánia)"
+
+msgid "Dari (Afghanistan)"
+msgstr "Dari (Afganisztán)"
+
+msgid "Database file"
+msgstr "Adatbázisfájl"
+
+msgid "Default"
+msgstr "Alapértelmezett"
+
+msgid "DEGREE SIGN"
+msgstr "FOKJEL"
+
+msgid "Delete association between %s and %s."
+msgstr "Törölje a %s és %sközötti kapcsolatot."
+
+msgid "Deletion failed"
+msgstr "A törlés sikertelen"
+
+msgid "DIAERESIS"
+msgstr "DIERÉZIS"
+
+msgid "DIGIT EIGHT"
+msgstr "NYOLCADIK SZÁMJÁTÉK"
+
+msgid "DIGIT FIVE"
+msgstr "ÖTÖS SZÁMJEL"
+
+msgid "DIGIT FOUR"
+msgstr "NEGYEDIK SZÁMJEL"
+
+msgid "DIGIT NINE"
+msgstr "KILENCEDIK SZÁMJÁTÉK"
+
+msgid "DIGIT ONE"
+msgstr "ELSŐ SZÁMJÚ"
+
+msgid "DIGIT SEVEN"
+msgstr "HETES SZÁMJÁTÉK"
+
+msgid "DIGIT SIX"
+msgstr "HATOS SZÁMJEGY"
+
+msgid "DIGIT THREE"
+msgstr "HÁRMAS SZÁMJEL"
+
+msgid "DIGIT TWO"
+msgstr "KETTŐS SZÁMJEL"
+
+msgid "DIGIT ZERO"
+msgstr "NULLA SZÁMJEL"
+
+msgid "Disabled hotspot %d."
+msgstr "Letiltott hotspot %d."
+
+msgid "disabled toggle button"
+msgstr "letiltott váltógomb"
+
+msgid "Disabled. To move to next available option, use the arrow keys."
+msgstr "Letiltva. A következő elérhető opcióra lépéshez használja a nyílbillentyűket."
+
+msgid "Divehi"
+msgstr "Divehi"
+
+msgid "DIVISION SIGN"
+msgstr "OSZTÓJEL"
+
+msgid "Document templates (Staroffice)"
+msgstr "Dokumentum sablonok (Staroffice)"
+
+msgid "DOLLAR SIGN"
+msgstr "DOLLÁRJEL"
+
+msgid "DOUBLE LOW-9 QUOTATION MARK"
+msgstr "DUPLA ALACSONY 9-ES IDÉZŐJEL"
+
+msgid "Dutch"
+msgstr "holland"
+
+msgid "Dutch (Netherlands)"
+msgstr "Holland (Hollandia)"
+
+msgid "EM DASH"
+msgstr "EM DASH"
+
+msgid "EN DASH"
+msgstr "EN DASH"
+
+msgid "English"
+msgstr "angol"
+
+msgid "English (Australia)"
+msgstr "Angol (Ausztrália)"
+
+msgid "English (India)"
+msgstr "angol (India)"
+
+msgid "English (United Kingdom)"
+msgstr "angol (Egyesült Királyság)"
+
+msgid "English (United States)"
+msgstr "angol (Egyesült Államok)"
+
+msgid "Enhanced metafile"
+msgstr "Bővített metafájl"
+
+msgid "EQUALS SIGN"
+msgstr "Egyenlőségjel"
+
+msgid "Eraser"
+msgstr "Radír"
+
+msgid "Estonian"
+msgstr "észt"
+
+msgid "Estonian (Estonia)"
+msgstr "Észt (Észtország)"
+
+msgid "EURO SIGN"
+msgstr "EURÓ JEL"
+
+msgid "EXCLAMATION MARK"
+msgstr "FELKIÁLTÓJEL"
+
+msgid "Exit full screen"
+msgstr "Kilépés a teljes képernyős módból"
+
+msgid "exporting item %d of %d"
+msgstr "%d / %delem exportálása"
+
+msgid "Extra time has been removed"
+msgstr "Eltávolították a plusz időt"
+
+msgid "Extra time limit adjusted to %s"
+msgstr "A hosszabbítási időkorlát %s-ra módosult"
+
+msgid "Faroese"
+msgstr "feröeri"
+
+msgid "Farsi (Iran)"
+msgstr "perzsa (Irán)"
+
+msgid "FEMININE ORDINAL INDICATOR"
+msgstr "NŐI SORSZÁMJELZŐ"
+
+msgid "Filipino"
+msgstr "filippínó"
+
+msgid "Finish the test"
+msgstr "Fejezd be a tesztet"
+
+msgid "Finnish"
+msgstr "finn"
+
+msgid "Finnish (Finland)"
+msgstr "finn (Finnország)"
+
+msgid "Flash video"
+msgstr "Flash videó"
+
+msgid "Flowchart-based programming environment & TI Interactive Workbook"
+msgstr "Folyamatábra alapú programozási környezet és TI Interactive Workbook"
+
+msgid "French"
+msgstr "francia"
+
+msgid "French (Canada)"
+msgstr "Francia (Kanada)"
+
+msgid "French (France)"
+msgstr "Francia (Franciaország)"
+
+msgid "Full screen"
+msgstr "Teljes képernyő"
+
+msgid "FULL STOP"
+msgstr "PONT"
+
+msgid "Galician"
+msgstr "galíciai"
+
+msgid "Galician (Spain)"
+msgstr "galíciai (Spanyolország)"
+
+msgid "General Punctuation"
+msgstr "Általános írásjelek"
+
+msgid "Geogebra data file"
+msgstr "Geogebra adatfájl"
+
+msgid "Geometric Shapes"
+msgstr "Geometriai alakzatok"
+
+msgid "Georgian"
+msgstr "grúz"
+
+msgid "Georgian (Georgia)"
+msgstr "Grúz (Grúzia)"
+
+msgid "German"
+msgstr "német"
+
+msgid "German (Austria)"
+msgstr "Német (Ausztria)"
+
+msgid "German (Germany)"
+msgstr "Német (Németország)"
+
+msgid "German (Switzerland)"
+msgstr "Német (Svájc)"
+
+msgid "GIF image"
+msgstr "GIF-kép"
+
+msgid "GRAVE ACCENT"
+msgstr "KOMOLY KIEGÉSZÍTÉS"
+
+msgid "GREATER-THAN SIGN"
+msgstr "NAGYOBB JEL"
+
+msgid "Greek"
+msgstr "görög"
+
+msgid "Greek (Greece)"
+msgstr "görög (Görögország)"
+
+msgid "Greek and Coptic"
+msgstr "görög és kopt"
+
+msgid "GREEK CAPITAL LETTER OMEGA"
+msgstr "GÖRÖG NAGYBETŰ OMEGA"
+
+msgid "Grey On Green"
+msgstr "Szürke zölden"
+
+msgid "group %d."
+msgstr "csoport %d."
+
+msgid "grouped in %s."
+msgstr "%ssorban csoportosítva."
+
+msgid "Gujarati"
+msgstr "Gudzsaráti"
+
+msgid "Gujarati (India)"
+msgstr "Gudzsaráti (India)"
+
+msgid "GZip Compressed Archive"
+msgstr "GZip tömörített archívum"
+
+msgid "Header file with extensionsLabels"
+msgstr "Fejlécfájl kiterjesztésekkelCímkék"
+
+msgid "Hebrew"
+msgstr "héber"
+
+msgid "Hebrew (Israel)"
+msgstr "Héber (Izrael)"
+
+msgid "Hello World"
+msgstr "Helló Világ"
+
+msgid "Highlighter"
+msgstr "kiemelő"
+
+msgid "Hindi"
+msgstr "hindi"
+
+msgid "Hindi (India)"
+msgstr "hindi (India)"
+
+msgid "HORIZONTAL ELLIPSIS"
+msgstr "VÍZSZINTES ELLIPSZIS"
+
+msgid "Hotspot %d has been ordered to position %d."
+msgstr "A %d hotspot a %dpozícióba utasították."
+
+msgid "Hungarian"
+msgstr "magyar"
+
+msgid "Hungarian (Hungary)"
+msgstr "magyar (Magyarország)"
+
+msgid "Hypertext markup language"
+msgstr "Hipertext jelölőnyelv"
+
+msgid "HYPHEN-MINUS"
+msgstr "KÖTŐJEL-MÍNUSZ"
+
+msgid "I understand"
+msgstr "Értem"
+
+msgid "Icelandic"
+msgstr "izlandi"
+
+msgid "If you move away your last answer will be lost when you come back."
+msgstr "Ha elmész, az utolsó válaszod elveszik, amikor visszatérsz."
+
+msgid "Inactive. To move to next available option, use the arrow keys."
+msgstr "Inaktív. A következő elérhető opcióra lépéshez használja a nyílbillentyűket."
+
+msgid "Incorrect."
+msgstr "Helytelen."
+
+msgid "Indonesian"
+msgstr "indonéz"
+
+msgid "Indonesian (Indonesia)"
+msgstr "indonéz (Indonézia)"
+
+msgid "Informational Item."
+msgstr "Információs elem."
+
+msgid "Interaction %s is not supported in test runner."
+msgstr "A %s interakció nem támogatott a tesztfuttatóban."
+
+msgid "INVERTED EXCLAMATION MARK"
+msgstr "FORDÍTOTT FELKIÁLTÓJEL"
+
+msgid "INVERTED QUESTION MARK"
+msgstr "FORDÍTOTT KÉRDÉSJEL"
+
+msgid "Issue with preview item \"%s\": %s"
+msgstr "Probléma az előnézeti elemmel: \"%s\": %s"
+
+msgid "Italian"
+msgstr "olasz"
+
+msgid "Italian (Italy)"
+msgstr "Olasz (Olaszország)"
+
+msgid "Item attachment"
+msgstr "Elem melléklete"
+
+msgid "Japanese"
+msgstr "japán"
+
+msgid "Japanese (Japan)"
+msgstr "Japán (Japán)"
+
+msgid "Javascript code"
+msgstr "Javascript kód"
+
+msgid "JPEG image"
+msgstr "JPEG kép"
+
+msgid "Kannada"
+msgstr "kannada"
+
+msgid "Kazakh"
+msgstr "kazah"
+
+msgid "Kazakh (Kazakhstan)"
+msgstr "kazah (Kazahsztán)"
+
+msgid "Keep answering"
+msgstr "Folytasd a válaszadást"
+
+msgid "Keep attempting"
+msgstr "Próbálkozz tovább"
+
+msgid "Khmer"
+msgstr "khmer"
+
+msgid "Korean"
+msgstr "koreai"
+
+msgid "Korean (South Korea)"
+msgstr "Koreai (Dél-Korea)"
+
+msgid "Kyrgyz"
+msgstr "kirgiz"
+
+msgid "Lao"
+msgstr "Lao"
+
+msgid "Large brush"
+msgstr "Nagy ecset"
+
+msgid "LATIN CAPITAL LETTER A"
+msgstr "LATIN NAGYBETŰ A"
+
+msgid "LATIN CAPITAL LETTER A WITH ACUTE"
+msgstr "LATIN NAGYBETŰS A HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER A WITH BREVE"
+msgstr "LATIN NAGYBETŰS A BETŰ RÖVID KIADÁSSAL"
+
+msgid "LATIN CAPITAL LETTER A WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰS A KÖRÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER A WITH DIAERESIS"
+msgstr "LATIN NAGYBETŰS A DIERÉZISSEL"
+
+msgid "LATIN CAPITAL LETTER A WITH GRAVE"
+msgstr "LATIN NAGYBETŰS A GRAVÉ BETŰVEL"
+
+msgid "LATIN CAPITAL LETTER A WITH MACRON"
+msgstr "LATIN NAGYBETŰS A MAKRONNAL"
+
+msgid "LATIN CAPITAL LETTER A WITH OGONEK"
+msgstr "LATIN NAGYBETŰS A OGONEKKAL"
+
+msgid "LATIN CAPITAL LETTER A WITH RING ABOVE"
+msgstr "LATIN NAGYBETŰ A, FELÜLE GYŰRŰVEL"
+
+msgid "LATIN CAPITAL LETTER A WITH TILDE"
+msgstr "LATIN NAGYBETŰ A TILDÉVEL"
+
+msgid "LATIN CAPITAL LETTER AE"
+msgstr "LATIN NAGYBETŰ AE"
+
+msgid "LATIN CAPITAL LETTER B"
+msgstr "LATIN NAGYBETŰ B"
+
+msgid "LATIN CAPITAL LETTER C"
+msgstr "LATIN NAGYBETŰ C"
+
+msgid "LATIN CAPITAL LETTER C WITH ACUTE"
+msgstr "LATIN NAGYBETŰS C HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER C WITH CARON"
+msgstr "LATIN NAGYBETŰ C CARONNAL"
+
+msgid "LATIN CAPITAL LETTER C WITH CEDILLA"
+msgstr "LATIN NAGYBETŰ C CEDILLÁVAL"
+
+msgid "LATIN CAPITAL LETTER C WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ C KÖRÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER C WITH DOT ABOVE"
+msgstr "LATIN NAGYBETŰ C, FELETT PONTTAL"
+
+msgid "LATIN CAPITAL LETTER D"
+msgstr "LATIN NAGYBETŰ D"
+
+msgid "LATIN CAPITAL LETTER D WITH CARON"
+msgstr "LATIN NAGYBETŰ D CARONNAL"
+
+msgid "LATIN CAPITAL LETTER D WITH STROKE"
+msgstr "LATIN NAGYBETŰ D VONATTAL"
+
+msgid "LATIN CAPITAL LETTER E"
+msgstr "LATIN NAGYBETŰ E"
+
+msgid "LATIN CAPITAL LETTER E WITH ACUTE"
+msgstr "LATIN NAGYBETŰS E HATÁSÚ BEÉPZÉSSEL"
+
+msgid "LATIN CAPITAL LETTER E WITH BREVE"
+msgstr "LATIN NAGYBETŰS E BETŰ BREVE-VEL"
+
+msgid "LATIN CAPITAL LETTER E WITH CARON"
+msgstr "LATIN NAGYBETŰ E CARONNAL"
+
+msgid "LATIN CAPITAL LETTER E WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ E KÖRÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER E WITH DIAERESIS"
+msgstr "LATIN NAGYBETŰ E DIERÉZISSEL"
+
+msgid "LATIN CAPITAL LETTER E WITH DOT ABOVE"
+msgstr "LATIN NAGYBETŰ E, FELETT PONTTAL"
+
+msgid "LATIN CAPITAL LETTER E WITH GRAVE"
+msgstr "LATIN NAGYBETŰS E GRAVÉ BETŰVEL"
+
+msgid "LATIN CAPITAL LETTER E WITH MACRON"
+msgstr "LATIN NAGYBETŰ E MAKRONNAL"
+
+msgid "LATIN CAPITAL LETTER E WITH OGONEK"
+msgstr "LATIN NAGYBETŰ E OGONEKKEL"
+
+msgid "LATIN CAPITAL LETTER ENG"
+msgstr "LATIN NAGYBETŰ ANGOL"
+
+msgid "LATIN CAPITAL LETTER ETH"
+msgstr "LATIN NAGYBETŰS ETH"
+
+msgid "LATIN CAPITAL LETTER F"
+msgstr "LATIN NAGYBETŰ F"
+
+msgid "LATIN CAPITAL LETTER G"
+msgstr "LATIN NAGYBETŰ G"
+
+msgid "LATIN CAPITAL LETTER G WITH BREVE"
+msgstr "LATIN NAGYBETŰS G BETŰ BREVE-VEL"
+
+msgid "LATIN CAPITAL LETTER G WITH CEDILLA"
+msgstr "LATIN NAGYBETŰ G CÉDÜLLEL"
+
+msgid "LATIN CAPITAL LETTER G WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ G KÖRÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER G WITH DOT ABOVE"
+msgstr "LATIN NAGYBETŰ G, FELETT PONTTAL"
+
+msgid "LATIN CAPITAL LETTER H"
+msgstr "LATIN NAGYBETŰ H"
+
+msgid "LATIN CAPITAL LETTER H WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ H KÖRÜLT KERÜLT KERÜLETTEL"
+
+msgid "LATIN CAPITAL LETTER I"
+msgstr "LATIN NAGYBETŰ I"
+
+msgid "LATIN CAPITAL LETTER I WITH ACUTE"
+msgstr "LATIN NAGYBETŰ I HATÁSÚ ERŐVEL"
+
+msgid "LATIN CAPITAL LETTER I WITH BREVE"
+msgstr "LATIN NAGYBETŰS I RÖVID KIADÁSSAL"
+
+msgid "LATIN CAPITAL LETTER I WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ I KÖRÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER I WITH DIAERESIS"
+msgstr "LATIN NAGYBETŰ I DIERÉZISSEL"
+
+msgid "LATIN CAPITAL LETTER I WITH DOT ABOVE"
+msgstr "LATIN NAGYBETŰ I, FELETT PONTTAL"
+
+msgid "LATIN CAPITAL LETTER I WITH GRAVE"
+msgstr "LATIN NAGYBETŰS I GRAVÉ BETŰVEL"
+
+msgid "LATIN CAPITAL LETTER I WITH MACRON"
+msgstr "LATIN NAGYBETŰ I MAKRONNAL"
+
+msgid "LATIN CAPITAL LETTER I WITH OGONEK"
+msgstr "LATIN NAGYBETŰ I OGONEKKEL"
+
+msgid "LATIN CAPITAL LETTER I WITH TILDE"
+msgstr "LATIN NAGYBETŰ I TILDE-VEL"
+
+msgid "LATIN CAPITAL LETTER J"
+msgstr "LATIN NAGYBETŰ J"
+
+msgid "LATIN CAPITAL LETTER K"
+msgstr "LATIN NAGYBETŰ K"
+
+msgid "LATIN CAPITAL LETTER K WITH CEDILLA"
+msgstr "LATIN NAGYBETŰ K CÉDÜLLEL"
+
+msgid "LATIN CAPITAL LETTER L"
+msgstr "LATIN NAGYBETŰ L"
+
+msgid "LATIN CAPITAL LETTER L WITH CEDILLA"
+msgstr "LATIN NAGYBETŰ L CEDILLÁVAL"
+
+msgid "LATIN CAPITAL LETTER L WITH STROKE"
+msgstr "LATIN NAGYBETŰ L VONATTAL"
+
+msgid "LATIN CAPITAL LETTER M"
+msgstr "LATIN NAGYBETŰ M"
+
+msgid "LATIN CAPITAL LETTER N"
+msgstr "LATIN NAGYBETŰ N"
+
+msgid "LATIN CAPITAL LETTER N WITH ACUTE"
+msgstr "LATIN NAGYBETŰS N HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER N WITH CARON"
+msgstr "LATIN NAGYBETŰ N CARONNAL"
+
+msgid "LATIN CAPITAL LETTER N WITH CEDILLA"
+msgstr "LATIN NAGYBETŰS N CÉDÜLLÉVEL"
+
+msgid "LATIN CAPITAL LETTER N WITH TILDE"
+msgstr "LATIN NAGYBETŰ N TILDE-VEL"
+
+msgid "LATIN CAPITAL LETTER O"
+msgstr "LATIN NAGYBETŰ O"
+
+msgid "LATIN CAPITAL LETTER O WITH ACUTE"
+msgstr "LATIN NAGYBETŰS O HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER O WITH BREVE"
+msgstr "LATIN NAGYBETŰS O BETŰ BREVE-VEL"
+
+msgid "LATIN CAPITAL LETTER O WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ O KÖRÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER O WITH DIAERESIS"
+msgstr "LATIN NAGYBETŰS O DIERÉZISSEL"
+
+msgid "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE"
+msgstr "LATIN NAGYBETŰ O KETTŐS HÚZAL"
+
+msgid "LATIN CAPITAL LETTER O WITH GRAVE"
+msgstr "LATIN NAGYBETŰS O GRAVÉ BETŰVEL"
+
+msgid "LATIN CAPITAL LETTER O WITH MACRON"
+msgstr "LATIN NAGYBETŰS O MAKRONNAL"
+
+msgid "LATIN CAPITAL LETTER O WITH STROKE"
+msgstr "LATIN NAGYBETŰ O VONATTAL"
+
+msgid "LATIN CAPITAL LETTER O WITH TILDE"
+msgstr "LATIN NAGYBETŰ O TILDE-VEL"
+
+msgid "LATIN CAPITAL LETTER P"
+msgstr "LATIN NAGYBETŰ P"
+
+msgid "LATIN CAPITAL LETTER Q"
+msgstr "LATIN NAGYBETŰ Q"
+
+msgid "LATIN CAPITAL LETTER R"
+msgstr "LATIN NAGYBETŰ R"
+
+msgid "LATIN CAPITAL LETTER R WITH ACUTE"
+msgstr "LATIN NAGYBETŰS R HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER R WITH CARON"
+msgstr "LATIN NAGYBETŰS R CARONNAL"
+
+msgid "LATIN CAPITAL LETTER S"
+msgstr "LATIN NAGYBETŰ S"
+
+msgid "LATIN CAPITAL LETTER S WITH ACUTE"
+msgstr "LATIN NAGYBETŰS S HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER S WITH CARON"
+msgstr "LATIN NAGYBETŰS S CARONNAL"
+
+msgid "LATIN CAPITAL LETTER S WITH CEDILLA"
+msgstr "LATIN NAGYBETŰS S CÉDÜLÁVAL"
+
+msgid "LATIN CAPITAL LETTER S WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ S KÖRÍTÉSSEL"
+
+msgid "LATIN CAPITAL LETTER T"
+msgstr "LATIN NAGYBETŰS T"
+
+msgid "LATIN CAPITAL LETTER T WITH CARON"
+msgstr "LATIN NAGYBETŰS T CARONNAL"
+
+msgid "LATIN CAPITAL LETTER T WITH CEDILLA"
+msgstr "LATIN NAGYBETŰS T CEDILLÁVAL"
+
+msgid "LATIN CAPITAL LETTER T WITH STROKE"
+msgstr "LATIN NAGYBETŰS T VONAL"
+
+msgid "LATIN CAPITAL LETTER THORN"
+msgstr "LATIN NAGYBETŰS TÖVIS"
+
+msgid "LATIN CAPITAL LETTER U"
+msgstr "LATIN NAGYBETŰ U"
+
+msgid "LATIN CAPITAL LETTER U WITH ACUTE"
+msgstr "LATIN NAGYBETŰ U HATÁSÚ BEJELZÉSSEL"
+
+msgid "LATIN CAPITAL LETTER U WITH BREVE"
+msgstr "LATIN NAGYBETŰS U BETŰ BREVE-VEL"
+
+msgid "LATIN CAPITAL LETTER U WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ U KÖRKÖRÖZVE"
+
+msgid "LATIN CAPITAL LETTER U WITH DIAERESIS"
+msgstr "LATIN NAGYBETŰ U DIERÉZISSEL"
+
+msgid "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE"
+msgstr "LATIN NAGYBETŰ U DUPLA HÚZATTAL"
+
+msgid "LATIN CAPITAL LETTER U WITH GRAVE"
+msgstr "LATIN NAGYBETŰS U GRAVÉ BETŰVEL"
+
+msgid "LATIN CAPITAL LETTER U WITH MACRON"
+msgstr "LATIN NAGYBETŰS U MAKRONNAL"
+
+msgid "LATIN CAPITAL LETTER U WITH OGONEK"
+msgstr "LATIN NAGYBETŰS U OGONEKKAL"
+
+msgid "LATIN CAPITAL LETTER U WITH TILDE"
+msgstr "LATIN NAGYBETŰ U TILDÉVEL"
+
+msgid "LATIN CAPITAL LETTER V"
+msgstr "LATIN NAGYBETŰ V"
+
+msgid "LATIN CAPITAL LETTER W"
+msgstr "LATIN NAGYBETŰ W"
+
+msgid "LATIN CAPITAL LETTER W WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ W KÖRÜLT KERÜLT KERÜLETTEL"
+
+msgid "LATIN CAPITAL LETTER X"
+msgstr "LATIN NAGYBETŰ X"
+
+msgid "LATIN CAPITAL LETTER Y"
+msgstr "LATIN NAGYBETŰ Y"
+
+msgid "LATIN CAPITAL LETTER Y WITH ACUTE"
+msgstr "LATIN NAGYBETŰ Y HATÁSÚ BEÉPZÉSSEL"
+
+msgid "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX"
+msgstr "LATIN NAGYBETŰ Y KÖRKÖRÖZVE"
+
+msgid "LATIN CAPITAL LETTER Y WITH DIAERESIS"
+msgstr "LATIN NAGYBETŰ Y DIERÉZISSEL"
+
+msgid "LATIN CAPITAL LETTER Z"
+msgstr "LATIN NAGYBETŰ Z"
+
+msgid "LATIN CAPITAL LETTER Z WITH ACUTE"
+msgstr "LATIN NAGYBETŰ Z HATÁSÚ BEJELZÉSSEL"
+
+msgid "LATIN CAPITAL LETTER Z WITH CARON"
+msgstr "LATIN NAGYBETŰ Z CARONNAL"
+
+msgid "LATIN CAPITAL LETTER Z WITH DOT ABOVE"
+msgstr "LATIN NAGYBETŰ Z, FELETT PONTTAL"
+
+msgid "LATIN CAPITAL LIGATURE OE"
+msgstr "LATIN NAGYBETŰS LIGATURA OE"
+
+msgid "Latin Extended-A"
+msgstr "Latin Extended-A"
+
+msgid "LATIN SMALL LETTER A"
+msgstr "LATIN KIS A BETŰ"
+
+msgid "LATIN SMALL LETTER A WITH ACUTE"
+msgstr "LATIN KIS A BETŰ HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER A WITH BREVE"
+msgstr "LATIN KIS A BETŰ RÖVID KIEGÉSZÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER A WITH CIRCUMFLEX"
+msgstr "LATIN KIS A BETŰ KÖRÜLT KERÜLETTEL"
+
+msgid "LATIN SMALL LETTER A WITH DIAERESIS"
+msgstr "LATIN KIS A BETŰ DIERÉZISSEL"
+
+msgid "LATIN SMALL LETTER A WITH GRAVE"
+msgstr "LATIN KIS A BETŰ GRAVÉ BETŰVEL"
+
+msgid "LATIN SMALL LETTER A WITH MACRON"
+msgstr "LATIN KIS A BETŰ MAKRONNAL"
+
+msgid "LATIN SMALL LETTER A WITH OGONEK"
+msgstr "LATIN KIS A BETŰ OGONEKKAL"
+
+msgid "LATIN SMALL LETTER A WITH RING ABOVE"
+msgstr "LATIN KIS A BETŰ, FELÜLE GYŰRŰVEL"
+
+msgid "LATIN SMALL LETTER A WITH TILDE"
+msgstr "LATIN KIS A BETŰ TILDE-VEL"
+
+msgid "LATIN SMALL LETTER AE"
+msgstr "LATIN KIS BETŰ AE"
+
+msgid "LATIN SMALL LETTER B"
+msgstr "LATIN KIS BETŰ"
+
+msgid "LATIN SMALL LETTER C"
+msgstr "LATIN KIS C BETŰ"
+
+msgid "LATIN SMALL LETTER C WITH ACUTE"
+msgstr "LATIN KIS C BETŰ HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER C WITH CARON"
+msgstr "LATIN KIS C BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER C WITH CEDILLA"
+msgstr "LATIN KIS C BETŰ CEDILLÁVAL"
+
+msgid "LATIN SMALL LETTER C WITH CIRCUMFLEX"
+msgstr "LATIN KIS C BETŰ KÖRÜLT KERÜLETTEL"
+
+msgid "LATIN SMALL LETTER C WITH DOT ABOVE"
+msgstr "LATIN KIS C BETŰ, FELETT PONTTAL"
+
+msgid "LATIN SMALL LETTER D"
+msgstr "LATIN KIS D BETŰ"
+
+msgid "LATIN SMALL LETTER D WITH CARON"
+msgstr "LATIN KIS D BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER D WITH STROKE"
+msgstr "LATIN KIS D BETŰ VONALTAL"
+
+msgid "LATIN SMALL LETTER DOTLESS I"
+msgstr "LATIN KIS BETŰS PONT NÉLKÜLI I"
+
+msgid "LATIN SMALL LETTER E"
+msgstr "LATIN KIS E BETŰ"
+
+msgid "LATIN SMALL LETTER E WITH ACUTE"
+msgstr "LATIN KIS E BETŰ HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER E WITH BREVE"
+msgstr "LATIN KIS E BETŰ BREVE-VEL"
+
+msgid "LATIN SMALL LETTER E WITH CARON"
+msgstr "LATIN KIS E BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER E WITH CIRCUMFLEX"
+msgstr "LATIN KIS E BETŰ KÖRÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER E WITH DIAERESIS"
+msgstr "LATIN KIS E BETŰ DIERÉZISSEL"
+
+msgid "LATIN SMALL LETTER E WITH DOT ABOVE"
+msgstr "LATIN KIS E BETŰ, FELETT PONTTAL"
+
+msgid "LATIN SMALL LETTER E WITH GRAVE"
+msgstr "LATIN KIS E BETŰ GRAVÉ BETŰVEL"
+
+msgid "LATIN SMALL LETTER E WITH MACRON"
+msgstr "LATIN KIS E BETŰ MAKRONNAL"
+
+msgid "LATIN SMALL LETTER E WITH OGONEK"
+msgstr "LATIN KIS E BETŰ OGONEKKAL"
+
+msgid "LATIN SMALL LETTER ENG"
+msgstr "LATIN KIS BETŰS ANGOL"
+
+msgid "LATIN SMALL LETTER ETH"
+msgstr "LATIN KIS BETŰS ETH"
+
+msgid "LATIN SMALL LETTER F"
+msgstr "LATIN KIS F BETŰ"
+
+msgid "LATIN SMALL LETTER G"
+msgstr "LATIN KIS G BETŰ"
+
+msgid "LATIN SMALL LETTER G WITH BREVE"
+msgstr "LATIN KIS G BETŰ BREVE-VEL"
+
+msgid "LATIN SMALL LETTER G WITH CEDILLA"
+msgstr "LATIN KIS G BETŰ CÉDÜLLÉVEL"
+
+msgid "LATIN SMALL LETTER G WITH CIRCUMFLEX"
+msgstr "LATIN KIS G BETŰ KÖRÜLT KERÜLETTEL"
+
+msgid "LATIN SMALL LETTER G WITH DOT ABOVE"
+msgstr "LATIN KIS G BETŰ, FELETT PONTTAL"
+
+msgid "LATIN SMALL LETTER H"
+msgstr "LATIN KIS H BETŰ"
+
+msgid "LATIN SMALL LETTER H WITH CIRCUMFLEX"
+msgstr "LATIN KIS H BETŰ KÖRÜLT KERÜLETTEL"
+
+msgid "LATIN SMALL LETTER I"
+msgstr "LATIN KIS BETŰ I"
+
+msgid "LATIN SMALL LETTER I WITH ACUTE"
+msgstr "LATIN KIS I BETŰ HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER I WITH BREVE"
+msgstr "LATIN KIS I BETŰ BREVE-VEL"
+
+msgid "LATIN SMALL LETTER I WITH CIRCUMFLEX"
+msgstr "LATIN KIS I BETŰ KÖRÜLT KIRÁGGAL"
+
+msgid "LATIN SMALL LETTER I WITH DIAERESIS"
+msgstr "LATIN KIS I BETŰ DIERÉZISSEL"
+
+msgid "LATIN SMALL LETTER I WITH GRAVE"
+msgstr "LATIN KIS I BETŰ GRAVÉ BETŰVEL"
+
+msgid "LATIN SMALL LETTER I WITH MACRON"
+msgstr "LATIN KIS I BETŰ MAKRONNAL"
+
+msgid "LATIN SMALL LETTER I WITH OGONEK"
+msgstr "LATIN KIS I BETŰ OGONEKKAL"
+
+msgid "LATIN SMALL LETTER I WITH TILDE"
+msgstr "LATIN KIS I BETŰ TILDE-VEL"
+
+msgid "LATIN SMALL LETTER J"
+msgstr "LATIN KIS J BETŰ"
+
+msgid "LATIN SMALL LETTER K"
+msgstr "LATIN KIS KETŰ"
+
+msgid "LATIN SMALL LETTER K WITH CEDILLA"
+msgstr "LATIN KIS BETŰ K CEDILLÁVAL"
+
+msgid "LATIN SMALL LETTER L"
+msgstr "LATIN KIS L BETŰ"
+
+msgid "LATIN SMALL LETTER L WITH CEDILLA"
+msgstr "LATIN KIS L BETŰ CEDILLÁVAL"
+
+msgid "LATIN SMALL LETTER L WITH STROKE"
+msgstr "LATIN KIS L BETŰ VONALTAL"
+
+msgid "LATIN SMALL LETTER M"
+msgstr "LATIN KIS M BETŰ"
+
+msgid "LATIN SMALL LETTER N"
+msgstr "LATIN KIS N BETŰ"
+
+msgid "LATIN SMALL LETTER N WITH ACUTE"
+msgstr "LATIN KIS N BETŰ HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER N WITH CARON"
+msgstr "LATIN KIS N BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER N WITH CEDILLA"
+msgstr "LATIN KIS N BETŰ CEDILLÁVAL"
+
+msgid "LATIN SMALL LETTER N WITH TILDE"
+msgstr "LATIN KIS N BETŰ TILDE-VEL"
+
+msgid "LATIN SMALL LETTER O"
+msgstr "LATIN KIS O BETŰ"
+
+msgid "LATIN SMALL LETTER O WITH ACUTE"
+msgstr "LATIN KIS O BETŰ HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER O WITH BREVE"
+msgstr "LATIN KIS O BETŰ BREVE-VEL"
+
+msgid "LATIN SMALL LETTER O WITH CIRCUMFLEX"
+msgstr "LATIN KIS O BETŰ KÖRÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER O WITH DIAERESIS"
+msgstr "LATIN KIS O BETŰ DIERÉZISSEL"
+
+msgid "LATIN SMALL LETTER O WITH DOUBLE ACUTE"
+msgstr "LATIN KIS O BETŰ KETTŐS HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER O WITH GRAVE"
+msgstr "LATIN KIS O BETŰ GRAVÉ BETŰVEL"
+
+msgid "LATIN SMALL LETTER O WITH MACRON"
+msgstr "LATIN KIS O BETŰ MAKRONNAL"
+
+msgid "LATIN SMALL LETTER O WITH STROKE"
+msgstr "LATIN KIS O BETŰ VONATTAL"
+
+msgid "LATIN SMALL LETTER O WITH TILDE"
+msgstr "LATIN KIS O BETŰ TILDE-VEL"
+
+msgid "LATIN SMALL LETTER P"
+msgstr "LATIN KIS P BETŰ"
+
+msgid "LATIN SMALL LETTER Q"
+msgstr "LATIN KIS Q BETŰ"
+
+msgid "LATIN SMALL LETTER R"
+msgstr "LATIN KIS R BETŰ"
+
+msgid "LATIN SMALL LETTER R WITH ACUTE"
+msgstr "LATIN KIS R BETŰ HATÁSÚ HANGULATTAL"
+
+msgid "LATIN SMALL LETTER R WITH CARON"
+msgstr "LATIN KIS R BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER S"
+msgstr "LATIN KIS S BETŰ"
+
+msgid "LATIN SMALL LETTER S WITH ACUTE"
+msgstr "LATIN KIS S BETŰ HATÁSÚ HANGULATTAL"
+
+msgid "LATIN SMALL LETTER S WITH CARON"
+msgstr "LATIN KIS S BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER S WITH CEDILLA"
+msgstr "LATIN KIS S BETŰ CEDILLÁVAL"
+
+msgid "LATIN SMALL LETTER S WITH CIRCUMFLEX"
+msgstr "LATIN KIS S BETŰ KÖRÜLT KERÜLETTEL"
+
+msgid "LATIN SMALL LETTER SHARP S"
+msgstr "LATIN KIS BETŰS SHARP"
+
+msgid "LATIN SMALL LETTER T"
+msgstr "LATIN KIS T BETŰ"
+
+msgid "LATIN SMALL LETTER T WITH CARON"
+msgstr "LATIN KIS T BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER T WITH CEDILLA"
+msgstr "LATIN KIS T BETŰ CEDILLÁVAL"
+
+msgid "LATIN SMALL LETTER T WITH STROKE"
+msgstr "LATIN KIS T BETŰ VONALTAL"
+
+msgid "LATIN SMALL LETTER THORN"
+msgstr "LATIN KIS BETŰS TÖVIS"
+
+msgid "LATIN SMALL LETTER U"
+msgstr "LATIN KIS U BETŰ"
+
+msgid "LATIN SMALL LETTER U WITH ACUTE"
+msgstr "LATIN KIS U BETŰ HATÁSÚ BETÖLTÉSSEL"
+
+msgid "LATIN SMALL LETTER U WITH BREVE"
+msgstr "LATIN KIS U BETŰ BREVE-VEL"
+
+msgid "LATIN SMALL LETTER U WITH CIRCUMFLEX"
+msgstr "LATIN KIS U BETŰ KÖRKÖRÖZÉSSEL"
+
+msgid "LATIN SMALL LETTER U WITH DIAERESIS"
+msgstr "LATIN KIS U BETŰ DIERÉZISSEL"
+
+msgid "LATIN SMALL LETTER U WITH DOUBLE ACUTE"
+msgstr "LATIN KIS U BETŰ KETTŐS HATÁSÚ BEÉPÍTÉSSEL"
+
+msgid "LATIN SMALL LETTER U WITH GRAVE"
+msgstr "LATIN KIS U BETŰ GRAVÉ BETŰVEL"
+
+msgid "LATIN SMALL LETTER U WITH MACRON"
+msgstr "LATIN KIS U BETŰ MAKRONNAL"
+
+msgid "LATIN SMALL LETTER U WITH OGONEK"
+msgstr "LATIN KIS U BETŰ OGONEKKAL"
+
+msgid "LATIN SMALL LETTER U WITH TILDE"
+msgstr "LATIN KIS U BETŰ TILDE-VEL"
+
+msgid "LATIN SMALL LETTER V"
+msgstr "LATIN KIS V BETŰ"
+
+msgid "LATIN SMALL LETTER W"
+msgstr "LATIN KIS W BETŰ"
+
+msgid "LATIN SMALL LETTER W WITH CIRCUMFLEX"
+msgstr "LATIN KIS W BETŰ KÖRÜLT KERÜLETTEL"
+
+msgid "LATIN SMALL LETTER X"
+msgstr "LATIN KIS X BETŰ"
+
+msgid "LATIN SMALL LETTER Y"
+msgstr "LATIN KIS Y BETŰ"
+
+msgid "LATIN SMALL LETTER Y WITH ACUTE"
+msgstr "LATIN KIS Y BETŰ HATÁSÚ BETÖLTÉSSEL"
+
+msgid "LATIN SMALL LETTER Y WITH CIRCUMFLEX"
+msgstr "LATIN KIS Y BETŰ KÖRKÖRÖZÉSSEL"
+
+msgid "LATIN SMALL LETTER Y WITH DIAERESIS"
+msgstr "LATIN KIS Y BETŰ DIERÉZISSEL"
+
+msgid "LATIN SMALL LETTER Z"
+msgstr "LATIN KIS Z BETŰ"
+
+msgid "LATIN SMALL LETTER Z WITH ACUTE"
+msgstr "LATIN KIS Z BETŰ HATÁSÚ BETÖLTÉSSEL"
+
+msgid "LATIN SMALL LETTER Z WITH CARON"
+msgstr "LATIN KIS Z BETŰ CARONNAL"
+
+msgid "LATIN SMALL LETTER Z WITH DOT ABOVE"
+msgstr "LATIN KIS Z BETŰ, FELETT PONTTAL"
+
+msgid "LATIN SMALL LIGATURE OE"
+msgstr "LATIN KIS LIGATURA OE"
+
+msgid "Latin-1 Supplement"
+msgstr "Latin-1 kiegészítés"
+
+msgid "Latvian"
+msgstr "lett"
+
+msgid "Latvian (Latvia)"
+msgstr "Lett (Lettország)"
+
+msgid "Leaving the test window is not allowed"
+msgstr "A tesztidőszak elhagyása tilos"
+
+msgid "LEFT CURLY BRACKET"
+msgstr "BAL KULCSOS ZÁRÓJEL"
+
+msgid "LEFT DOUBLE QUOTATION MARK"
+msgstr "BAL DUPLA IDÉZŐJEL"
+
+msgid "LEFT PARENTHESIS"
+msgstr "BAL ZÁRÓJEGY"
+
+msgid "LEFT RIGHT DOUBLE ARROW"
+msgstr "BALRA JOBBRA DUPLA NYÍL"
+
+msgid "LEFT SINGLE QUOTATION MARK"
+msgstr "BAL EGYSZERES IDÉZŐJEL"
+
+msgid "LEFT SQUARE BRACKET"
+msgstr "BAL SZÖGLETES ZÁRÓJEL"
+
+msgid "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr "BALRA MUTATÓ KETTŐS SZÖG IDÉZŐJEL"
+
+msgid "LESS-THAN SIGN"
+msgstr "KEVESEBB, MINT JEL"
+
+msgid "Letterlike Symbols"
+msgstr "Betűszerű szimbólumok"
+
+msgid "Line"
+msgstr "Vonal"
+
+msgid "Line Reader"
+msgstr "Sorolvasó"
+
+msgid "List available options."
+msgstr "Sorolja fel az elérhető opciókat."
+
+msgid "Lithuanian"
+msgstr "litván"
+
+msgid "Lithuanian (Lithuania)"
+msgstr "litván (Litvánia)"
+
+msgid "Look at the formula."
+msgstr "Nézd meg a képletet."
+
+msgid "LOW LINE"
+msgstr "ALACSONY VONAL"
+
+msgid "M4A audio"
+msgstr "M4A hanganyag"
+
+msgid "Macedonian"
+msgstr "macedón"
+
+msgid "Macedonian (North Macedonia)"
+msgstr "Macedón (Észak-Macedónia)"
+
+msgid "MACRON"
+msgstr "MACRON"
+
+msgid "Malay"
+msgstr "maláj"
+
+msgid "Malay (Malaysia)"
+msgstr "maláj (Malajzia)"
+
+msgid "Malayalam"
+msgstr "Malájalam"
+
+msgid "Malayalam (India)"
+msgstr "malajálam (India)"
+
+msgid "Maltese"
+msgstr "máltai"
+
+msgid "Marathi"
+msgstr "maráthi"
+
+msgid "Marathi (India)"
+msgstr "maráthi (India)"
+
+msgid "MASCULINE ORDINAL INDICATOR"
+msgstr "HÍMSZÁMÚ SORSSZÁMJELZŐ"
+
+msgid "Mathematical Operators"
+msgstr "Matematikai operátorok"
+
+msgid "Maximum choices already reached."
+msgstr "Már elérte a maximális választási lehetőséget."
+
+msgid "Medium brush"
+msgstr "Közepes ecset"
+
+msgid "MICRO SIGN"
+msgstr "MIKRO TÁBLA"
+
+msgid "Microsoft Excel"
+msgstr "Microsoft Excel"
+
+msgid "Microsoft Excel binary format"
+msgstr "Microsoft Excel bináris formátum"
+
+msgid "Microsoft Office Document Imaging"
+msgstr "Microsoft Office dokumentumképalkotás"
+
+msgid "Microsoft Powerpoint"
+msgstr "Microsoft PowerPoint"
+
+msgid "Microsoft Powerpoint slideshow"
+msgstr "Microsoft PowerPoint diavetítés"
+
+msgid "Microsoft Project file"
+msgstr "Microsoft Project fájl"
+
+msgid "Microsoft Visio file"
+msgstr "Microsoft Visio-fájl"
+
+msgid "Microsoft Word"
+msgstr "Microsoft Word"
+
+msgid "Microsoft Word template"
+msgstr "Microsoft Word sablon"
+
+msgid "Microsoft Works file"
+msgstr "Microsoft Works fájl"
+
+msgid "Microsoft XPS file"
+msgstr "Microsoft XPS-fájl"
+
+msgid "MIDDLE DOT"
+msgstr "KÖZÉPSŐ PONT"
+
+msgid "MIME encapsulation of aggregate HTML documents"
+msgstr "Összesített HTML dokumentumok MIME beágyazása"
+
+msgid "Mind mapping software application (free mind open source)"
+msgstr "Gondolattérkép-készítő szoftveralkalmazás (ingyenes, nyílt forráskódú)"
+
+msgid "Miscellaneous Symbols"
+msgstr "Egyéb szimbólumok"
+
+msgid "Mongolian"
+msgstr "mongol"
+
+msgid "Move away"
+msgstr "Menj el"
+
+msgid "MP4 video"
+msgstr "MP4 videó"
+
+msgid "MPEG audio"
+msgstr "MPEG hang"
+
+msgid "MPEG video"
+msgstr "MPEG-videó"
+
+msgid "MPEG-4 audio file"
+msgstr "MPEG-4 hangfájl"
+
+msgid "MULTIPLICATION SIGN"
+msgstr "SZORZÓJEL"
+
+msgid "Nepali"
+msgstr "nepáli"
+
+msgid "Nepali (Nepal)"
+msgstr "nepáli (Nepál)"
+
+msgid "No association."
+msgstr "Nincs összefüggés."
+
+msgid "Norwegian Bokmål"
+msgstr "norvég bokmål"
+
+msgid "Norwegian Bokmål (Norway)"
+msgstr "norvég bokmål (Norvégia)"
+
+msgid "Norwegian Nynorsk"
+msgstr "norvég nynorsk"
+
+msgid "Norwegian Nynorsk (Norway)"
+msgstr "norvég nynorsk (Norvégia)"
+
+msgid "Not completed."
+msgstr "Nincs befejezve."
+
+msgid "Not seen."
+msgstr "Nem látott."
+
+msgid "NOT SIGN"
+msgstr "NEM ALÁÍRÁS"
+
+msgid "NUMBER SIGN"
+msgstr "SZÁMJEL"
+
+msgid "Ogg Vorbis audio"
+msgstr "Ogg Vorbis hang"
+
+msgid "Ogg Vorbis video"
+msgstr "Ogg Vorbis videó"
+
+msgid "Ok"
+msgstr "Rendben"
+
+msgid "OK"
+msgstr "RENDBEN"
+
+msgid "Open accessibility panel"
+msgstr "Akadálymentesítési panel megnyitása"
+
+msgid "OpenDocument Database"
+msgstr "OpenDocument adatbázis"
+
+msgid "OpenDocument Presentation"
+msgstr "OpenDocument prezentáció"
+
+msgid "OpenDocument spreadsheet document"
+msgstr "OpenDocument táblázatkezelő dokumentum"
+
+msgid "OpenDocument text document"
+msgstr "OpenDocument szöveges dokumentum"
+
+msgid "OpenDocument Text Template"
+msgstr "OpenDocument szövegsablon"
+
+msgid "option %d of %d"
+msgstr "%d lehetőség a %d-ből"
+
+msgid "option %d of %d."
+msgstr "%d opció a %d-ból."
+
+msgid "option %s"
+msgstr "opció %s"
+
+msgid "Ordered hotspot %d has been unordered."
+msgstr "A rendezett hotspot %d rendezetlen lett."
+
+msgid "Ordered hotspot %d."
+msgstr "Rendezett hotspot %d."
+
+msgid "Oriya"
+msgstr "Orija"
+
+msgid "Oval"
+msgstr "Ovális"
+
+msgid "Overview"
+msgstr "Áttekintés"
+
+msgid "Part"
+msgstr "Rész"
+
+msgid "Partial."
+msgstr "Részleges."
+
+msgid "Pascal file"
+msgstr "Pascal-fájl"
+
+msgid "Pashto (Afghanistan)"
+msgstr "pastu (Afganisztán)"
+
+msgid "PDF file"
+msgstr "PDF-fájl"
+
+msgid "PERCENT SIGN"
+msgstr "SZÁZALÉKJEL"
+
+msgid "Persian"
+msgstr "perzsa"
+
+msgid "PILCROW SIGN"
+msgstr "PILCOW JEL"
+
+msgid "Plain text"
+msgstr "Sima szöveg"
+
+msgid "Please confirm you want to leave the test."
+msgstr "Kérjük, erősítse meg, hogy ki szeretne lépni a tesztből."
+
+msgid "Please launch your test again or contact your administrator."
+msgstr "Kérjük, indítsa újra a tesztet, vagy vegye fel a kapcsolatot a rendszergazdával."
+
+msgid "Please provide a valid answer."
+msgstr "Kérjük, adjon meg érvényes választ."
+
+msgid "Please try again."
+msgstr "Kérjük, próbálja újra."
+
+msgid "Please wait while booklet export is in progress"
+msgstr "Kérjük, várjon, amíg a füzet exportálása folyamatban van."
+
+msgid "PLUS SIGN"
+msgstr "PLUSZJEL"
+
+msgid "PNG image"
+msgstr "PNG-kép"
+
+msgid "Polish"
+msgstr "lengyel"
+
+msgid "Polish (Poland)"
+msgstr "Lengyel (Lengyelország)"
+
+msgid "Portuguese"
+msgstr "portugál"
+
+msgid "Portuguese (Brazil)"
+msgstr "portugál (brazíliai)"
+
+msgid "Portuguese (Portugal)"
+msgstr "portugál (Portugália)"
+
+msgid "Position %d."
+msgstr "%dpozíció."
+
+msgid "POUND SIGN"
+msgstr "KEREKCSÖVET"
+
+msgid "press enter or space to deselect"
+msgstr "nyomja meg az Enter vagy a szóköz billentyűt a kijelölés megszüntetéséhez"
+
+msgid "Press enter or space to grab and browse the answer area."
+msgstr "Nyomd meg az Entert vagy a Space billentyűt a választerület eléréséhez és böngészéséhez."
+
+msgid "Press enter or space to grab."
+msgstr "Nyomd meg az Entert vagy a Space-t a rögzítéshez."
+
+msgid "Press enter or space to grab. To move to next available answer, use the arrow keys."
+msgstr "Nyomja meg az Enter vagy a Space billentyűt a kiválasztáshoz. A következő elérhető válaszra lépéshez használja a nyílbillentyűket."
+
+msgid "Press enter or space to order to position %d."
+msgstr "Nyomd meg az Entert vagy a szóközt a %dpozícióba rendezéshez."
+
+msgid "Press enter or space to place down."
+msgstr "Nyomja meg az Entert vagy a szóközt a lejjebb helyezéshez."
+
+msgid "press enter or space to select"
+msgstr "nyomja meg az Enter vagy a szóköz gombot a kiválasztáshoz"
+
+msgid "Press enter or space to unorder."
+msgstr "Nyomd meg az Entert vagy a szóközt a rendezés megszüntetéséhez."
+
+msgid "Press escape to cancel."
+msgstr "A megszakításhoz nyomja meg az Esc billentyűt."
+
+msgid "Print"
+msgstr "Nyomtatás"
+
+msgid "Punjabi"
+msgstr "pandzsábi"
+
+msgid "Question %d"
+msgstr "Kérdés %d"
+
+msgid "Question %d."
+msgstr "Kérdés %d."
+
+msgid "QUESTION MARK"
+msgstr "KÉRDŐJEL"
+
+msgid "Quicktime video"
+msgstr "Quicktime videó"
+
+msgid "QUOTATION MARK"
+msgstr "IDÉZŐJEL"
+
+msgid "RAR archive"
+msgstr "RAR archívum"
+
+msgid "Read Aloud"
+msgstr "Hangos olvasás"
+
+msgid "Read aloud not available"
+msgstr "Hangos felolvasás nem érhető el"
+
+msgid "Read aloud tool. To close, press enter or space"
+msgstr "Hangos felolvasás eszköz. A bezáráshoz nyomja meg az Enter vagy a szóköz billentyűt."
+
+msgid "Read aloud tool. To open, press enter or space"
+msgstr "Hangos felolvasás eszköz. A megnyitáshoz nyomja meg az Enter vagy a szóköz billentyűt."
+
+msgid "RealMedia file"
+msgstr "RealMedia fájl"
+
+msgid "Rectangle"
+msgstr "Téglalap"
+
+msgid "REGISTERED SIGN"
+msgstr "REGISZTRÁLT TÁBLA"
+
+msgid "Restart now"
+msgstr "Újraindítás most"
+
+msgid "Return %s to the available options"
+msgstr "Visszatérés a %s billentyűkombinációval az elérhető opciókhoz"
+
+msgid "Return %s to the available options."
+msgstr "A %s karakterrel térhet vissza az elérhető opciókhoz."
+
+msgid "Review my answers"
+msgstr "Válaszaim áttekintése"
+
+msgid "Rich Text Format file"
+msgstr "Rich Text formátumú fájl"
+
+msgid "RIGHT CURLY BRACKET"
+msgstr "JOBB KÜLSŐ ZÁRÓJEL"
+
+msgid "RIGHT DOUBLE QUOTATION MARK"
+msgstr "JOBB OLDALI DUPLA IDÉZŐJEL"
+
+msgid "RIGHT PARENTHESIS"
+msgstr "JOBB ZÁRÓJEGY"
+
+msgid "RIGHT SINGLE QUOTATION MARK"
+msgstr "JOBB OLDALI EGYSZERES IDÉZŐJEL"
+
+msgid "RIGHT SQUARE BRACKET"
+msgstr "JOBB SZÖGLETES ZÁRÓJEL"
+
+msgid "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"
+msgstr "JOBBRA IRÁNYÍTÓ KETTŐS SZÖG IDÉZŐJEL"
+
+msgid "RIGHTWARDS ARROW"
+msgstr "JOBBRA NYÍL"
+
+msgid "RIGHTWARDS DOUBLE ARROW"
+msgstr "JOBBRA DUPLA NYÍL"
+
+msgid "Romanian"
+msgstr "román"
+
+msgid "Romanian (Romania)"
+msgstr "román (Románia)"
+
+msgid "Russian"
+msgstr "orosz"
+
+msgid "Russian (Russia)"
+msgstr "Orosz (Oroszország)"
+
+msgid "Saving failed"
+msgstr "Mentés sikertelen"
+
+msgid "Scratchpad"
+msgstr "Firkálótömb"
+
+msgid "SECTION SIGN"
+msgstr "SZAKASZ TÁBLA"
+
+msgid "Seen."
+msgstr "Látott."
+
+msgid "Select"
+msgstr "Válasszon"
+
+msgid "selected toggle button"
+msgstr "kiválasztott váltógomb"
+
+msgid "SEMICOLON"
+msgstr "PONTOSVESSZŐ"
+
+msgid "Serbian"
+msgstr "szerb"
+
+msgid "Serbian (Serbia)"
+msgstr "szerb (Szerbia)"
+
+msgid "Settings"
+msgstr "Beállítások"
+
+msgid "Sibelius music notation"
+msgstr "Sibelius kottajelölés"
+
+msgid "SINGLE HIGH-REVERSED-9 QUOTATION MARK"
+msgstr "EGY MAGAS, MEGFORDÍTOTT 9-ES IDÉZŐJEL"
+
+msgid "SINGLE LOW-9 QUOTATION MARK"
+msgstr "EGYSZERES, ALACSONY 9-ES IDÉZŐJEL"
+
+msgid "Sinhala"
+msgstr "szingaléz"
+
+msgid "Sinhala (Sri Lanka)"
+msgstr "szingaléz (Srí Lanka)"
+
+msgid "Skip the question"
+msgstr "Ugord át a kérdést"
+
+msgid "Slovak"
+msgstr "szlovák"
+
+msgid "Slovak (Slovakia)"
+msgstr "szlovák (Szlovákia)"
+
+msgid "Slovenian"
+msgstr "szlovén"
+
+msgid "Slovenian (Slovenia)"
+msgstr "szlovén (Szlovénia)"
+
+msgid "Small brush"
+msgstr "Kis ecset"
+
+msgid "SOLIDUS"
+msgstr "SOLIDUS"
+
+msgid "Somali (Somalia)"
+msgstr "szomáliai (Szomália)"
+
+msgid "Sorani (Iraq)"
+msgstr "Sorani (Irak)"
+
+msgid "Sorry, this item cannot be previewed. Please contact your administrator."
+msgstr "Sajnáljuk, ez az elem nem tekinthető meg előnézetben. Kérjük, vegye fel a kapcsolatot az adminisztrátorral."
+
+msgid "Sorry, this test cannot be previewed. Please contact your administrator."
+msgstr "Sajnáljuk, ez a teszt nem tekinthető meg előnézetben. Kérjük, vegye fel a kapcsolatot a rendszergazdával."
+
+msgid "Spanish"
+msgstr "spanyol"
+
+msgid "Spanish (Argentina)"
+msgstr "Spanyol (Argentína)"
+
+msgid "Spanish (Mexico)"
+msgstr "Spanyol (Mexikó)"
+
+msgid "Spanish (Spain)"
+msgstr "Spanyol (Spanyolország)"
+
+msgid "Stay"
+msgstr "Marad"
+
+msgid "Storing digital video data on a computer game"
+msgstr "Digitális videoadatok tárolása számítógépes játékban"
+
+msgid "Submit and proceed"
+msgstr "Küldés és folytatás"
+
+msgid "Submit the Test"
+msgstr "Küldd el a tesztet"
+
+msgid "Submit this part"
+msgstr "Küldd be ezt a részt"
+
+msgid "SUPERSCRIPT ONE"
+msgstr "SUPERSCRIPT ONE"
+
+msgid "SUPERSCRIPT THREE"
+msgstr "HÁRMAS FELÜLÍRÁS"
+
+msgid "SUPERSCRIPT TWO"
+msgstr "KETTŐS FELÜLÍRÁS"
+
+msgid "SVG image"
+msgstr "SVG-kép"
+
+msgid "Swahili"
+msgstr "szuahéli"
+
+msgid "Swahili (Kenya)"
+msgstr "szuahéli (Kenya)"
+
+msgid "Swedish"
+msgstr "svéd"
+
+msgid "Swedish (Sweden)"
+msgstr "svéd (Svédország)"
+
+msgid "Tagalog (Philippines)"
+msgstr "tagalog (Fülöp-szigetek)"
+
+msgid "Tagged image file"
+msgstr "Címkézett képfájl"
+
+msgid "Tamil"
+msgstr "tamil"
+
+msgid "Tamil (India)"
+msgstr "tamil (India)"
+
+#, tao-public
+msgid "taoTestPreviewUILoader"
+msgstr "taoTestPreviewUILoader"
+
+msgid "Telugu"
+msgstr "telugu"
+
+msgid "Telugu (India)"
+msgstr "telugu (India)"
+
+#, tao-public
+msgid "Template"
+msgstr "Sablon"
+
+msgid "Test Configuration"
+msgstr "Tesztkonfiguráció"
+
+msgid "Test Navigation"
+msgstr "Teszt navigáció"
+
+msgid "Test paused"
+msgstr "Tesztelés szünetel"
+
+msgid "Test terminated"
+msgstr "Teszt leállítva"
+
+msgid "TeX file"
+msgstr "TeX-fájl"
+
+msgid "Text"
+msgstr "Szöveg"
+
+msgid "Text document file format (Staroffice)"
+msgstr "Szöveges dokumentumfájl formátuma (Staroffice)"
+
+msgid "Thai"
+msgstr "thai"
+
+msgid "Thai (Thailand)"
+msgstr "thai (Thaiföld)"
+
+msgid "The administrator reset your test, you need to start again."
+msgstr "A rendszergazda visszaállította a tesztedet, újra kell kezdened."
+
+msgid "The association between %s and %s has been deleted."
+msgstr "A %s és %s közötti társítás törölve lett."
+
+msgid "the overview of all %d questions"
+msgstr "az összes %d kérdés áttekintése"
+
+msgid "The server has sent an empty response"
+msgstr "A szerver üres választ küldött"
+
+msgid "The time limit for the test has been reached."
+msgstr "Elértük a teszt időkorlátját."
+
+msgid "The time limit for this item has been reached."
+msgstr "Elérte az elem időkorlátját."
+
+msgid "The time limit for this part has been reached."
+msgstr "Ennek a résznek a határidője lejárt."
+
+msgid "The time limit for this section has been reached."
+msgstr "Elérte az időkorlátot ebben a szakaszban."
+
+msgid "There is no item %s in the testMap!"
+msgstr "Nincs %s elem a testMap-ben!"
+
+msgid "This test needs to be taken in full screen mode"
+msgstr "Ezt a tesztet teljes képernyős módban kell kitölteni"
+
+msgid "Tigrinya (Eritrea)"
+msgstr "tigrinya (Eritrea)"
+
+msgid "TILDE"
+msgstr "TILDE"
+
+msgid "Time has run out for this question"
+msgstr "Lejárt az idő erre a kérdésre"
+
+msgid "Time has run out for this question's section"
+msgstr "Lejárt az idő erre a kérdésre"
+
+msgid "Timed out."
+msgstr "Időtúllépés történt."
+
+msgid "To browse other groups use the arrow keys."
+msgstr "Más csoportok böngészéséhez használja a nyílbillentyűket."
+
+msgid "To move to next available answer, use the arrow keys."
+msgstr "A következő elérhető válaszra lépéshez használja a nyílbillentyűket."
+
+msgid "To move to next available hotspot, use the arrow keys."
+msgstr "A következő elérhető hotspotra lépéshez használja a nyílbillentyűket."
+
+msgid "to move to next available option, use the arrow keys"
+msgstr "A következő elérhető opcióra lépéshez használja a nyílbillentyűket"
+
+msgid "To move to next available option, use the arrow keys."
+msgstr "A következő elérhető opcióra lépéshez használja a nyílbillentyűket."
+
+msgid "Toggle button."
+msgstr "Váltógomb."
+
+msgid "Toolbox & Configuration"
+msgstr "Eszköztár és konfiguráció"
+
+msgid "TRADE MARK SIGN"
+msgstr "VÉDJEGYJELZÉS"
+
+msgid "Turkish"
+msgstr "török"
+
+msgid "Turkish (Turkey)"
+msgstr "török (Törökország)"
+
+msgid "Ukrainian"
+msgstr "ukrán"
+
+msgid "Ukrainian (Ukraine)"
+msgstr "ukrán (Ukrajna)"
+
+msgid "unanswered"
+msgstr "megválaszolatlan"
+
+msgid "UNIX Compressed Archive File"
+msgstr "UNIX tömörített archívumfájl"
+
+msgid "Unordered hotspot %d."
+msgstr "Rendezetlen hotspot %d."
+
+msgid "unselected toggle button"
+msgstr "nem kiválasztott váltógomb"
+
+msgid "Uploaded image"
+msgstr "Feltöltött kép"
+
+msgid "Urdu"
+msgstr "urdu"
+
+msgid "Urdu (India)"
+msgstr "urdu (India)"
+
+msgid "Urdu (Pakistan)"
+msgstr "urdu (Pakisztán)"
+
+msgid "Uyghur (China)"
+msgstr "ujgur (Kína)"
+
+msgid "Uzbek"
+msgstr "üzbég"
+
+msgid "VERTICAL LINE"
+msgstr "FÜGGŐLEGES VONAL"
+
+msgid "Vietnamese"
+msgstr "vietnami"
+
+msgid "Vietnamese (Vietnam)"
+msgstr "vietnami (Vietnam)"
+
+msgid "VULGAR FRACTION ONE HALF"
+msgstr "VULGÁR TÖRT FÉL"
+
+msgid "VULGAR FRACTION ONE QUARTER"
+msgstr "VULGÁR TÖRT NEGYED"
+
+msgid "VULGAR FRACTION THREE QUARTERS"
+msgstr "VULGÁR TÖRT HÁROMNEGYED"
+
+msgid "WAV audio"
+msgstr "WAV hang"
+
+msgid "WebM audio"
+msgstr "WebM hanganyag"
+
+msgid "WebM video"
+msgstr "WebM-videó"
+
+msgid "Welsh"
+msgstr "walesi"
+
+msgid "Welsh (United Kingdom)"
+msgstr "Walesi (Egyesült Királyság)"
+
+msgid "White On Black"
+msgstr "Fehér a feketén"
+
+msgid "White On Blue"
+msgstr "Fehér a kéken"
+
+msgid "Windows help file"
+msgstr "Windows súgófájl"
+
+msgid "Windows Media audio"
+msgstr "Windows Media hanganyag"
+
+msgid "Windows Media file (metafile)"
+msgstr "Windows Media fájl (metafájl)"
+
+msgid "Windows Media video"
+msgstr "Windows Media videó"
+
+msgid "Write Document"
+msgstr "Dokumentum írása"
+
+msgid "XML file"
+msgstr "XML-fájl"
+
+msgid "Yellow On Black"
+msgstr "Sárga a feketén"
+
+msgid "Yellow On Blue"
+msgstr "Sárga a kéken"
+
+msgid "YEN SIGN"
+msgstr "YEN JEL"
+
+msgid "You can place up to %d answers"
+msgstr "Legfeljebb %d választ adhatsz meg"
+
+msgid "You can select up to %d choices"
+msgstr "Legfeljebb %d lehetőséget választhatsz"
+
+msgid "You have %d attempts left for this question"
+msgstr "%d próbálkozási lehetőséged maradt erre a kérdésre"
+
+msgid "You have %s left to finish the test"
+msgstr "%s van hátra a teszt befejezéséhez"
+
+msgid "You have changed your answer since your last attempt."
+msgstr "Megváltoztattad a válaszodat az utolsó próbálkozásod óta."
+
+msgid "You have not made any attempt yet with your answer."
+msgstr "Még nem tettél kísérletet a válaszoddal."
+
+msgid "You have reached the end of the test. Are you sure you want to submit the test for scoring?"
+msgstr "Elérted a teszt végét. Biztosan bekülded a tesztet értékelésre?"
+
+msgid "You must make a maximum of %d associations"
+msgstr "Legfeljebb %d társítást hozhatsz létre"
+
+msgid "You must make a maximum of 1 association"
+msgstr "Legfeljebb 1 társítást hozhat létre."
+
+msgid "You must make at least %d associations"
+msgstr "Legalább %d társítást kell létrehoznod"
+
+msgid "You must make at least 1 association"
+msgstr "Legalább 1 társítást kell létrehoznia"
+
+msgid "You must make at least 1 association and a maximum of %d"
+msgstr "Legalább 1, de legfeljebb %dtársítást kell létrehoznod."
+
+msgid "You must make exactly %d associations"
+msgstr "Pontosan %d asszociációt kell létrehoznod"
+
+msgid "You must make exactly 1 association"
+msgstr "Pontosan 1 társítást kell létrehoznia"
+
+msgid "You must pick a maximum of %d choices"
+msgstr "Legfeljebb %d lehetőséget választhatsz"
+
+msgid "You must pick a maximum of 1 choice"
+msgstr "Legfeljebb 1 lehetőséget kell kiválasztania"
+
+msgid "You must pick at least %d choices"
+msgstr "Legalább %d lehetőséget kell választanod"
+
+msgid "You must pick at least %d choices and a maximum of %d"
+msgstr "Legalább %d és legfeljebb %dlehetőséget kell kiválasztanod"
+
+msgid "You must pick at least 1 choice"
+msgstr "Legalább egy lehetőséget ki kell választania"
+
+msgid "You must pick at least 1 choice and a maximum of %d"
+msgstr "Legalább egy és legfeljebb %dlehetőséget kell választanod"
+
+msgid "You must pick exactly %d choices"
+msgstr "Pontosan %d lehetőséget kell kiválasztanod"
+
+msgid "You must pick exactly 1 choice"
+msgstr "Pontosan 1 lehetőséget kell választanod"
+
+msgid "You need to place %d answers"
+msgstr "%d választ kell beírnod"
+
+msgid "You need to place at least %d answers"
+msgstr "Legalább %d választ kell megadnod"
+
+msgid "You need to place from %d to %d answers"
+msgstr "%d és %d közötti válaszokat kell megadnod"
+
+msgid "You need to restart the test"
+msgstr "Újra kell indítania a tesztet"
+
+msgid "You need to select %d choices"
+msgstr "%d lehetőséget kell választanod"
+
+msgid "You need to select at least %d choices"
+msgstr "Legalább %d lehetőséget kell kiválasztanod"
+
+msgid "You need to select from %d to %d choices"
+msgstr "%d és %d lehetőségek közül kell választanod"
+
+msgid "You will be able to navigate away once you answer the question."
+msgstr "Miután megválaszoltad a kérdést, továbbléphetsz."
+
+msgid "You won't be able to go back to review or change your answers after submission."
+msgstr "A beküldés után nem lesz lehetőséged visszamenni a válaszaid ellenőrzésére vagy módosítására."
+
+msgid "Your answer is not valid."
+msgstr "A válaszod nem érvényes."
+
+msgid "Your answer or parts of it are not valid."
+msgstr "A válaszod, vagy annak egyes részei érvénytelenek."
+
+msgid "Your test and its timer have been paused by proctor."
+msgstr "A felügyelő szüneteltette a tesztet és az időzítőt."
+
+msgid "Your test has been paused by the proctor."
+msgstr "A vizsgálatot a felügyelő felfüggesztette."
+
+msgid "Your test has been terminated by the proctor and your answers have been submitted."
+msgstr "A tesztet a felügyelő leállította, és a válaszait benyújtotta."
+
+msgid "ZIP archive"
+msgstr "ZIP archívum"
+
+msgid "Zulu"
+msgstr "zulu"
+
+msgid "Zulu (South Africa)"
+msgstr "Zulu (Dél-Afrika)"
+
